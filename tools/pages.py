@@ -165,7 +165,7 @@ def zones(x):
 
 def contact(x):
     title = "Contact et devis gratuit, 7 j/7 | Hygiène Hexagone"
-    desc = "Contactez Hygiène Hexagone au 07 56 82 27 85 ou par formulaire : nuisibles, nettoyage Diogène, désinfection, après décès. Devis gratuit, partout en France."
+    desc = "Contactez Hygiène Hexagone au 07 45 89 03 02 ou par formulaire : nuisibles, nettoyage Diogène, désinfection, après décès. Devis gratuit, partout en France."
     trail = [("Accueil", "/"), ("Contact", "/contact")]
     body = pagehead(x, "Contact et devis gratuit", typo("Nuisibles, débarras Diogène, désinfection ou nettoyage après décès : parlez-nous de votre situation."), "telephone-bureau", trail) + f"""
 <section class="sec"><div class="wrap two two-f">

@@ -27,7 +27,7 @@
         out.textContent = d.message; out.classList.add(d.ok ? "ok" : "ko");
         if (d.ok) { form.reset(); track("event", "generate_lead"); }
       })
-      .catch(function () { out.textContent = "L’envoi a échoué. Appelez-nous au 07 56 82 27 85."; out.classList.add("ko"); })
+      .catch(function () { out.textContent = "L’envoi a échoué. Appelez-nous au 07 45 89 03 02."; out.classList.add("ko"); })
       .then(function () { btn.disabled = false; });
   });
 
