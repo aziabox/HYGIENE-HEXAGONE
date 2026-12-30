@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Génère les déclinaisons AVIF/WebP de src/media vers public/images et le manifeste src/content/images.json."""
+"""Génère les déclinaisons AVIF/WebP de src/media vers images et le manifeste src/content/images.json."""
 import json, os, concurrent.futures as cf
 from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC, OUT = ROOT + '/src/media', ROOT + '/public/images'
+SRC, OUT = ROOT + '/src/media', ROOT + '/images'
 CAT = ROOT + '/src/content/images.json'
 WIDTHS = [400, 800, 1200, 1600]
 

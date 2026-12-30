@@ -4,13 +4,11 @@ Site statique de https://hygiene-hexagone.fr : 68 pages, sans base de données n
 
 ## Mettre en ligne
 
-Le contenu du dossier `public/` est le site complet.
+Hostinger publie la racine de ce dépôt dans `public_html` : les pages générées sont donc à la racine. `src/`, `tools/` et les fichiers `.md` sont bloqués par le `.htaccess`.
 
-1. Prenez un hébergement web Hostinger (hPanel, avec gestionnaire de fichiers). Le créateur de site Hostinger actuel ne peut pas accueillir ce code.
-2. Déposez **le contenu** de `public/` dans `public_html/`, fichier `.htaccess` compris (il est masqué par défaut).
-3. Créez la boîte `info@hygiene-hexagone.fr` si elle n'existe pas sur cet hébergement, puis envoyez une demande de test depuis `/contact`.
-4. Testez sur l'adresse temporaire de Hostinger **avant** de faire pointer le domaine. Ne supprimez pas l'ancien site avant ce contrôle.
-5. Faites pointer le domaine, activez le certificat SSL, puis renvoyez `https://hygiene-hexagone.fr/sitemap.xml` dans la Search Console.
+1. Dans hPanel, déployez la branche `claude/festive-rubin-3ct208`, sans commande de compilation ni dossier de sortie particulier.
+2. Après chaque envoi sur GitHub, relancez le déploiement si le déploiement automatique n'est pas activé.
+3. Envoyez une demande de test depuis `/contact`, puis renvoyez `https://hygiene-hexagone.fr/sitemap.xml` dans la Search Console.
 
 Notez les enregistrements DNS de messagerie (MX, SPF, DKIM) avant tout changement de DNS, sinon les e-mails s'interrompent.
 

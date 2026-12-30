@@ -2,7 +2,7 @@
 """Contrôle qualité du site généré. Usage : python3 tools/check.py [liste_des_urls_d_origine.txt]"""
 import collections, glob, json, os, re, sys, xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
-R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); P = R + "/public"
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); P = R
 U = "https://hygiene-hexagone.fr"; err = []; warn = []
 pages = {("/" if f.endswith("/index.html") else "/" + os.path.basename(f)[:-5]): BeautifulSoup(open(f, encoding="utf-8"), "lxml") for f in glob.glob(P + "/*.html")}
 idx = {k: v for k, v in pages.items() if k != "/404"}

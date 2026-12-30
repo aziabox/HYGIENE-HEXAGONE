@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Génère le site statique dans public/. Usage : python3 tools/build.py"""
+"""Génère le site statique à la racine du dépôt. Usage : python3 tools/build.py"""
 import hashlib, json, os, re, shutil, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import *
 from pages import CATS, home, zones, contact, legal, privacy, notfound
 
-PUB = f"{ROOT}/public"
+PUB = ROOT  # Hostinger publie la racine du dépôt
 U = SITE["url"]; TEL = SITE["phone_e164"]; PHONE = SITE["phone_display"].replace(" ", NB)
 ARTS = load()
 USED = set()
