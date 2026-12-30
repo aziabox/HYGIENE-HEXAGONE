@@ -1,0 +1,1583 @@
+{
+ "blatte-sur-sol-de-cuisine": {
+  "file": "blatte-sur-sol-de-cuisine.png",
+  "alt": "Blatte sur le carrelage d'une cuisine, au milieu de miettes",
+  "origin": "capture-daa-c-cran-2025-11-19-211421-CjvIGER5rbYewsDL.png",
+  "w": 356,
+  "h": 235,
+  "widths": [
+   356
+  ]
+ },
+ "pulverisation-blattes-plinthe-meuble": {
+  "file": "pulverisation-blattes-plinthe-meuble.png",
+  "alt": "Technicien traitant le bas d'un meuble où circulent des blattes",
+  "origin": "capture-daa-c-cran-2025-11-19-211446-Imuh1IvvVoMYBH5R.png",
+  "w": 350,
+  "h": 225,
+  "widths": [
+   350
+  ]
+ },
+ "technicien-traitement-mur": {
+  "file": "technicien-traitement-mur.png",
+  "alt": "Technicien en combinaison et masque traitant le bas d'un mur",
+  "origin": "capture-daa-c-cran-2025-11-19-221136-0DmJuBcjgWxOhEcd.png",
+  "w": 359,
+  "h": 243,
+  "widths": [
+   359
+  ]
+ },
+ "releve-technicien-gants": {
+  "file": "releve-technicien-gants.png",
+  "alt": "Mains gantées d'un technicien remplissant un relevé d'intervention",
+  "origin": "capture-daa-c-cran-2025-11-20-145452-cSRWL9B23ZP5Cj8w.png",
+  "w": 362,
+  "h": 242,
+  "widths": [
+   362
+  ]
+ },
+ "sejour-encombre-syllogomanie": {
+  "file": "sejour-encombre-syllogomanie.png",
+  "alt": "Séjour entièrement encombré de livres, de cartons et de déchets",
+  "origin": "capture-daa-c-cran-2025-11-20-145604-odg061JERWLUFSmi.png",
+  "w": 457,
+  "h": 299,
+  "widths": [
+   400,
+   457
+  ]
+ },
+ "exterieur-maison-encombre": {
+  "file": "exterieur-maison-encombre.png",
+  "alt": "Façade de maison encombrée de meubles et de poubelles avant débarras",
+  "origin": "capture-daa-c-cran-2025-11-20-145701-BAavg6wsWJcYShUz.png",
+  "w": 444,
+  "h": 289,
+  "widths": [
+   400,
+   444
+  ]
+ },
+ "debarras-logement-encombre": {
+  "file": "debarras-logement-encombre.png",
+  "alt": "Intervenant en combinaison au milieu d'un logement encombré",
+  "origin": "capture-daa-c-cran-2025-11-20-150358-RajP5YC55X476xAX.png",
+  "w": 490,
+  "h": 675,
+  "widths": [
+   400,
+   490
+  ]
+ },
+ "traitement-plinthe-pulverisateur": {
+  "file": "traitement-plinthe-pulverisateur.png",
+  "alt": "Pulvérisation d'un insecticide le long d'une plinthe",
+  "origin": "capture-daa-c-cran-2025-12-08-040017-G8G8WmnJBpULsGdK.png",
+  "w": 461,
+  "h": 301,
+  "widths": [
+   400,
+   461
+  ]
+ },
+ "logo-certiphyto": {
+  "file": "logo-certiphyto.png",
+  "alt": "Logo Certiphyto affiché par Hygiène Hexagone",
+  "origin": "capture-daa-c-cran-2026-03-04-155111-B6foK9W2QzxgHJui.png",
+  "w": 700,
+  "h": 315,
+  "widths": [
+   400,
+   700
+  ]
+ },
+ "logo-certibiocide": {
+  "file": "logo-certibiocide.png",
+  "alt": "Logo Certibiocide affiché par Hygiène Hexagone",
+  "origin": "capture-daa-c-cran-2026-03-04-155214-Qi24KSUjgzyI9Xxl.png",
+  "w": 427,
+  "h": 423,
+  "widths": [
+   400,
+   427
+  ]
+ },
+ "nid-sous-charpente-ancienne": {
+  "file": "nid-sous-charpente-ancienne.png",
+  "alt": "Nid de frelons accroché sous une charpente en bois ancienne",
+  "origin": "capture-daa-c-cran-2026-03-07-093850-NskdMLN12K0fQmCh.png",
+  "w": 333,
+  "h": 312,
+  "widths": [
+   333
+  ]
+ },
+ "nid-de-frelons-poutre": {
+  "file": "nid-de-frelons-poutre.png",
+  "alt": "Nid de frelons en activité fixé à une poutre",
+  "origin": "capture-daa-c-cran-2026-03-07-115253-UYzGxs25Li8Yiqr2.png",
+  "w": 654,
+  "h": 401,
+  "widths": [
+   400,
+   654
+  ]
+ },
+ "rat-sortant-dune-bouche": {
+  "file": "rat-sortant-dune-bouche.png",
+  "alt": "Rat sortant d'une ouverture en pied de mur",
+  "origin": "capture-daa-c-cran-2026-03-10-181517-rlwofWKFLyeUWKHa.png",
+  "w": 598,
+  "h": 427,
+  "widths": [
+   400,
+   598
+  ]
+ },
+ "souris-mangeant-fromage": {
+  "file": "souris-mangeant-fromage.png",
+  "alt": "Souris grignotant un morceau de fromage",
+  "origin": "capture-daa-c-cran-2026-03-10-181958-HIAMDvQqEqLs9Zg7.png",
+  "w": 561,
+  "h": 321,
+  "widths": [
+   400,
+   561
+  ]
+ },
+ "vapeur-literie-chambre": {
+  "file": "vapeur-literie-chambre.png",
+  "alt": "Technicien en combinaison traitant une literie à la vapeur",
+  "origin": "capture-daa-c-cran-2026-03-10-183528-Rib0E3aigRURYtJ6.png",
+  "w": 719,
+  "h": 482,
+  "widths": [
+   400,
+   719
+  ]
+ },
+ "lance-pulverisation-gros-plan": {
+  "file": "lance-pulverisation-gros-plan.png",
+  "alt": "Lance de pulvérisation tenue par un technicien ganté",
+  "origin": "capture-daa-c-cran-2026-03-10-183556-bMMOYp1EpunRixG3.png",
+  "w": 714,
+  "h": 423,
+  "widths": [
+   400,
+   714
+  ]
+ },
+ "cuisine-insalubre-vaisselle": {
+  "file": "cuisine-insalubre-vaisselle.png",
+  "alt": "Cuisine insalubre où la vaisselle sale recouvre tout le plan de travail",
+  "origin": "capture-daa-c-cran-2026-04-22-171307-YZHmqXL4k9gudmO5.png",
+  "w": 712,
+  "h": 397,
+  "widths": [
+   400,
+   712
+  ]
+ },
+ "sejour-dechets-au-sol": {
+  "file": "sejour-dechets-au-sol.png",
+  "alt": "Séjour dont le sol disparaît sous les canettes et les emballages",
+  "origin": "capture-daa-c-cran-2026-04-22-171326-Tq7wjDoKIRcWCQV4.png",
+  "w": 720,
+  "h": 424,
+  "widths": [
+   400,
+   720
+  ]
+ },
+ "nebulisation-cuisine": {
+  "file": "nebulisation-cuisine.png",
+  "alt": "Technicien équipé d'un nébuliseur dans une cuisine",
+  "origin": "capture-daa-c-cran-2026-06-02-080451-bC3q5PElnzTYpFLw.png",
+  "w": 571,
+  "h": 451,
+  "widths": [
+   400,
+   571
+  ]
+ },
+ "deux-techniciens-entrepot": {
+  "file": "deux-techniciens-entrepot.png",
+  "alt": "Deux techniciens en combinaison et masque dans un entrepôt",
+  "origin": "capture-daa-c-cran-2026-06-02-080518-LbWwVv32rvgXzQA5.png",
+  "w": 650,
+  "h": 472,
+  "widths": [
+   400,
+   650
+  ]
+ },
+ "traitement-matelas-deux-techniciens": {
+  "file": "traitement-matelas-deux-techniciens.png",
+  "alt": "Deux techniciens traitant un matelas à la vapeur dans une chambre",
+  "origin": "capture-daa-c-cran-2026-06-02-083526-NJQO1FEC9x724mtE.png",
+  "w": 781,
+  "h": 414,
+  "widths": [
+   400,
+   781
+  ]
+ },
+ "pulverisation-cuisine": {
+  "file": "pulverisation-cuisine.png",
+  "alt": "Technicien pulvérisant un produit dans une cuisine",
+  "origin": "capture-daa-c-cran-2026-06-02-083558-qYucmN961ictI9KS.png",
+  "w": 604,
+  "h": 266,
+  "widths": [
+   400,
+   604
+  ]
+ },
+ "inspection-lit-avec-occupants": {
+  "file": "inspection-lit-avec-occupants.png",
+  "alt": "Technicien montrant un lit infesté à deux occupants",
+  "origin": "capture-daa-c-cran-2026-06-02-084356-XfEiYNp1y7cXd3n2.png",
+  "w": 628,
+  "h": 443,
+  "widths": [
+   400,
+   628
+  ]
+ },
+ "traitement-canape-maison-ancienne": {
+  "file": "traitement-canape-maison-ancienne.png",
+  "alt": "Traitement d'un canapé dans une maison ancienne",
+  "origin": "capture-daa-c-cran-2026-06-02-084414-resxCjAA3AdGq4sT.png",
+  "w": 442,
+  "h": 429,
+  "widths": [
+   400,
+   442
+  ]
+ },
+ "inspection-tissu-canape": {
+  "file": "inspection-tissu-canape.png",
+  "alt": "Technicien masqué soulevant la housse d'un canapé",
+  "origin": "capture-daa-c-cran-2026-06-02-085158-aQyXjostJbalMn9F.png",
+  "w": 720,
+  "h": 454,
+  "widths": [
+   400,
+   720
+  ]
+ },
+ "traitement-chambre-hotel": {
+  "file": "traitement-chambre-hotel.png",
+  "alt": "Technicien traitant le pied d'un lit dans une chambre d'hôtel",
+  "origin": "capture-daa-c-cran-2026-06-02-085216-kvScT5aWve1ZsMQY.png",
+  "w": 697,
+  "h": 492,
+  "widths": [
+   400,
+   697
+  ]
+ },
+ "vapeur-matelas-taches": {
+  "file": "vapeur-matelas-taches.png",
+  "alt": "Technicien passant la vapeur sur un matelas taché par des punaises de lit",
+  "origin": "capture-daa-c-cran-2026-06-02-085752-LI0El4LNp1JJNrKX.png",
+  "w": 599,
+  "h": 462,
+  "widths": [
+   400,
+   599
+  ]
+ },
+ "vapeur-matelas-chambre-hotel": {
+  "file": "vapeur-matelas-chambre-hotel.png",
+  "alt": "Traitement vapeur d'un matelas portant des traces de punaises de lit",
+  "origin": "capture-daa-c-cran-2026-06-02-085752-ksWr5TRCHTzxA8CA.png",
+  "w": 599,
+  "h": 462,
+  "widths": [
+   400,
+   599
+  ]
+ },
+ "traitement-coffre-voiture": {
+  "file": "traitement-coffre-voiture.png",
+  "alt": "Traitement du coffre d'une voiture contre les insectes",
+  "origin": "capture-daa-c-cran-2026-06-02-085823-Lqe3MDYTUN9PKcRg.png",
+  "w": 606,
+  "h": 262,
+  "widths": [
+   400,
+   606
+  ]
+ },
+ "buse-vapeur-matelas": {
+  "file": "buse-vapeur-matelas.png",
+  "alt": "Buse vapeur passée sur la surface d'un matelas",
+  "origin": "capture-daa-c-cran-2026-06-02-090605-D1xrJi5qKLj4RbYX.png",
+  "w": 562,
+  "h": 449,
+  "widths": [
+   400,
+   562
+  ]
+ },
+ "aspiration-matelas-punaises": {
+  "file": "aspiration-matelas-punaises.png",
+  "alt": "Aspiration d'un matelas où des punaises sont visibles",
+  "origin": "capture-daa-c-cran-2026-06-02-090643-nDFZ7pahrsYVmGUD.png",
+  "w": 570,
+  "h": 438,
+  "widths": [
+   400,
+   570
+  ]
+ },
+ "vapeur-sommier-infeste": {
+  "file": "vapeur-sommier-infeste.png",
+  "alt": "Traitement à la vapeur d'un sommier très infesté",
+  "origin": "capture-daa-c-cran-2026-06-02-092929-dtvj0m4nMjwKfzKC.png",
+  "w": 693,
+  "h": 516,
+  "widths": [
+   400,
+   693
+  ]
+ },
+ "pulverisation-chambre": {
+  "file": "pulverisation-chambre.png",
+  "alt": "Technicien traitant le tour d'un lit dans une chambre",
+  "origin": "capture-daa-c-cran-2026-06-02-093007-loRHnjYitJ3fUNoL.png",
+  "w": 690,
+  "h": 375,
+  "widths": [
+   400,
+   690
+  ]
+ },
+ "nebulisation-chambre": {
+  "file": "nebulisation-chambre.png",
+  "alt": "Nébulisation d'une chambre par un technicien en combinaison",
+  "origin": "capture-daa-c-cran-2026-06-02-094505-tKS1LISkedv7yhxW.png",
+  "w": 676,
+  "h": 462,
+  "widths": [
+   400,
+   676
+  ]
+ },
+ "inspection-lampe-frontale": {
+  "file": "inspection-lampe-frontale.png",
+  "alt": "Inspection d'un couchage à la lampe frontale",
+  "origin": "capture-daa-c-cran-2026-06-02-094524-BU9t9hVm54f8w1bl.png",
+  "w": 633,
+  "h": 376,
+  "widths": [
+   400,
+   633
+  ]
+ },
+ "technicien-pulverisateur": {
+  "file": "technicien-pulverisateur.png",
+  "alt": "Technicien accroupi préparant son pulvérisateur",
+  "origin": "capture-daa-c-cran-2026-06-02-114032-965FEn3q9xU7PzXO.png",
+  "w": 557,
+  "h": 566,
+  "widths": [
+   400,
+   557
+  ]
+ },
+ "punaises-couture-matelas": {
+  "file": "punaises-couture-matelas.png",
+  "alt": "Punaises de lit et déjections noires dans la couture d'un matelas",
+  "origin": "capture-daa-c-cran-2026-06-02-114119-0KpxDBX0CNGCO9Za.png",
+  "w": 714,
+  "h": 481,
+  "widths": [
+   400,
+   714
+  ]
+ },
+ "punaise-de-lit-adulte": {
+  "file": "punaise-de-lit-adulte.png",
+  "alt": "Punaise de lit adulte, brune et aplatie, sur un tissu blanc",
+  "origin": "capture-daa-c-cran-2026-06-02-121705-tFuHRZHi9NEGyPrP.png",
+  "w": 694,
+  "h": 379,
+  "widths": [
+   400,
+   694
+  ]
+ },
+ "punaise-de-lit-sur-bois": {
+  "file": "punaise-de-lit-sur-bois.png",
+  "alt": "Punaise de lit sur une surface en bois clair",
+  "origin": "capture-daa-c-cran-2026-06-02-121717-Hv0ksjSuP6usnNwI.png",
+  "w": 630,
+  "h": 328,
+  "widths": [
+   400,
+   630
+  ]
+ },
+ "traitement-salon": {
+  "file": "traitement-salon.png",
+  "alt": "Technicien traitant le sol d'un salon",
+  "origin": "capture-daa-c-cran-2026-06-02-131547-YTMZnApeUtz8foz7.png",
+  "w": 619,
+  "h": 498,
+  "widths": [
+   400,
+   619
+  ]
+ },
+ "technicien-salon-pulverisateur": {
+  "file": "technicien-salon-pulverisateur.png",
+  "alt": "Technicien en combinaison pulvérisant dans un salon",
+  "origin": "capture-daa-c-cran-2026-06-02-131614-GWS6N2JIKY15hzVw.png",
+  "w": 441,
+  "h": 450,
+  "widths": [
+   400,
+   441
+  ]
+ },
+ "deux-techniciens-canape": {
+  "file": "deux-techniciens-canape.png",
+  "alt": "Deux techniciens, l'un traitant un canapé, l'autre prenant des notes",
+  "origin": "capture-daa-c-cran-2026-06-02-133042-pgqoVDc6p8lj1QzN.png",
+  "w": 677,
+  "h": 446,
+  "widths": [
+   400,
+   677
+  ]
+ },
+ "traitement-matelas-redresse": {
+  "file": "traitement-matelas-redresse.png",
+  "alt": "Technicien traitant un matelas redressé contre un mur",
+  "origin": "capture-daa-c-cran-2026-06-02-133059-geGtnI9yOvzUd7x5.png",
+  "w": 577,
+  "h": 313,
+  "widths": [
+   400,
+   577
+  ]
+ },
+ "traitement-sommier-lattes": {
+  "file": "traitement-sommier-lattes.png",
+  "alt": "Traitement du dessous d'un sommier à lattes",
+  "origin": "capture-daa-c-cran-2026-06-02-141603-enPnMUloVXmWMf6a.png",
+  "w": 653,
+  "h": 384,
+  "widths": [
+   400,
+   653
+  ]
+ },
+ "vapeur-tete-de-lit": {
+  "file": "vapeur-tete-de-lit.png",
+  "alt": "Vapeur appliquée le long d'une tête de lit et d'un rideau",
+  "origin": "capture-daa-c-cran-2026-06-02-141620-Q8vrVpzRxVA2KPh1.png",
+  "w": 591,
+  "h": 456,
+  "widths": [
+   400,
+   591
+  ]
+ },
+ "traitement-sol-meuble": {
+  "file": "traitement-sol-meuble.png",
+  "alt": "Technicien traitant le sol au pied d'un meuble",
+  "origin": "capture-daa-c-cran-2026-06-02-142420-kbiFZvvwqYaAIVuX.png",
+  "w": 601,
+  "h": 369,
+  "widths": [
+   400,
+   601
+  ]
+ },
+ "pistolet-vapeur-matelas": {
+  "file": "pistolet-vapeur-matelas.png",
+  "alt": "Pistolet vapeur passé au ras d'un matelas infesté",
+  "origin": "capture-daa-c-cran-2026-06-02-142441-L21rH7LsqolXRbbP.png",
+  "w": 569,
+  "h": 409,
+  "widths": [
+   400,
+   569
+  ]
+ },
+ "inspection-matelas": {
+  "file": "inspection-matelas.png",
+  "alt": "Technicien soulevant un matelas pour inspecter le sommier",
+  "origin": "capture-daa-c-cran-2026-06-03-091548-6hAGSBjyK4I1Y8cJ.png",
+  "w": 548,
+  "h": 242,
+  "widths": [
+   400,
+   548
+  ]
+ },
+ "traitement-cadre-de-lit": {
+  "file": "traitement-cadre-de-lit.png",
+  "alt": "Technicien traitant un cadre de lit en bois",
+  "origin": "capture-daa-c-cran-2026-06-03-091610-pOcPlTtfcipBULia.png",
+  "w": 707,
+  "h": 448,
+  "widths": [
+   400,
+   707
+  ]
+ },
+ "decontamination-surface": {
+  "file": "decontamination-surface.png",
+  "alt": "Intervenant nettoyant à l'éponge une surface très souillée",
+  "origin": "capture-daa-c-cran-2026-06-03-094847-iCpj4VbWb8S6dtuE.png",
+  "w": 700,
+  "h": 398,
+  "widths": [
+   400,
+   700
+  ]
+ },
+ "tri-debarras-dechets": {
+  "file": "tri-debarras-dechets.png",
+  "alt": "Intervenant triant une pièce remplie de cartons et de déchets",
+  "origin": "capture-daa-c-cran-2026-06-03-094906-rZhcksyhkHTUro4X.png",
+  "w": 670,
+  "h": 394,
+  "widths": [
+   400,
+   670
+  ]
+ },
+ "equipe-nettoyage-cuisine": {
+  "file": "equipe-nettoyage-cuisine.png",
+  "alt": "Équipe en combinaison nettoyant une cuisine insalubre",
+  "origin": "capture-daa-c-cran-2026-06-06-104945-X7AaWJsCGAlH9IgK.png",
+  "w": 678,
+  "h": 405,
+  "widths": [
+   400,
+   678
+  ]
+ },
+ "mise-en-sac-dechets": {
+  "file": "mise-en-sac-dechets.png",
+  "alt": "Intervenant mettant des déchets en sac dans un logement encombré",
+  "origin": "capture-daa-c-cran-2026-06-06-105004-GeV2qOpHtP01B2op.png",
+  "w": 341,
+  "h": 341,
+  "widths": [
+   341
+  ]
+ },
+ "amas-dechets-piece": {
+  "file": "amas-dechets-piece.png",
+  "alt": "Amas de déchets montant jusqu'à mi-hauteur d'une pièce",
+  "origin": "capture-daa-c-cran-2026-06-06-110441-jty7QwNVk6yGGoFO.png",
+  "w": 655,
+  "h": 424,
+  "widths": [
+   400,
+   655
+  ]
+ },
+ "avant-apres-studio": {
+  "file": "avant-apres-studio.png",
+  "alt": "Studio encombré de déchets puis vidé et nettoyé, vue avant et après",
+  "origin": "capture-daa-c-cran-2026-06-06-110511-xbTd0rQQf6MNseB7.png",
+  "w": 491,
+  "h": 321,
+  "widths": [
+   400,
+   491
+  ]
+ },
+ "avant-apres-sejour": {
+  "file": "avant-apres-sejour.png",
+  "alt": "Séjour rempli de déchets puis entièrement vidé, vue avant et après",
+  "origin": "capture-daa-c-cran-2026-06-06-111424-4lqi4hNP54ELN8HL.png",
+  "w": 479,
+  "h": 317,
+  "widths": [
+   400,
+   479
+  ]
+ },
+ "avant-apres-cuisine": {
+  "file": "avant-apres-cuisine.png",
+  "alt": "Cuisine insalubre puis débarrassée et nettoyée, vue avant et après",
+  "origin": "capture-daa-c-cran-2026-06-06-111530-ZPpvmOJi91ml2N7Q.png",
+  "w": 737,
+  "h": 470,
+  "widths": [
+   400,
+   737
+  ]
+ },
+ "traitement-lit-chambre": {
+  "file": "traitement-lit-chambre.png",
+  "alt": "Technicien en combinaison traitant un sommier dans une chambre",
+  "origin": "capture-daa-c-cran-2026-06-11-111643-Vx5drMv74xOw8Jp9.png",
+  "w": 684,
+  "h": 417,
+  "widths": [
+   400,
+   684
+  ]
+ },
+ "traitement-mobilier-bois": {
+  "file": "traitement-mobilier-bois.png",
+  "alt": "Technicien traitant un meuble en bois à lattes",
+  "origin": "capture-daa-c-cran-2026-06-11-111702-WzGrSC0pfSQQiPJ7.png",
+  "w": 667,
+  "h": 468,
+  "widths": [
+   400,
+   667
+  ]
+ },
+ "vapeur-literie-taches": {
+  "file": "vapeur-literie-taches.png",
+  "alt": "Technicien passant la vapeur sur une literie marquée de déjections",
+  "origin": "capture-daa-c-cran-2026-06-11-112529-bsgYvDcFpDIekITg.png",
+  "w": 667,
+  "h": 454,
+  "widths": [
+   400,
+   667
+  ]
+ },
+ "traitement-canape-coffre": {
+  "file": "traitement-canape-coffre.png",
+  "alt": "Traitement de l'intérieur d'un canapé convertible",
+  "origin": "capture-daa-c-cran-2026-06-11-112544-wfLhHoWpZN3hpWtc.png",
+  "w": 679,
+  "h": 544,
+  "widths": [
+   400,
+   679
+  ]
+ },
+ "gaines-air-chaud-traitement-thermique": {
+  "file": "gaines-air-chaud-traitement-thermique.png",
+  "alt": "Gaines isolées raccordées à un générateur d'air chaud pour traitement thermique",
+  "origin": "capture-daa-c-cran-2026-06-11-113845-UZmOtabFF64FeHNG.png",
+  "w": 598,
+  "h": 423,
+  "widths": [
+   400,
+   598
+  ]
+ },
+ "vapeur-couture-matelas": {
+  "file": "vapeur-couture-matelas.png",
+  "alt": "Embout vapeur passé sur la couture d'un matelas",
+  "origin": "capture-daa-c-cran-2026-06-11-113905-XS0mjqblQWRn0br2.png",
+  "w": 610,
+  "h": 240,
+  "widths": [
+   400,
+   610
+  ]
+ },
+ "immeuble-residentiel": {
+  "file": "immeuble-residentiel.png",
+  "alt": "Immeuble d'habitation moderne en angle de rue",
+  "origin": "capture-daa-c-cran-2026-06-11-115140-XIo91p0jxPZoqQzy.png",
+  "w": 638,
+  "h": 394,
+  "widths": [
+   400,
+   638
+  ]
+ },
+ "chambre-appartement": {
+  "file": "chambre-appartement.png",
+  "alt": "Chambre d'appartement avec lit, placards et kitchenette",
+  "origin": "capture-daa-c-cran-2026-06-11-115219-MmpOPFbjYrl3WCx3.png",
+  "w": 703,
+  "h": 494,
+  "widths": [
+   400,
+   703
+  ]
+ },
+ "piqures-dos": {
+  "file": "piqures-dos.png",
+  "alt": "Piqûres rouges groupées dans le dos d'une personne",
+  "origin": "capture-daa-c-cran-2026-06-11-122450-RWSnQ7oI22B5ATOj.png",
+  "w": 585,
+  "h": 407,
+  "widths": [
+   400,
+   585
+  ]
+ },
+ "piqures-alignees-avant-bras": {
+  "file": "piqures-alignees-avant-bras.png",
+  "alt": "Trois piqûres rouges alignées sur un avant-bras",
+  "origin": "capture-daa-c-cran-2026-06-11-122504-iGdQGZcDZx5Sp6ZY.png",
+  "w": 675,
+  "h": 390,
+  "widths": [
+   400,
+   675
+  ]
+ },
+ "nid-de-frelons-asiatiques-actif": {
+  "file": "nid-de-frelons-asiatiques-actif.png",
+  "alt": "Nid de frelons sphérique couvert d'ouvrières",
+  "origin": "capture-daa-c-cran-2026-06-11-141046-K1lm1xN133eRXdae.png",
+  "w": 471,
+  "h": 378,
+  "widths": [
+   400,
+   471
+  ]
+ },
+ "evolution-nid-primaire": {
+  "file": "evolution-nid-primaire.png",
+  "alt": "Évolution d'un nid primaire de frelon asiatique, jour après jour",
+  "origin": "capture-daa-c-cran-2026-06-11-141110-kLz8zsQ09ZYKG8zH.png",
+  "w": 742,
+  "h": 416,
+  "widths": [
+   400,
+   742
+  ]
+ },
+ "coffre-volet-roulant-colonise": {
+  "file": "coffre-volet-roulant-colonise.png",
+  "alt": "Coffre de volet roulant ouvert, colonisé par des insectes",
+  "origin": "capture-daa-c-cran-2026-06-11-142049-ajTILpGMrvwsdf0d.png",
+  "w": 610,
+  "h": 389,
+  "widths": [
+   400,
+   610
+  ]
+ },
+ "nid-angle-fenetre": {
+  "file": "nid-angle-fenetre.png",
+  "alt": "Nid accroché dans l'angle supérieur d'une fenêtre",
+  "origin": "capture-daa-c-cran-2026-06-11-142210-49VWGN2GM5pHMTAZ.png",
+  "w": 690,
+  "h": 390,
+  "widths": [
+   400,
+   690
+  ]
+ },
+ "nid-guepes-encadrement": {
+  "file": "nid-guepes-encadrement.png",
+  "alt": "Nid de guêpes ouvert installé dans un encadrement métallique",
+  "origin": "capture-daa-c-cran-2026-06-21-115302-PXVvoSjAh6mn5KRE.png",
+  "w": 675,
+  "h": 500,
+  "widths": [
+   400,
+   675
+  ]
+ },
+ "nid-sous-avancee-de-toit": {
+  "file": "nid-sous-avancee-de-toit.png",
+  "alt": "Gros nid de frelons sous une avancée de toit en tuiles",
+  "origin": "capture-daa-c-cran-2026-06-21-122806-BkYDswUN5ZC8E7Oz.png",
+  "w": 664,
+  "h": 381,
+  "widths": [
+   400,
+   664
+  ]
+ },
+ "nid-sous-tuiles": {
+  "file": "nid-sous-tuiles.png",
+  "alt": "Nid de frelons visible sous des tuiles soulevées",
+  "origin": "capture-daa-c-cran-2026-06-21-122829-9dopk9rSkc295f8U.png",
+  "w": 594,
+  "h": 323,
+  "widths": [
+   400,
+   594
+  ]
+ },
+ "ventilateur-traitement-thermique": {
+  "file": "ventilateur-traitement-thermique.png",
+  "alt": "Ventilateur et flexibles utilisés pour un traitement thermique",
+  "origin": "capture-daa-c-cran-2026-06-21-130657-YlKB3N4F9NroXMDL.png",
+  "w": 712,
+  "h": 388,
+  "widths": [
+   400,
+   712
+  ]
+ },
+ "remorque-traitement-thermique": {
+  "file": "remorque-traitement-thermique.png",
+  "alt": "Unité mobile de chauffage raccordée à des tuyaux pour traitement thermique",
+  "origin": "capture-daa-c-cran-2026-06-21-130728-fCP276QfPdCQDGyd.png",
+  "w": 671,
+  "h": 439,
+  "widths": [
+   400,
+   671
+  ]
+ },
+ "logo-hygiene-hexagone": {
+  "file": "logo-hygiene-hexagone.png",
+  "alt": "Logo Hygiène Hexagone, nuisibles et nettoyage",
+  "origin": "chatgpt_image_13_mars_2026__13_31_28-removebg-preview-YnAMSRui8Hzso8OP.png",
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ]
+ },
+ "desinfection-interieur": {
+  "file": "desinfection-interieur.jpg",
+  "alt": "Intervenant en combinaison désinfectant un séjour par nébulisation",
+  "origin": "coronavirus-decontamination-disinfection-living-room-4205628.jpeg",
+  "w": 3840,
+  "h": 2160,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "campagne-francaise": {
+  "file": "campagne-francaise.jpg",
+  "alt": "Vue aérienne d'une campagne vallonnée avec champs et hameaux",
+  "origin": "photo-1469806580075-c8309682eaeb.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "bloc-notes-stylo": {
+  "file": "bloc-notes-stylo.jpg",
+  "alt": "Bloc-notes et stylo-plume posés sur une table en bois",
+  "origin": "photo-1471107340929-a87cd0f5b5f3.jpg",
+  "w": 1920,
+  "h": 1442,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "frelon-europeen-face": {
+  "file": "frelon-europeen-face.jpg",
+  "alt": "Tête de frelon européen en gros plan sur une fleur rouge",
+  "origin": "photo-1503162235267-519716042c12.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "village-vu-du-ciel": {
+  "file": "village-vu-du-ciel.jpg",
+  "alt": "Village vu du ciel, toits de tuiles et jardins",
+  "origin": "photo-1503346359167-984a891788fd.jpg",
+  "w": 1920,
+  "h": 1439,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "nid-polistes-grillage": {
+  "file": "nid-polistes-grillage.jpg",
+  "alt": "Nid de guêpes polistes accroché à un grillage",
+  "origin": "photo-1504976462146-b05639c41c8c.jpg",
+  "w": 1920,
+  "h": 2560,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "rat-trottoir": {
+  "file": "rat-trottoir.jpg",
+  "alt": "Rat près d'un gobelet abandonné sur un trottoir",
+  "origin": "photo-1510833606101-ca2953c586a5.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "frelon-sur-branche": {
+  "file": "frelon-sur-branche.jpg",
+  "alt": "Frelon européen agrippé à une branche",
+  "origin": "photo-1535151520507-8d0f8eaffe55.jpg",
+  "w": 1920,
+  "h": 1283,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "guepe-en-vol": {
+  "file": "guepe-en-vol.jpg",
+  "alt": "Guêpe en vol à l'approche d'un support",
+  "origin": "photo-1542438398-975b710c7a56.jpg",
+  "w": 1920,
+  "h": 1536,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "accueil-client": {
+  "file": "accueil-client.jpg",
+  "alt": "Femme souriante à un comptoir d'accueil",
+  "origin": "photo-1556745753-b2904692b3cd.jpg",
+  "w": 1920,
+  "h": 1442,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "guepe-au-sol": {
+  "file": "guepe-au-sol.jpg",
+  "alt": "Guêpe posée sur un sol caillouteux",
+  "origin": "photo-1557245606-e4cfea93616c.jpg",
+  "w": 1920,
+  "h": 1105,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "rat-brun-nourriture": {
+  "file": "rat-brun-nourriture.jpg",
+  "alt": "Rat brun en train de manger",
+  "origin": "photo-1565618953310-18439a7d4609.jpg",
+  "w": 1920,
+  "h": 1432,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "interieur-lumineux": {
+  "file": "interieur-lumineux.jpg",
+  "alt": "Intérieur clair et dégagé avec un canapé au fond d'une arche",
+  "origin": "photo-1567016376408-0226e4d0c1ea.jpg",
+  "w": 1920,
+  "h": 2880,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "rat-graines-abri": {
+  "file": "rat-graines-abri.jpg",
+  "alt": "Rat sous un abri de jardin, entouré de graines",
+  "origin": "photo-1575378064390-5a323bbac5d7.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "poliste-sur-nid": {
+  "file": "poliste-sur-nid.jpg",
+  "alt": "Guêpe poliste sur un petit nid à alvéoles ouvertes",
+  "origin": "photo-1580970196511-1a12d3e64c4f.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "rongeur-sous-meuble": {
+  "file": "rongeur-sous-meuble.jpg",
+  "alt": "Rongeur gris caché sous un meuble",
+  "origin": "photo-1587404688696-048e51ee79e2.jpg",
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "telephone-bureau": {
+  "file": "telephone-bureau.jpg",
+  "alt": "Téléphone fixe posé sur un bureau",
+  "origin": "photo-1587560699334-bea93391dcef.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "debut-nid-guepes": {
+  "file": "debut-nid-guepes.jpg",
+  "alt": "Début de nid de guêpes sous un rebord",
+  "origin": "photo-1596765453631-a34e2b21958d.jpg",
+  "w": 1920,
+  "h": 1920,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "frelon-sur-raisin": {
+  "file": "frelon-sur-raisin.jpg",
+  "alt": "Frelon européen sur un grain de raisin",
+  "origin": "photo-1600366776060-2f7acc36760e.jpg",
+  "w": 1920,
+  "h": 1195,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "frelon-feuille": {
+  "file": "frelon-feuille.jpg",
+  "alt": "Frelon européen posé sur un feuillage",
+  "origin": "photo-1601819709552-a027ebf785bf.jpg",
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "nid-guepes-avant-toit": {
+  "file": "nid-guepes-avant-toit.jpg",
+  "alt": "Nid de guêpes à alvéoles ouvertes sous un avant-toit",
+  "origin": "photo-1602173051717-26e91ecf7a77.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "guepe-sur-fleur": {
+  "file": "guepe-sur-fleur.jpg",
+  "alt": "Guêpe posée sur une fleur rose pâle",
+  "origin": "photo-1613985977767-81bf2e7e842d.jpg",
+  "w": 1920,
+  "h": 1321,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "nid-dans-nichoir": {
+  "file": "nid-dans-nichoir.jpg",
+  "alt": "Nid débordant d'un nichoir fixé à un tronc",
+  "origin": "photo-1634399400683-d0b6feccc429.jpg",
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "guepe-fleurs-jaunes": {
+  "file": "guepe-fleurs-jaunes.jpg",
+  "alt": "Guêpe poliste sur des fleurs jaunes",
+  "origin": "photo-1644809649633-c69455c40f19.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "rat-dresse-jardin": {
+  "file": "rat-dresse-jardin.jpg",
+  "alt": "Rat dressé sur ses pattes arrière près d'un arbre",
+  "origin": "photo-1652035977427-28659be2db0d.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "guepe-face-feuille": {
+  "file": "guepe-face-feuille.jpg",
+  "alt": "Guêpe de face au bord d'une feuille",
+  "origin": "photo-1652489993679-2129c92ff825.jpg",
+  "w": 1920,
+  "h": 1536,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "guepe-ecorce": {
+  "file": "guepe-ecorce.jpg",
+  "alt": "Guêpe agrippée à une écorce",
+  "origin": "photo-1658834987762-d0d7df036487.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "frelon-cavite-arbre": {
+  "file": "frelon-cavite-arbre.jpg",
+  "alt": "Frelon européen à l'entrée d'une cavité d'arbre",
+  "origin": "photo-1658925480915-c80e674ba242.jpg",
+  "w": 1920,
+  "h": 1225,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "frelon-en-vol-arbre": {
+  "file": "frelon-en-vol-arbre.jpg",
+  "alt": "Frelon européen en vol devant l'entrée de son nid dans un arbre",
+  "origin": "photo-1658925480921-793facae5f9a.jpg",
+  "w": 1920,
+  "h": 1346,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "rat-bord-eau": {
+  "file": "rat-bord-eau.jpg",
+  "alt": "Rat brun au bord de l'eau",
+  "origin": "photo-1667835153964-3801049e5bf5.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "bureau-equipe": {
+  "file": "bureau-equipe.jpg",
+  "alt": "Collaborateurs au travail dans un bureau partagé",
+  "origin": "photo-1678458536113-839133647b4a.jpg",
+  "w": 1920,
+  "h": 721,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "guepe-lierre": {
+  "file": "guepe-lierre.jpg",
+  "alt": "Guêpe butinant des fleurs de lierre",
+  "origin": "photo-1686583138100-3faef268868f.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "deux-rats-graines": {
+  "file": "deux-rats-graines.jpg",
+  "alt": "Deux rongeurs mangeant des graines sur un muret",
+  "origin": "photo-1688577985002-049d8059c022.jpg",
+  "w": 1920,
+  "h": 1467,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "poliste-feuille-verte": {
+  "file": "poliste-feuille-verte.jpg",
+  "alt": "Guêpe poliste posée sur une feuille verte",
+  "origin": "photo-1690078024279-14e0aa66a9cf.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "frelon-europeen-gros-plan": {
+  "file": "frelon-europeen-gros-plan.jpg",
+  "alt": "Frelon européen en gros plan sur fond gris",
+  "origin": "photo-1690968316750-fdd16875471e.jpg",
+  "w": 1920,
+  "h": 1080,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "hymenoptere-orange-noir": {
+  "file": "hymenoptere-orange-noir.jpg",
+  "alt": "Hyménoptère noir et orangé sur fond clair",
+  "origin": "photo-1691174046605-e9c05467c148.jpg",
+  "w": 1920,
+  "h": 2400,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "frelon-sur-pomme": {
+  "file": "frelon-sur-pomme.jpg",
+  "alt": "Frelon européen sur un fruit mûr",
+  "origin": "photo-1695630191575-1df07aa5a80f.jpg",
+  "w": 1920,
+  "h": 1282,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "rat-bois-mort": {
+  "file": "rat-bois-mort.jpg",
+  "alt": "Rat longeant un tas de bois",
+  "origin": "photo-1696017992968-ce887d4f5734.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "frelon-thorax-sombre": {
+  "file": "frelon-thorax-sombre.jpg",
+  "alt": "Frelon à bande jaune posé sur un muret",
+  "origin": "photo-1707992748067-b9a148774ef5.jpg",
+  "w": 1920,
+  "h": 1562,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "frelon-muret": {
+  "file": "frelon-muret.jpg",
+  "alt": "Frelon au corps brun rouge sur un rebord de pierre",
+  "origin": "photo-1707992748165-ab41e8beb686.jpg",
+  "w": 1920,
+  "h": 1303,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "souris-pelouse": {
+  "file": "souris-pelouse.jpg",
+  "alt": "Petit rongeur dans une pelouse",
+  "origin": "photo-1715424081449-eb6ef01f21d3.jpg",
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "rat-vegetation": {
+  "file": "rat-vegetation.jpg",
+  "alt": "Rat observant depuis un massif de végétation",
+  "origin": "photo-1719916560083-a2b73c6c3e4b.jpg",
+  "w": 1920,
+  "h": 1329,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "guepes-nid-suspendu": {
+  "file": "guepes-nid-suspendu.jpg",
+  "alt": "Deux guêpes sur un petit nid suspendu",
+  "origin": "photo-1724346598424-c4b9e3b5bf76.jpg",
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "guepe-feuillage-sombre": {
+  "file": "guepe-feuillage-sombre.jpg",
+  "alt": "Guêpe sur une grande feuille",
+  "origin": "photo-1724918966886-b917acc49a3c.jpg",
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "frelon-tronc": {
+  "file": "frelon-tronc.jpg",
+  "alt": "Frelon posé sur un tronc d'arbre",
+  "origin": "photo-1725299559718-5ba7371da3af.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "guepe-arbuste": {
+  "file": "guepe-arbuste.jpg",
+  "alt": "Guêpe posée sur un arbuste",
+  "origin": "photo-1738624497347-862572d227c1.jpg",
+  "w": 1920,
+  "h": 1280,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "guepe-rouge-alveoles": {
+  "file": "guepe-rouge-alveoles.jpg",
+  "alt": "Guêpe rousse sur les alvéoles de son nid",
+  "origin": "photo-1748062444432-46aed91134e8.jpg",
+  "w": 1920,
+  "h": 2645,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "coupe-nid-guepes": {
+  "file": "coupe-nid-guepes.jpg",
+  "alt": "Nid de guêpes ouvert montrant les étages d'alvéoles",
+  "origin": "photo-1759392168358-3e8e7fd91a81.jpg",
+  "w": 1920,
+  "h": 1446,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "nid-frelons-cime": {
+  "file": "nid-frelons-cime.jpg",
+  "alt": "Nid de frelons sphérique à la cime d'un arbre sans feuilles",
+  "origin": "photo-1763684580486-82f1eca45b29.jpg",
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "nid-frelons-branches": {
+  "file": "nid-frelons-branches.jpg",
+  "alt": "Gros nid de frelons suspendu dans des branches nues",
+  "origin": "photo-1763684580524-149bc6bfc2cc.jpg",
+  "w": 1920,
+  "h": 1440,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "guepe-sur-fleur-orange": {
+  "file": "guepe-sur-fleur-orange.jpg",
+  "alt": "Guêpe butinant une fleur jaune orangé",
+  "origin": "photo-1764099380044-573e0663b290.jpg",
+  "w": 1920,
+  "h": 1536,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "alveoles-nid-gros-plan": {
+  "file": "alveoles-nid-gros-plan.jpg",
+  "alt": "Alvéoles d'un nid de guêpes en gros plan",
+  "origin": "photo-1771123457542-20380d9313cd.jpg",
+  "w": 1920,
+  "h": 1482,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600,
+   1600
+  ]
+ },
+ "preparation-chambre-traitement": {
+  "file": "preparation-chambre-traitement.webp",
+  "alt": "Technicien débâchant une literie avant un traitement dans un appartement",
+  "origin": "preparation-traitement-punaises-GcktZVb1tgTvfdoi.webp",
+  "w": 1200,
+  "h": 675,
+  "widths": [
+   400,
+   800,
+   1200
+  ]
+ }
+}
