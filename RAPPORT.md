@@ -1,6 +1,23 @@
 # Rapport de refonte, 30 décembre 2026
 
-## À faire avant la mise en ligne
+## Renforcement SEO et GEO, 30 décembre 2026
+
+Mesuré par `python3 tools/audit.py` (grille interne de 12 critères ; elle juge les pages, pas leur position réelle).
+
+| Critère | Avant | Après |
+| --- | --- | --- |
+| Score moyen de la grille | 65/100 | 92/100 |
+| Longueur moyenne des articles | 604 mots | 911 mots |
+| Articles citant une source officielle | 11 sur 62 | 62 sur 62 |
+| Articles avec cinq questions en FAQ | 0 | 62 |
+| Texte dupliqué entre articles | 3,8 % | 3,4 % |
+
+- **Accès des robots, à vérifier chez Hostinger.** Des requêtes de test se présentant comme `bingbot` et `Applebot` reçoivent une erreur 403 du CDN, et `GPTBot` une erreur 429. Le `robots.txt` autorise tout. Le CDN peut bloquer seulement les faux robots : Bing Webmaster Tools permet de trancher.
+- **Aide du Département 13.** Elle exige une entreprise de la liste départementale. Vérifiez si vous y figurez.
+- **Fréjus et Saint-Raphaël.** L'agglomération détruit elle-même les nids de frelons asiatiques signalés. Les articles le disent.
+- **Sources.** Les informations viennent d'une recherche web ; les pages officielles n'ont pas pu être ouvertes depuis cet environnement. Relisez les conditions des aides au début de chaque saison.
+
+## À faire par le propriétaire du site
 
 Ces points demandent une décision ou un document que le site actuel ne fournit pas.
 
@@ -35,7 +52,7 @@ Ces points demandent une décision ou un document que le site actuel ne fournit 
 
 ## Ce qui a été réécrit ou retiré
 
-Les 62 articles ont été entièrement réécrits, chacun avec un angle propre. Ils sont souvent plus courts, car les paragraphes répétés d'une ville à l'autre ont disparu.
+Les 62 articles ont été entièrement réécrits, chacun avec un angle propre. Les paragraphes répétés d'une ville à l'autre ont disparu.
 
 Retiré, faute de preuve ou parce que c'était inexact :
 - « leader », « résultats garantis », « reconnus par les ARS », produits « sans danger » (formulation interdite pour les biocides) ;

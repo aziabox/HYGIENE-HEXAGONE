@@ -120,10 +120,29 @@ def bloglist(x):
         "cafards": "Traiter les blattes en appartement ou en restaurant, et repérer le défaut du bâtiment qui les entretient.",
         "nettoyage": "Aider un proche, organiser un débarras, faire désinfecter un logement après un décès.",
     }
+    key = {
+        "punaises": [("Quel prix ?", "À partir de 120 € par passage, deux à trois passages, ou 1 200 € HT en traitement thermique.", "pdl-courbevoie", "Prix et exemples de budget"),
+                     ("Comment être sûr ?", "Cherchez points noirs, mues et insectes bruns de 4 à 7 mm sur le sommier et la tête de lit.", "pdl-boulogne", "Méthode d'inspection"),
+                     ("Qui paie en location ?", "Le bailleur en principe, sauf s'il prouve la responsabilité du locataire.", "pdl-levallois", "Droits et recours"),
+                     ("Comment s'en débarrasser ?", "Isoler le linge, préparer les pièces, traiter, puis contrôler pendant plusieurs semaines.", "pdl-nanterre", "Guide complet en cinq étapes")],
+        "frelons": [("Quel prix ?", "À partir de 120 € pour un nid accessible. La hauteur et l'accès font varier le devis.", "fre-hyeres", "Détail des tarifs"),
+                    ("Quelle espèce ?", "Le frelon asiatique est presque noir avec des pattes jaunes. L'entrée de son nid est sur le côté.", "fre-talence", "Guide visuel"),
+                    ("Quelle aide ?", "Dans les Bouches-du-Rhône, la moitié du prix jusqu'à 100 € pour un nid de frelons asiatiques, sous conditions.", "fre-aubagne", "Démarches et documents"),
+                    ("Une piqûre ?", "Gêne respiratoire, malaise ou piqûre dans la bouche : appelez le 15.", "fre-begles", "Gestes d'urgence")],
+        "rongeurs": [("Quel prix ?", "À partir de 120 €, diagnostic gratuit. Le nombre de visites et les accès à fermer comptent.", "rat-paris", "Prix par type de lieu"),
+                     ("Pourquoi reviennent-ils ?", "Parce qu'un passage reste ouvert : 6 mm suffisent à une souris, 2 cm à un rat.", "rat-marseille", "Points à fermer"),
+                     ("Quel piège ?", "Une tapette contre la plinthe, l'appât côté mur, plusieurs pièges à la fois.", "rat-nice", "Comparatif des pièges")],
+        "cafards": [("Quel prix ?", "À partir de 120 € au gel, diagnostic gratuit.", "cafards-lyon", "Prix et préparation"),
+                    ("Logement dégradé ?", "Prévenez le bailleur par écrit, puis le service d'hygiène de la commune.", "nuisibles-strasbourg", "Démarches")],
+        "nettoyage": [("Quel prix ?", "Sur devis : le volume, l'accès et l'état sanitaire déterminent le montant.", "dio-strasbourg", "Calculer le volume"),
+                      ("Comment aider un proche ?", "Cherchez son accord et associez médecin, travailleur social et famille.", "dio-toulouse", "Conseils et aides"),
+                      ("Après un décès ?", "Le nettoyage revient à la famille ou au propriétaire, pas aux services funéraires.", "dio-nice", "Démarches dans l'ordre")],
+    }
+    keys = lambda k: '<ul class="keys">' + "".join(f'<li><h3>{typo(q)}</h3><p>{typo(r)}</p><a href="{x["href"](a)}">{typo(l)}</a></li>' for q, r, a, l in key[k]) + "</ul>"
     trail = [("Accueil", "/"), ("Conseils", "/blog-list")]
     by = {k: [a for a in x["ARTS"].values() if a["cat"] == k] for k in CATS}
     nav = "".join(f'<li><a href="#{k}">{c["name"]} <span>{len(by[k])}</span></a></li>' for k, c in CATS.items())
-    secs = "".join(f'<section class="sec list" id="{k}"><div class="wrap"><header class="sec-h"><h2>{c["name"]}</h2><p>{typo(intros[k])}</p></header><ul class="cards">{"".join(x["card"](a) for a in sorted(by[k], key=lambda a: a["pub"], reverse=True))}</ul></div></section>' for k, c in CATS.items())
+    secs = "".join(f'<section class="sec list" id="{k}"><div class="wrap"><header class="sec-h"><h2>{c["name"]}</h2><p>{typo(intros[k])}</p></header>{keys(k)}<ul class="cards">{"".join(x["card"](a) for a in sorted(by[k], key=lambda a: a["pub"], reverse=True))}</ul></div></section>' for k, c in CATS.items())
     body = pagehead(x, "Conseils contre les nuisibles et pour le nettoyage", typo("Des réponses pratiques, rédigées par situation et par ville. Choisissez un thème."), "bloc-notes-stylo", trail) + f'<nav class="chips" aria-label="Thèmes"><div class="wrap"><ul>{nav}</ul></div></nav>' + secs
     items = [a for k in CATS for a in sorted(by[k], key=lambda a: a["pub"], reverse=True)]
     g = x["webpage"]("/blog-list", title, desc, trail, "CollectionPage", mainEntity={"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{x['U']}/{a['slug']}", "name": plain(a["h1"])} for i, a in enumerate(items)]})

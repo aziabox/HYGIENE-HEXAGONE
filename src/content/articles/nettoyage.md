@@ -29,12 +29,32 @@ Ces démarches prennent du temps. Rien n'empêche d'organiser le nettoyage avant
 7. **Traitement des odeurs** et remise des clés.
 ## Combien coûte le nettoyage ?
 Il n'existe pas de prix unique. Le devis dépend du volume en mètres cubes, de l'état des surfaces, de l'étage, de l'ascenseur et du nombre de jours. Il est gratuit et confidentiel. Demandez au CCAS, à la caisse de retraite ou à la mutuelle si une aide est possible.
+## Diogène, syllogomanie, incurie : quelles différences ?
+| Terme | Ce qu'il décrit |
+| Syndrome de Diogène | Négligence de soi et du logement, isolement, souvent refus d'aide |
+| Syllogomanie | Accumulation d'objets et impossibilité de s'en séparer |
+| Incurie dans l'habitat | Constat sur le logement, sans diagnostic médical |
+| Syndrome de Noé | Accumulation d'animaux au-delà des capacités de soin |
+Les services publics parlent souvent d'incurie, plus neutre. Ce mot évite de coller une maladie à une personne qui n'a pas été examinée. Employez-le dans un signalement.
+## Quelles aides demander à Toulouse ?
+1. **Le CCAS** pour un accompagnement social et une éventuelle aide financière.
+2. **La caisse de retraite ou la mutuelle** pour une aide à domicile après le nettoyage.
+3. **Le médecin traitant** pour l'évaluation de la santé.
+4. **Le Département** si une perte d'autonomie peut ouvrir droit à l'allocation personnalisée d'autonomie.
+5. **L'Adil de la Haute-Garonne** pour les questions de bail.
+Aucune aide nationale ne paie automatiquement ce type de nettoyage. Un devis précis accélère l'examen d'une demande : nous l'établissons gratuitement.
+## Comment préparer la première visite ?
+Choisissez une heure où la personne est disponible et présentez le technicien par son prénom. Une seule pièce peut suffire à commencer. Préparez une boîte marquée « on garde » et laissez l'occupant y déposer les premiers objets. Évitez d'inviter toute la famille. Pour comprendre le calcul du prix, lisez [le détail d'un devis](@dio-strasbourg).
 ? Peut-on vider le logement sans l'accord de l'occupant ?
 Non, sauf décision d'une autorité ou d'un juge. Même un propriétaire ne peut pas entrer et vider un logement loué de son propre chef.
 ? L'intervention est-elle discrète ?
 Oui. Nos véhicules ne portent pas de marquage, et les sacs sont fermés avant de quitter le logement.
 ? Comment éviter une rechute ?
 Un suivi régulier, une aide à domicile et des visites amicales comptent davantage que le nettoyage lui-même. Prévoyez-les avant la fin du chantier.
+? Combien de personnes sont concernées par le syndrome de Diogène ?
+On ne le sait pas précisément en France. L'estimation d'environ une personne sur 2 000 circule, mais aucune étude nationale ne la confirme.
+? Un nettoyage peut-il se faire en plusieurs fois ?
+Oui, et c'est parfois préférable pour une personne qui vit sur place. Le chantier coûte un peu plus en déplacements, mais l'accord dure mieux.
 
 === debarras-nantes
 slug: debarras-logement-insalubre-a-nantes
@@ -68,12 +88,38 @@ Les travaux de plomb, d'amiante, d'électricité ou de plomberie doivent être c
 Gardez les photos datées de chaque pièce, l'état des lieux, le devis signé, la facture détaillée et le certificat de décontamination. Ces documents servent face à l'ancien locataire, à l'assureur, aux impôts ou à l'administration.
 ## Quel budget prévoir à Nantes ?
 Le devis dépend du volume, de l'état sanitaire et de l'accès. Dans le centre ancien, une rue étroite peut imposer une autorisation de stationnement et un portage à la main. À Doulon ou Bellevue, un ascenseur en panne pèse davantage que la surface. Envoyez-nous des photos et l'étage pour une première estimation.
+## Comment estimer le prix d'un débarras à Nantes ?
+Évaluez d'abord le volume. Un camion de déménagement courant contient environ 20 m³. Une chambre remplie à mi-hauteur représente souvent 10 à 15 m³. Notez ensuite l'étage, la largeur de l'escalier et la distance jusqu'au véhicule.
+| Ce qui alourdit le devis | Ce qui l'allège |
+| Déchets souillés ou dangereux | Objets secs et triés |
+| Quatrième étage sans ascenseur | Rez-de-chaussée |
+| Rue sans stationnement | Cour ou garage accessible |
+| Recherche de documents | Liste courte et précise |
+| Rongeurs ou insectes | Logement déjà traité |
+Nous confirmons le montant après visite ou sur photos. Des meubles vendables peuvent parfois réduire la dépense, à condition d'être évalués avant le chantier.
+## Dans quel ordre faire intervenir les entreprises ?
+1. Commissaire de justice, si un constat est nécessaire.
+2. Débarras et évacuation.
+3. Traitement des nuisibles.
+4. Nettoyage et désinfection.
+5. Diagnostics, dont l'amiante et le plomb selon l'âge du bâtiment.
+6. Électricité, plomberie, menuiserie, peinture.
+Appeler le peintre avant la désinfection oblige souvent à recommencer. Si vous suspectez de l'amiante, faites vérifier les matériaux avant toute dépose.
+## Succession, squat, location : trois précautions
+**Succession.** Mettez-vous d'accord entre héritiers et photographiez avant de jeter.
+**Squat.** Attendez que la libération des lieux soit légale, puis sécurisez les accès.
+**Location.** Comparez chaque pièce avec l'état des lieux d'entrée.
+Pour une copropriété, notre page sur [le rôle du syndic](@dio-toulon) complète ces points.
 ? Qui paie le débarras d'un logement loué ?
 Le propriétaire avance généralement les frais. Il peut demander le remboursement au locataire si l'état des lieux démontre sa responsabilité, notamment sur le dépôt de garantie.
 ? Le nettoyage suffit-il à faire lever un arrêté ?
 Seulement si l'arrêté ne prescrit rien d'autre. L'autorité vérifie l'ensemble des mesures avant de prononcer la levée.
 ? Que deviennent les objets de valeur retrouvés ?
 Ils sont mis de côté et vous sont remis. Indiquez-nous à l'avance ce qu'il faut rechercher en priorité.
+? Le débarras d'un logement est-il déductible des revenus fonciers ?
+Certaines dépenses d'entretien peuvent l'être pour un bailleur au régime réel. Demandez à votre comptable ou au service des impôts, facture détaillée à l'appui.
+? Combien de temps faut-il pour vider un appartement ?
+Un T2 peu encombré se vide en une journée environ. Un logement insalubre plein peut demander plusieurs jours, désinfection comprise.
 
 === dio-strasbourg
 slug: nettoyage-syndrome-de-diogene-a-strasbourg-intervention-rapide-et-discrete
@@ -104,12 +150,34 @@ L'ozone est un gaz oxydant qui agit sur les odeurs incrustées, là où un parfu
 ## Combien de temps dure l'intervention ?
 Un studio peut être vidé et nettoyé en une à deux journées. Une grande maison en demande davantage. À la Krutenau ou à la Petite France, les ruelles et les escaliers étroits allongent le portage : nous prévoyons le stationnement à l'avance.
 Pour un logement où des insectes ou des rongeurs se sont installés, lisez nos explications sur la [lutte anti-nuisibles à Strasbourg](@nuisibles-strasbourg).
+## Exemple : comment calculer le volume d'un logement ?
+| Pièce | Surface | Hauteur moyenne | Volume |
+| Séjour | 20 m² | 0,8 m | 16 m³ |
+| Chambre | 12 m² | 1 m | 12 m³ |
+| Cuisine | 8 m² | 0,5 m | 4 m³ |
+| Couloir | 5 m² | 0,4 m | 2 m³ |
+| **Total** | 45 m² | | **34 m³** |
+Ce calcul surestime parfois le réel, car les objets laissent des vides. Il donne pourtant un ordre de grandeur pour comparer deux entreprises. Demandez à chacune le volume retenu : un prix bas repose souvent sur un volume sous-évalué.
+## Que doit contenir un devis de nettoyage Diogène ?
+- Le volume estimé et ce qui se passe s'il est dépassé.
+- Les pièces, la cave et le balcon inclus.
+- La destination des déchets et des objets conservés.
+- Le nettoyage, la désinfection et le traitement des odeurs, sur des lignes séparées.
+- Le traitement éventuel contre les insectes ou les rongeurs.
+- La durée prévue, l'équipe et le prix TTC.
+Un forfait d'une seule ligne empêche toute comparaison et complique les discussions en fin de chantier.
+## Qui peut financer le nettoyage à Strasbourg ?
+La personne concernée paie en premier lieu, seule ou avec son représentant légal. La famille peut participer sans y être toujours obligée. Le CCAS, une caisse de retraite ou un fonds d'aide au logement peut intervenir après étude du dossier. Faites la demande avant de signer. Si la situation touche une personne qui refuse toute aide, commencez par [ces conseils](@dio-toulouse).
 ? Les voisins sauront-ils pourquoi vous venez ?
 Nous ne donnons aucune information à des tiers. Les véhicules sont neutres et les sacs opaques.
 ? Peut-on intervenir sans que la famille soit présente ?
 Oui, après la visite et la validation de la liste de tri. Convenez au moment du devis de la façon dont vous souhaitez être tenu informé.
 ? L'assurance prend-elle en charge ce nettoyage ?
 Rarement. Certaines garanties d'assistance ou aides sociales peuvent contribuer. Vérifiez votre contrat et interrogez le CCAS.
+? Quel est le prix au mètre cube ?
+Il n'y a pas de tarif unique : l'accès, la nature des déchets et le tri font varier le montant. Comparez le total, à volume identique.
+? Peut-on vendre les objets de valeur pour payer le chantier ?
+Oui, avec l'accord du propriétaire des biens ou de son représentant. Faites-les estimer par un professionnel avant toute vente.
 
 === dio-cannes
 slug: nettoyage-syndrome-de-diogene-et-apres-deces-a-cannes-06-or-entreprise-de-desinfection
@@ -139,12 +207,27 @@ Le volume devient la difficulté principale. Dans les résidences de la Croisett
 ## Peut-on louer ou vendre ensuite ?
 Une fois vidé, propre et désinfecté, le logement peut être visité par un artisan ou une agence. Des peintures, un sol ou une cuisine sont parfois à reprendre. Nous vous indiquons ce que nous avons constaté, sans nous substituer aux diagnostics obligatoires.
 Si vous avez besoin de comprendre le déroulement des premières heures, notre page sur le [nettoyage après décès à Nice](@dio-nice) les détaille.
+## Combien coûte un nettoyage après décès ou Diogène à Cannes ?
+Chaque chantier est chiffré sur devis gratuit. Pour un décès, le prix dépend du temps écoulé, de la surface touchée et des matériaux à retirer. Pour un logement encombré, il dépend surtout du volume et de l'accès. Demandez que ces deux postes soient séparés s'ils se cumulent : l'assureur ou le notaire pourra traiter chaque partie.
+## Que peut faire la famille depuis l'étranger ou une autre ville ?
+| À distance | Sur place, par un tiers |
+| Signer un mandat simple | Remettre et récupérer les clés |
+| Valider le devis par courriel | Ouvrir au technicien |
+| Dresser la liste des objets recherchés | Relever les compteurs |
+| Prévenir l'assureur et le syndic | Recevoir les cartons conservés |
+Choisissez un interlocuteur unique dans la famille. Des consignes contradictoires sur le tri retardent le chantier et créent des tensions.
+## Régler les frais engage-t-il dans la succession ?
+Certains actes peuvent être interprétés comme une acceptation de la succession, par exemple disposer des biens du défunt. Si vous hésitez à accepter, interrogez le notaire **avant** de vider le logement ou de vendre un meuble. Les mesures urgentes de conservation et d'hygiène ne posent pas les mêmes questions, mais demandez-lui de le confirmer par écrit. Les premières démarches sont expliquées dans [notre page de Nice](@dio-nice).
 ? L'assurance couvre-t-elle le nettoyage après décès ?
 Certains contrats habitation ou obsèques le prévoient, d'autres non. Demandez une réponse écrite et envoyez notre devis à l'assureur avant l'intervention.
 ? Faut-il que nous soyons présents ?
 Non. Un mandataire, un notaire, une agence ou un gardien peut remettre les clés avec votre accord.
 ? Intervenez-vous autour de Cannes ?
 Oui, à Antibes, Mandelieu-la-Napoule, Grasse, Mougins et Nice.
+? Faut-il résilier l'assurance du logement tout de suite ?
+Non. Le contrat continue en général après le décès. Prévenez l'assureur et gardez une couverture tant que le logement n'est pas vendu ou rendu.
+? Que faire du courrier et des papiers retrouvés ?
+Rassemblez-les sans les trier dans l'urgence. Le notaire aura besoin des relevés, contrats, factures et titres de propriété.
 
 === dio-nice
 slug: nettoyage-syndrome-de-diogene-et-apres-deces-a-nice-06-or-entreprise-de-desinfection
@@ -176,12 +259,33 @@ Certains décès solitaires révèlent un logement très encombré. Le chantier 
 Si la personne vit encore dans les lieux, la démarche est différente : voyez [comment aider un proche](@dio-toulouse).
 ## Quels soutiens existe-t-il pour les proches ?
 Un médecin, une association d'aide au deuil ou un service d'aide aux victimes peuvent vous accompagner. Pour les démarches administratives, le notaire et la mairie indiquent les priorités. Vous n'êtes pas obligé de tout régler dans la semaine : sécuriser le logement suffit dans un premier temps.
+## Quel prix pour un nettoyage après décès à Nice ?
+Le montant est établi sur devis gratuit. Quatre éléments comptent : la durée avant la découverte, la surface atteinte, le type de sol et la présence d'objets à trier. Un carrelage se décontamine plus facilement qu'un parquet ou une moquette, qui doivent souvent être déposés. Méfiez-vous d'un prix ferme donné sans photo ni visite.
+## Pourquoi un ménage ordinaire ne suffit-il pas ?
+| Ménage courant | Décontamination |
+| Produits du commerce | Désinfectants professionnels adaptés |
+| Gants ménagers | Combinaison, gants, protection respiratoire |
+| Surfaces visibles | Joints, plinthes, sous-couches |
+| Poubelle habituelle | Conditionnement séparé |
+| Parfum d'ambiance | Retrait de la source, puis traitement de l'air |
+Ce travail expose à des agents biologiques et à une charge émotionnelle forte. Le confier à d'autres n'est pas un manque de respect envers le défunt.
+## Quelles démarches faire en parallèle ?
+1. Déclarer le décès à la mairie, en général dans les 24 heures pour un décès à domicile. Les pompes funèbres peuvent s'en charger.
+2. Prévenir l'assureur, le bailleur ou le syndic.
+3. Mettre en sécurité les clés, les papiers et les animaux.
+4. Contacter le notaire avant d'enlever des biens.
+5. Conserver les factures.
+Le nettoyage peut attendre le notaire pour le tri, mais pas pour l'hygiène. La gestion [à distance](@dio-cannes) est possible si vous n'habitez pas Nice.
 ? Qui paie le nettoyage après un décès ?
 En général la succession, la famille ou le propriétaire, selon la situation et le bail. Certains contrats d'assurance participent. Le devis est gratuit et peut être adressé au notaire.
 ? Combien de temps dure l'intervention ?
 De quelques heures à plusieurs jours. L'état des sols et le volume à évacuer sont déterminants.
 ? L'odeur disparaît-elle complètement ?
 Elle disparaît quand tous les matériaux imprégnés ont été retirés ou traités. Nous vous signalons franchement si un sol ou un mur doit être déposé.
+? Le propriétaire peut-il facturer la remise en état aux héritiers ?
+Il peut adresser une demande à la succession selon le bail et l'état des lieux. Les héritiers doivent demander des justificatifs et consulter le notaire.
+? Quand peut-on revenir dans le logement ?
+Après la désinfection, l'aération et l'accord de l'équipe. Si un sol a été déposé, attendez qu'il soit refermé.
 
 === dio-toulon
 slug: nettoyage-syndrome-de-diogene-et-apres-deces-a-toulon-83-or-entreprise-de-desinfection
@@ -210,12 +314,30 @@ Cette seconde partie est souvent oubliée. Elle explique bien des odeurs persist
 Elle intervient avec des protections complètes et un véhicule sans marquage. Un affichage neutre peut annoncer des « travaux de nettoyage ». Les horaires sont fixés avec le gardien. À la fin, un certificat de décontamination peut être remis au syndic, à l'assureur ou au propriétaire.
 ## Combien cela coûte-t-il ?
 Le montant dépend du volume, de l'état des sols, de l'étage et des parties communes à traiter. Nous établissons un devis gratuit, qui peut séparer la part du propriétaire et celle de la copropriété. Nous intervenons à Toulon, La Seyne-sur-Mer, Hyères, Fréjus et Draguignan.
+## Quel ordre suivre dans un immeuble toulonnais ?
+| Étape | Qui agit | Trace à garder |
+| Constater | Voisin ou gardien | Date, étage, faits |
+| Contacter | Syndic ou bailleur | Courrier, appel noté |
+| Alerter | Syndic | Message à la mairie |
+| Visiter | Occupant et technicien | Devis |
+| Traiter | Entreprise | Rapport d'intervention |
+| Contrôler | Syndic | Visite un mois plus tard |
+Le contrôle final est le plus oublié. Il vérifie que l'odeur, les insectes et les infiltrations ont réellement disparu.
+## Que faire si l'occupant refuse d'ouvrir ?
+Laissez un message calme avec un numéro direct. Prévenez une personne de confiance si elle est connue. Informez la mairie et les services sociaux. En cas d'inquiétude pour la vie de la personne, appelez les secours : eux seuls peuvent décider d'une ouverture en urgence. Pour le reste, le bailleur ou le syndic saisit le juge.
+Une procédure bien documentée va plus vite. Une intrusion peut l'arrêter et engager la responsabilité de son auteur.
+## Quel budget pour les parties communes ?
+Demandez deux devis distincts, ou un seul avec une répartition claire : le logement, puis la cage d'escalier, l'ascenseur et la gaine. Le syndic peut agir rapidement sur la partie commune sans attendre l'accord sur le lot privé. Si des rongeurs circulent dans les caves, ajoutez une [dératisation](@rat-toulon) au même calendrier.
 ? Qui paie la désinfection des parties communes ?
 La copropriété l'engage généralement, puis peut demander le remboursement au responsable. Le règlement et les circonstances déterminent l'issue.
 ? Une odeur de décès peut-elle traverser un mur ?
 Oui, par les gaines, les planchers et les fissures. C'est pourquoi le traitement doit commencer par la source et non par le palier.
 ? Le logement peut-il être réoccupé tout de suite ?
 Après une désinfection complète et une aération suffisante, et si les sols et installations sont en état. Demandez-nous les réserves éventuelles avant d'y dormir.
+? Un voisin peut-il demander réparation ?
+Oui, s'il démontre un trouble anormal ou un dommage, par exemple une infiltration. Une conciliation est souvent plus rapide qu'un procès.
+? Le gardien doit-il nettoyer le palier ?
+Pas s'il existe un risque biologique. Il isole la zone et prévient le syndic, qui fait intervenir une équipe protégée.
 
 === dio-bordeaux
 slug: nettoyage-extreme-a-bordeaux-experts-en-syndrome-de-diogene-et-post-mortem
@@ -249,9 +371,27 @@ Dans un syndrome de Noé, les animaux passent en premier. Contactez la mairie, u
 ## Comment préparer l'intervention ?
 Transmettez-nous l'adresse, l'étage, quelques photos, la situation juridique du logement et les objets à rechercher. Signalez les armes, seringues, bouteilles de gaz ou produits chimiques. Prévoyez l'eau et l'électricité si elles fonctionnent encore.
 Le devis est gratuit. Il précise le volume, l'équipe, la durée et les éventuels traitements contre les [punaises de lit](@pdl-bordeaux) ou les rongeurs. Nous intervenons aussi à Libourne, Arcachon et Langon.
+## Quel est le prix d'un nettoyage extrême à Bordeaux ?
+Il se calcule sur devis gratuit, à partir du temps d'équipe, du volume, des déchets particuliers et du traitement final. Avec notre repère de 24 à 42 heures de travail pour un logement très encombré, deux intervenants restent sur place environ deux à trois jours. Demandez à toute entreprise combien de personnes et d'heures elle prévoit : c'est plus parlant qu'un prix au mètre carré.
+## Quels déchets demandent une filière particulière ?
+| Déchet | Précaution |
+| Seringues et objets coupants | Boîte rigide, jamais en sac |
+| Matériaux souillés par des fluides | Emballage étanche et séparé |
+| Peintures, solvants, produits inconnus | Ne pas mélanger, déchets dangereux |
+| Médicaments | Retour en pharmacie |
+| Bouteilles de gaz | Retour au distributeur |
+| Appareils électriques | Reprise ou déchèterie |
+| Amiante suspecté | Arrêt et diagnostic avant dépose |
+Signalez ces éléments au moment du devis, même si vous n'êtes pas certain.
+## Particulier, tuteur, notaire, bailleur : qui peut commander ?
+La personne qui commande doit avoir un droit sur le logement ou un mandat. L'occupant signe pour lui-même. Le tuteur présente l'ordonnance du juge. Le notaire ou les héritiers agissent dans une succession. Le bailleur intervient après la restitution du logement. Pour un chantier après décès, préparez l'accord des proches avec [notre guide](@dio-nice).
 ? Quelle différence entre nettoyage extrême et ménage de fin de chantier ?
 Le second enlève poussières et traces de travaux. Le premier traite un risque biologique ou sanitaire, avec des protections et une désinfection.
 ? Un squat peut-il être nettoyé immédiatement ?
 Oui, une fois les lieux légalement libérés et sécurisés. Faites remplacer les serrures avant ou juste après le passage.
 ? Puis-je rester sur place pendant les travaux ?
 C'est déconseillé dans les zones traitées. Nous pouvons vous retrouver à l'extérieur pour valider le tri.
+? Pouvez-vous intervenir dans une maison sans eau ni électricité ?
+C'est possible si cela a été prévu. Prévenez-nous afin que l'équipe apporte l'eau, l'éclairage et une source d'énergie.
+? Le nettoyage extrême suffit-il pour relouer ?
+Il rend le logement propre et désinfecté. La remise aux normes, les peintures et les diagnostics restent à faire avant une nouvelle location.

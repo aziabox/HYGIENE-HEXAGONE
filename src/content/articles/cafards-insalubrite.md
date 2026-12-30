@@ -30,12 +30,32 @@ Le règlement (CE) n° 852/2004 demande aux exploitants de mettre en place des m
 Contrôlez en priorité les moteurs de réfrigérateurs, les joints, la machine à café, les plinthes et les cartons de livraison. Ces derniers font souvent entrer les premières blattes.
 ## Combien coûte une désinsectisation à Lyon ?
 Le traitement au gel débute à 120 €. Le prix évolue avec la surface, le niveau d'infestation et le nombre de passages. Le diagnostic et le devis sont gratuits, et nous intervenons sous 24 heures.
+## Quel prix pour un traitement contre les cafards à Lyon ?
+| Lieu | Base du devis |
+| Studio ou T2, blattes germaniques | Gel à partir de 120 € |
+| Grand logement très infesté | Points de gel plus nombreux, second passage |
+| Restaurant ou boulangerie | Cuisine, réserve, vestiaires, horaires de fermeture |
+| Immeuble | Logements en colonne, gaines, local à poubelles |
+Le diagnostic est gratuit. Demandez si le contrôle est compris : un gel posé sans retour ne permet pas de vérifier les éclosions.
+## Pourquoi les cafards reviennent-ils après un traitement ?
+Quatre causes expliquent la plupart des échecs.
+1. Un logement voisin n'a pas été traité et la gaine reste ouverte.
+2. Une bombe insecticide a contaminé le gel, que les blattes refusent alors de manger.
+3. Le ménage a effacé les points d'appât trop tôt.
+4. Une fuite sous l'évier fournit de l'eau en permanence.
+Une blatte supporte mal le manque d'eau. Réparer un joint a parfois plus d'effet que doubler la dose de produit.
+## Locataire à Lyon : qui paie la désinsectisation ?
+Le bailleur doit fournir un logement exempt de nuisibles, donc le traitement lui revient en principe. Dans les parties communes, c'est le syndic. Prévenez les deux par écrit si vous voyez des cafards dans la gaine ou le vide-ordures. Un traitement limité à un seul appartement déplace la colonie. Pour les logements dégradés, voyez [quand le bâtiment est en cause](@nuisibles-strasbourg).
 ? Les cafards viennent-ils d'un manque de propreté ?
 Pas nécessairement. Ils arrivent par une gaine, un colis ou un appareil d'occasion. La saleté facilite leur maintien, elle n'explique pas toujours leur arrivée.
 ? Le gel est-il compatible avec la présence d'enfants ou d'animaux ?
 Il s'agit d'un produit biocide, à ne pas toucher ni ingérer. Le technicien le place dans des zones inaccessibles et vous indique les précautions à respecter.
 ? En combien de temps les cafards disparaissent-ils ?
 La baisse est nette en une à deux semaines. Une forte infestation peut demander un mois ou davantage, surtout si l'immeuble entier est touché.
+? Voir un cafard en plein jour, est-ce grave ?
+Souvent oui. Les blattes vivent la nuit, et une sortie en journée peut signaler un abri saturé ou une nourriture insuffisante.
+? Les cafards transmettent-ils des maladies ?
+Ils transportent des bactéries sur leurs pattes et contaminent les aliments. Leurs déjections et leurs mues peuvent aussi aggraver l'asthme.
 
 === nuisibles-strasbourg
 slug: entreprise-anti-nuisibles-a-strasbourg
@@ -68,9 +88,29 @@ Nous réalisons la dératisation, la désinsectisation, la désinfection et le d
 À l'issue d'une décontamination, nous fournissons un certificat. Il peut compléter votre dossier auprès de la mairie ou de l'ARS, qui restent seules à décider de la levée d'un arrêté.
 ## Comment se passe une intervention ?
 Le diagnostic gratuit établit les espèces, l'étendue et les causes probables. Le devis distingue le traitement et les réparations à prévoir. Nous intervenons sous 24 heures, puis revenons contrôler si nécessaire. En cas d'accumulation importante, un [nettoyage Diogène](@dio-strasbourg) précède la désinsectisation.
+## Combien coûte une entreprise anti-nuisibles à Strasbourg ?
+Le premier prix est de 120 € pour les cafards, les rongeurs, un nid de guêpes accessible ou un passage contre les punaises de lit. Le débarras, la désinfection après sinistre et le nettoyage lourd font l'objet d'un devis. Quand plusieurs nuisibles sont présents, une visite unique permet d'établir l'ordre des travaux : évacuer, traiter, réparer, puis désinfecter.
+## Comment signaler un problème à Strasbourg ?
+L'Eurométropole indique une démarche en ligne pour les logements qui posent un problème de décence ou d'hygiène. Le service communal d'hygiène et de santé peut ensuite reprendre contact avec vous. Préparez :
+- l'adresse, l'étage et le nom du bailleur ou du syndic ;
+- les photos datées des traces, de l'humidité ou des fissures ;
+- la copie de vos courriers et leurs dates ;
+- la composition du foyer, surtout avec de jeunes enfants.
+Le signalement n'interrompt pas l'obligation de payer le loyer.
+## Quel nuisible traiter en premier ?
+| Priorité | Situation | Raison |
+| 1 | Rongeur avec câbles entamés | Risque électrique et d'incendie |
+| 2 | Punaises de lit | Propagation rapide aux voisins |
+| 3 | Cafards en cuisine | Contamination des aliments |
+| 4 | Mites, poissons d'argent | Gêne, humidité à corriger |
+Cette hiérarchie change si une personne fragile vit sur place. Pour les blattes, la technique du gel est décrite dans notre [guide lyonnais](@cafards-lyon).
 ? Le bailleur peut-il refuser de payer la désinsectisation ?
 Il doit en principe remettre et maintenir un logement exempt d'infestation. Il peut contester s'il démontre que le locataire en est responsable. Un constat daté aide à trancher.
 ? Puis-je arrêter de payer mon loyer ?
 Non, pas de votre propre initiative : vous vous exposeriez à une procédure. Seul un juge peut autoriser la suspension, hors cas prévus par un arrêté.
 ? Traitez-vous les immeubles entiers ?
 Oui. Un traitement coordonné des logements, des caves et des gaines donne de meilleurs résultats.
+? Quels nuisibles sont fréquents dans un logement humide ?
+Les poissons d'argent, les psoques et parfois les blattes. Assécher et ventiler est alors aussi important que l'insecticide.
+? Comment vérifier les compétences d'une entreprise ?
+Demandez le certificat Certibiocide « nuisibles » de l'intervenant, un devis écrit et le nom du produit prévu.

@@ -27,12 +27,27 @@ Les agents d'entretien voient les lits plus souvent que vous. Donnez-leur une co
 - Une tête de lit simple, facile à décrocher.
 ## Et si l'infestation vient de l'immeuble ?
 Dans les copropriétés anciennes du Suquet, il arrive que la source soit chez le voisin. Une réapparition rapide après un traitement complet est un bon indice. Prévenez alors le syndic : la démarche collective est expliquée dans notre page consacrée aux [punaises de lit en immeuble à Toulon](@pdl-toulon).
+## Combien coûte un signalement mal géré ?
+Faites le calcul avant de choisir la méthode. Une pulvérisation débute à 120 € par passage, mais demande deux à trois passages et immobilise le logement à chaque fois. Un traitement thermique débute à 1 200 € HT et se termine en général en une journée. Si votre location rapporte 200 € la nuit pendant un congrès, six nuits bloquées coûtent autant que la chaleur. En basse saison, l'écart s'inverse.
+## Quelle réponse envoyer au voyageur ?
+« Merci de nous avoir prévenus. Nous faisons contrôler le logement aujourd'hui. Pouvez-vous nous envoyer une photo et nous indiquer la chambre concernée ? Gardez vos affaires dans un sac fermé et évitez de les déplacer. Nous revenons vers vous avant [heure] avec une solution. »
+Ce message reconnaît le problème sans conclure sur son origine. Répondez dans la messagerie de la plateforme, qui conserve les dates. Demandez-lui aussi sa procédure pour les réclamations sanitaires.
+## Que garder dans votre dossier ?
+- La photo du voyageur et l'heure de son message.
+- Le compte rendu du technicien, même quand rien n'a été trouvé.
+- La facture du traitement et la date du contrôle.
+- Les fiches de ménage des trois séjours précédents.
+Ces pièces vous aident auprès de la plateforme, de l'assureur et du syndic. Pour comparer les prix des méthodes, ouvrez notre page sur les [tarifs](@pdl-courbevoie).
 ? Suis-je responsable si un voyageur ramène des punaises chez lui ?
 Cela s'apprécie au cas par cas. Une réaction rapide, un compte rendu d'inspection et des contrôles réguliers montrent votre diligence. Rapprochez-vous de votre assureur dès le signalement.
 ? Puis-je traiter moi-même entre deux locations ?
 L'aspirateur et la vapeur limitent les dégâts. Un insecticide en bombe est à proscrire : il disperse la colonie et expose le locataire suivant.
 ? Intervenez-vous dans les hôtels et résidences ?
 Oui, à Cannes et au Cannet, à Mandelieu-la-Napoule, Mougins, Antibes et Vallauris.
+? Faut-il annuler les réservations suivantes ?
+Annulez ou déplacez les séjours tant que le contrôle n'est pas négatif. Relouer sciemment un logement infesté vous exposerait à une réclamation.
+? Un logement loué à l'année suit-il les mêmes règles ?
+Non. Pour une résidence principale, le bailleur doit fournir un logement exempt d'infestation pendant tout le bail.
 
 === pdl-brignoles
 slug: punaise-de-lit-brignoles-or-desinsectisation-and-extermination-var-24h
@@ -58,12 +73,28 @@ La transparence protège mieux que le silence. Tenez un registre avec la date de
 ## Comment se déroule un traitement à Brignoles ?
 Le diagnostic est gratuit. Le technicien vous indique les pièces atteintes, la méthode et le prix. Le traitement classique associe aspiration, vapeur et pulvérisation, en deux ou trois passages espacés de 10 à 15 jours, à partir de 120 € par passage. Dans une bastide aux volumes importants, il peut être plus rationnel de traiter fortement les chambres et de surveiller le reste avec des pièges.
 Avant notre venue, préparez le linge et dégagez les murs. Notre [check-list de préparation](@pdl-salon) vous guide.
+## Combien coûte un traitement en Provence Verte ?
+Le premier prix est de 120 € par passage, dans Brignoles comme dans les villages voisins. Une maison de village en hauteur, avec une chambre par étage, demande plus de temps qu'un plain-pied. Un meuble isolé peut être traité à la vapeur pendant le même passage. Apportez-nous des photos des pièces : elles suffisent souvent à préparer le devis.
+## Vide-grenier et achat en ligne : la règle des trois refus
+Refusez un sommier ou un matelas d'occasion, quel que soit son prix. Refusez un meuble que le vendeur ne vous laisse pas retourner. Refusez un canapé stocké dans un box avec d'autres literies. Pour le reste, inspectez dehors, à la lumière du jour, avant de charger la voiture.
+Une fois rentré, laissez l'objet quelques jours dans une pièce sans lit, sur un drap blanc. Des points noirs ou un insecte y seront plus visibles.
+## Quelle préparation dans une maison de village ?
+1. Dégagez les escaliers, passages fréquents des punaises entre étages.
+2. Décollez les cadres et les tentures fixés près des lits.
+3. Regardez les solives basses avec une lampe.
+4. Signalez une cloison ou un plafond commun avec le voisin.
+5. Prévoyez l'aération : une petite fenêtre rallonge le délai de retour.
+Un mur mitoyen fissuré doit être rebouché après le traitement. Pour les précautions propres à la pierre et aux poutres, voyez [notre page sur le bâti ancien](@pdl-arles).
 ? Les punaises de lit viennent-elles du jardin ou de la campagne ?
 Non. La punaise de lit vit près des humains, à l'intérieur. Les punaises vertes ou brunes du jardin sont d'autres espèces, qui ne piquent pas pour se nourrir de sang.
 ? Peut-on traiter un meuble ancien sans l'abîmer ?
 Oui, dans beaucoup de cas. Un essai sur une partie cachée permet de choisir entre vapeur, froid et traitement localisé.
 ? Où intervenez-vous en Provence Verte ?
 Au Val, à Tourves, Camps-la-Source, Garéoult et Saint-Maximin-la-Sainte-Baume.
+? Un meuble ciré supporte-t-il la vapeur ?
+Pas toujours. La cire peut blanchir et la colle ancienne se ramollir. Un essai sur une zone cachée s'impose, sinon une méthode sèche est préférable.
+? Les poules ou les pigeons amènent-ils des punaises de lit ?
+Ils hébergent d'autres parasites proches, comme la punaise des oiseaux ou le pou rouge. L'identification de l'insecte change le traitement.
 
 === pdl-lavandou
 slug: extermination-punaise-de-lit-le-lavandou-or-desinsectisation-var-24h
@@ -93,12 +124,28 @@ Des générateurs portent l'air de la pièce entre 55 et 60 °C pendant plusieur
 - **Grande villa, une seule chambre touchée :** traitement localisé et surveillance du reste.
 ## Que faire après l'extermination ?
 Gardez une housse intégrale sur le matelas, posez des pièges sous les pieds du lit et contrôlez-les pendant deux mois. Ne rapportez pas dans la chambre un objet mis de côté sans l'avoir lavé, congelé ou inspecté.
+## Quelle méthode pour quel budget ?
+| Critère | Insecticide | Vapeur sèche | Chaleur |
+| Prix de départ | 120 € par passage | Associée au passage | 1 200 € HT |
+| Nombre de passages | 2 à 3 | En complément | 1 en général |
+| Action sur les œufs | Partielle | Oui, au contact | Oui, si 55 °C partout |
+| Effet dans le temps | Quelques semaines | Aucun | Aucun |
+| Préparation | Importante | Importante | Retrait des objets sensibles |
+La méthode la plus chère n'est pas toujours la meilleure. Un studio atteint sur un seul lit se traite bien avec vapeur et insecticide ciblé.
+## Pourquoi certaines punaises résistent-elles aux insecticides ?
+L'Anses relie le retour des punaises à leur résistance croissante aux insecticides, en particulier à la famille des pyréthrinoïdes, présente dans beaucoup de bombes du commerce. Les survivantes se reproduisent et la colonie devient plus difficile à traiter. C'est pourquoi un professionnel associe des moyens physiques à un produit choisi selon l'historique du logement. Dites-lui toujours ce que vous avez déjà pulvérisé.
+## Cryogénisation et chien détecteur : que faut-il en penser ?
+Le froid projeté tue par contact, mais n'agit pas en profondeur et ne laisse aucune protection. Il convient à des objets que la vapeur abîmerait. Le chien ne traite pas : il localise un foyer, ce qui aide dans un hôtel ou un immeuble. Demandez à l'entreprise ce que comprend le prix de la détection. Nous détaillons la chaleur dans notre page sur le [traitement thermique](@pdl-creteil).
 ? Les traitements sont-ils garantis ?
 Nos interventions sont garanties. L'étendue et la durée de la garantie sont précisées sur le devis, car elles dépendent de la méthode et du respect des consignes de préparation.
 ? Quand peut-on rentrer chez soi après une pulvérisation ?
 Au moins quatre heures après la fin de l'application, puis après une bonne aération. Le technicien vous indique le délai exact selon le produit utilisé.
 ? Dans quelles communes vous déplacez-vous ?
 À Bormes-les-Mimosas, Rayol-Canadel-sur-Mer, Cavalaire-sur-Mer, La Londe-les-Maures et Hyères.
+? Quelle est la méthode la plus rapide ?
+La chaleur, généralement en une journée. Une pulvérisation s'étale sur trois à six semaines, contrôle compris.
+? Peut-on associer chaleur et insecticide ?
+Oui, dans certains cas : la chaleur élimine la colonie, puis un produit ciblé protège les accès depuis un logement voisin.
 
 === pdl-bordeaux
 slug: extermination-punaise-de-lit-bordeaux-or-desinsectisation-gironde-33
@@ -125,12 +172,27 @@ Prévenez le propriétaire par écrit. Le logement qu'il loue doit être exempt 
 Le technicien identifie les foyers, vous remet un devis gratuit, puis associe aspiration, vapeur et insecticide professionnel. Vous vous absentez pendant l'application et au moins quatre heures après. Le second passage, 10 à 15 jours plus tard, cible les insectes éclos entre-temps. Le [comparatif des méthodes](@pdl-lavandou) vous aide à comprendre ce choix, et la page sur le [traitement thermique](@pdl-creteil) présente l'alternative sans insecticide.
 ## Comment éviter une nouvelle infestation ?
 Examinez tout meuble d'occasion avant de le rentrer, défaites vos valises hors de la chambre et gardez une housse intégrale sur le matelas. Si vous récupérez des objets sur le trottoir, abandonnez l'idée pour la literie et les sièges rembourrés.
+## Quel est le prix d'un traitement à Bordeaux ?
+Notre tarif débute à 120 € par passage. Pour deux à trois passages, le minimum s'établit donc entre 240 et 360 €. Une échoppe double avec mezzanine et cave dépasse ce minimum, alors qu'une chambre de colocation prise tôt peut s'en approcher. Demandez un total TTC pour l'ensemble des passages : un prix isolé ne permet pas de comparer.
+## Locataire à Bordeaux : par où commencer ?
+1. Photographiez les traces et conservez un insecte sous du ruban adhésif.
+2. Écrivez au bailleur le jour même, puis en recommandé.
+3. Demandez une date d'inspection, pas seulement une promesse.
+4. Laissez l'accès au logement et préparez les pièces.
+5. Sans réponse, contactez l'Adil de la Gironde, dont les conseils sont gratuits.
+La loi impose au bailleur un logement exempt d'infestation. S'il pense que vous en êtes responsable, c'est à lui de le démontrer.
+## Meublé, internat, foyer : quelles particularités ?
+Dans un meublé, le lit et le canapé appartiennent au bailleur : ne les jetez pas sans son accord. Dans un internat ou un foyer, la direction doit inspecter les chambres voisines et contrôler la buanderie. Un étudiant qui rentre chaque week-end lavera son linge à 60 °C dès l'arrivée. Une [piqûre suspecte](@pdl-neuilly) ne suffit pas à confirmer la présence des insectes : cherchez toujours des traces.
 ? Peut-on éliminer les punaises de lit soi-même ?
 Au tout début, quand une seule literie est touchée, le lavage à 60 °C, l'aspirateur et la vapeur peuvent suffire. Au-delà, les œufs et les insectes dispersés relancent la colonie et l'aide d'un professionnel devient nécessaire.
 ? Que penser des bombes insecticides ?
 Elles sont à éviter. Nous expliquons pourquoi dans notre page sur les [méthodes à écarter](@pdl-istres).
 ? Quelles communes de Gironde desservez-vous ?
 Mérignac, Pessac, Talence, Villenave-d'Ornon, Bègles, Cenon et le reste de la métropole.
+? Combien de temps avant de retrouver un appartement sain ?
+Souvent trois à six semaines avec deux à trois passages. Un mois sans piqûre ni trace nouvelle est un bon signe, à confirmer par un contrôle.
+? Peut-on déposer un matelas infesté à la déchèterie ?
+Renseignez-vous d'abord auprès de votre collectivité. Emballez-le entièrement et signalez l'infestation pour protéger les agents.
 
 === pdl-neuilly
 slug: que-faire-apres-une-piqure-de-punaise-de-lit-a-neuilly-sur-seine-
@@ -160,12 +222,27 @@ Munissez-vous d'une lampe et commencez par le lit : coutures du matelas, lattes,
 Hygiène Hexagone intervient sous 24 heures, des Sablons à l'île de la Jatte. Deux solutions existent :
 - **La pulvérisation ciblée**, dès 120 € par passage, avec deux à trois passages espacés de 10 à 15 jours.
 - **Le traitement thermique**, dès 1 200 € HT. Un véhicule équipé alimente des gaines d'air chaud et la pièce est maintenue entre 55 et 60 °C. Il évite l'insecticide et respecte la plupart des mobiliers.
+## Piqûre de punaise, de puce, de moustique ou gale : le comparatif
+| Signe | Punaise de lit | Puce | Moustique | Gale |
+| Moment | Au réveil | Toute la journée | Soir et nuit | Démangeaison la nuit |
+| Zone | Bras, jambes, cou, dos | Chevilles | Peau découverte | Doigts, poignets, plis |
+| Forme | Boutons alignés ou groupés | Petits points rouges | Bouton isolé gonflé | Fins sillons |
+| Que faire | Inspecter le lit | Traiter l'animal | Se protéger | Consulter un médecin |
+Ce tableau oriente, il ne remplace pas un diagnostic. La gale, en particulier, demande un traitement médical de l'entourage.
+## Combien de temps une piqûre reste-t-elle visible ?
+De quelques jours à deux semaines dans la plupart des cas. La réaction peut apparaître avec retard, parfois plusieurs jours après la nuit concernée. Deux personnes qui partagent le même lit peuvent donc raconter deux histoires différentes : l'une couverte de boutons, l'autre sans aucune marque. L'absence de piqûre ne prouve rien.
+## Combien coûte le traitement du logement à Neuilly ?
+La pulvérisation débute à 120 € par passage, le traitement thermique à 1 200 € HT. Dans un immeuble avec gardien, prévenez-le de l'heure sans donner de détail si vous souhaitez rester discret. Demandez au syndic une inspection des logements contigus dès que la présence est confirmée. Pour savoir où chercher, suivez l'ordre de notre [méthode d'inspection](@pdl-boulogne).
 ? Les punaises de lit transmettent-elles des maladies ?
 À ce jour, la transmission de maladies à l'homme par les punaises de lit n'est pas démontrée. Leurs effets connus sont les réactions cutanées, la perte de sommeil et la détresse psychologique.
 ? Comment distinguer une piqûre de punaise d'une piqûre de moustique ?
 Le bouton seul ne permet pas de trancher. Des piqûres groupées, répétées chaque nuit en toute saison, avec des traces sur la literie, désignent la punaise.
 ? Les piqûres prouvent-elles que mon logement est infesté ?
 Non. Vous avez pu être piqué à l'hôtel ou dans les transports. Il faut trouver un insecte ou des traces chez vous avant de traiter.
+? Quel médecin consulter pour des piqûres ?
+Votre médecin traitant en premier. Il vous adressera à un dermatologue si les lésions s'étendent, s'infectent ou ne correspondent pas à des piqûres.
+? Peut-on travailler ou aller à l'école avec des piqûres ?
+Oui, elles ne sont pas contagieuses. Veillez à ne pas transporter d'insectes : vêtements propres et sac inspecté.
 
 === pdl-boulogne
 slug: comment-reconnaitre-une-infestation-de-punaises-de-lit-a-boulogne-billancourt-
@@ -202,12 +279,33 @@ Glissez la carte dans les fentes pour déloger les insectes. Collez un spécimen
 Quelques traces sur un seul matelas indiquent une infestation récente. Des signes sur la tête de lit, les plinthes et le canapé montrent une colonie déjà dispersée. Des punaises visibles en plein jour ou sur les murs signalent une infestation forte, à traiter sans délai.
 ## Que faire une fois la présence confirmée ?
 Ne déplacez pas la literie et ne changez pas de chambre. Lavez les textiles à 60 °C et prévenez votre bailleur ou votre syndic. Nos techniciens interviennent sous 24 heures à Boulogne-Billancourt, des Rives de Seine à la route de la Reine, avec un diagnostic gratuit. Le traitement débute à 120 € par passage. Pour connaître les étapes suivantes, consultez le [guide complet d'extermination](@pdl-nanterre).
+## Combien coûte l'inspection, puis le traitement ?
+Notre diagnostic est gratuit. Si l'infestation est confirmée, le traitement commence à 120 € par passage. Nous ne traitons pas « au cas où » : sans insecte, œuf, mue ni déjection, une pulvérisation serait une dépense et une exposition inutiles. Dans ce cas, posez des intercepteurs et refaites un contrôle une à deux semaines plus tard.
+## Comment noter la gravité, pièce par pièce ?
+| Niveau | Ce que vous trouvez | Priorité |
+| 0 | Aucune trace, piqûres seulement | Surveiller, consulter si besoin |
+| 1 | Traces sur un seul lit | Appeler, isoler le linge |
+| 2 | Insectes sur le lit et le sommier | Traiter la chambre et contrôler les voisines |
+| 3 | Traces dans plusieurs pièces | Traiter tout le logement |
+| 4 | Insectes visibles le jour, murs et plafonds | Traitement étendu, immeuble à contrôler |
+Cette échelle est la nôtre. Elle vous aide à décrire la situation au téléphone.
+## Quel matériel pour inspecter correctement ?
+- Une lampe puissante, tenue presque à plat contre la surface.
+- Une carte plastique, pour gratter une fente et faire sortir un insecte.
+- Du ruban adhésif transparent et une feuille blanche.
+- Un tournevis pour la tête de lit.
+- Des gants et un sac à fermeture.
+Prévoyez vingt minutes par lit. Regardez en dernier votre propre sac et vos chaussures. Si les traces sont confirmées, passez à notre [guide complet en cinq étapes](@pdl-nanterre).
 ? Peut-on voir les punaises de lit à l'œil nu ?
 Oui, les adultes et la plupart des jeunes sont visibles. Les œufs et les très jeunes, presque transparents, demandent une lampe et de l'attention.
 ? Existe-t-il des pièges pour confirmer une infestation ?
 Oui. Des coupelles placées sous les pieds du lit retiennent les insectes qui montent ou descendent. Elles servent à détecter et à surveiller, pas à éliminer.
 ? Un logement propre peut-il être infesté ?
 Oui. La punaise est attirée par la chaleur et le gaz carbonique du dormeur, pas par la saleté. Le désordre lui offre simplement plus de cachettes.
+? Les punaises de lit ont-elles une odeur ?
+Une forte infestation peut dégager une odeur douceâtre. L'odorat humain ne permet pas de détecter un début de colonie.
+? À quoi ressemble un œuf de punaise de lit ?
+À un grain blanc nacré d'environ 1 mm, collé dans une fente ou une couture. Il est plus facile à voir à la loupe.
 
 === pdl-nanterre
 slug: extermination-des-punaises-de-lit-a-nanterre-guide-complet-2026
@@ -242,12 +340,34 @@ Le prix dépend de la surface, du nombre de pièces et de la méthode. Nous le d
 3. Nettoyer les plinthes traitées à grande eau.
 4. Oublier le canapé.
 5. Rapporter un meuble ou un sac mis de côté sans l'avoir traité.
+## Les chiffres à retenir en 2026
+| Question | Réponse |
+| Taille d'un adulte | 4 à 7 mm |
+| Ponte | 5 à 15 œufs par jour (Anses) |
+| Survie sans repas | Plusieurs mois, parfois plus d'un an |
+| Foyers touchés de 2017 à 2022 | 11 % des ménages français (Anses) |
+| Lavage efficace | 60 °C |
+| Chaleur en traitement | 55 à 60 °C |
+| Passages en pulvérisation | 2 à 3 |
+| Prix de départ | 120 € par passage, 1 200 € HT en thermique |
+Conservez ce tableau pour repérer les promesses irréalistes. Une disparition « en une heure » ou « sans préparation » n'est pas crédible.
+## Locataire, propriétaire, syndic : qui fait quoi ?
+**Le locataire** signale par écrit, prépare les pièces et laisse entrer le technicien.
+**Le bailleur** organise et finance en principe le traitement, car le logement doit rester exempt de nuisibles.
+**Le syndic** coordonne les parties communes et informe les lots voisins.
+**La mairie** peut être saisie si le bailleur ne réagit pas et que le logement devient indécent.
+## Comment savoir si l'entreprise est sérieuse ?
+Elle vous montre une trace avant de proposer un traitement, remet un devis détaillé et présente son Certibiocide en cours de validité. Elle vous explique la préparation et le délai de retour. Elle ne vous presse pas de signer « avant ce soir ». Pour réaliser vous-même la première étape, reprenez les [signes d'une infestation](@pdl-boulogne).
 ? Combien de temps dure une extermination complète ?
 De trois à cinq semaines avec deux ou trois passages, une journée en général avec un traitement thermique. Ajoutez deux mois de surveillance.
 ? Faut-il quitter son logement ?
 Seulement pendant l'application de l'insecticide et au moins quatre heures après. Vous pouvez ensuite revenir, après aération.
 ? Intervenez-vous dans les résidences étudiantes ?
 Oui, à la demande des occupants ou des gestionnaires, à Nanterre et dans les communes voisines.
+? Les punaises de lit volent-elles ou sautent-elles ?
+Ni l'un ni l'autre. Elles marchent, parcourent plusieurs mètres par nuit et voyagent surtout cachées dans des bagages ou des meubles.
+? Peut-on garder son lit après le traitement ?
+Dans la plupart des cas, oui, après contrôle. Une housse intégrale facilite la surveillance pendant plusieurs mois.
 
 === pdl-courbevoie
 slug: prix-dun-traitement-contre-les-punaises-de-lit-a-courbevoie
@@ -282,12 +402,30 @@ Un prix bas pour un seul passage n'est pas forcément une bonne affaire. Vérifi
 Demandez aussi à voir le certificat Certibiocide de l'opérateur, obligatoire pour utiliser des insecticides professionnels.
 ## Peut-on réduire la facture ?
 Oui, en agissant tôt et en préparant bien. Un traitement lancé quand une seule chambre est atteinte coûte nettement moins qu'une intervention sur tout l'appartement. Suivez notre [check-list de préparation](@pdl-salon) : un technicien qui n'a pas à déplacer les meubles travaille mieux et plus vite. Évitez surtout les achats successifs de sprays et de fumigènes, dont le total dépasse parfois le prix d'un passage professionnel.
+## Trois exemples de budget
+| Logement | Hypothèse | Budget minimal |
+| Studio, un seul lit touché | 2 passages à 120 € | 240 € |
+| Deux-pièces, canapé atteint | 3 passages à 120 € | 360 € |
+| Location à relouer en 24 h | Traitement thermique | 1 200 € HT |
+Ce sont des planchers calculés avec nos tarifs de départ, pas des devis. Une grande surface, un logement encombré ou une infestation ancienne augmente le montant.
+## Quels prix pratique le marché ?
+Les comparateurs publient des fourchettes très larges, parce qu'ils mélangent prix par passage, prix au mètre carré et forfait complet. On trouve par exemple de 6 à 16 € par mètre carré selon les sources, et de 200 à 700 € pour un traitement chimique complet. Convertissez toujours une offre en **prix total TTC, tous passages compris**. C'est la seule base de comparaison honnête.
+## Quelles aides peut-on demander ?
+- **Au bailleur :** la prise en charge est de principe dans une location.
+- **À l'assureur :** certains contrats incluent une option punaises, souvent plafonnée et soumise à un délai de carence.
+- **Au CCAS ou au travailleur social :** une aide ponctuelle est possible selon les ressources.
+- **À l'employeur :** Action Logement ou le comité social peut orienter un salarié en difficulté.
+Aucune de ces aides n'est automatique. Demandez une réponse avant d'engager les travaux et transmettez le devis gratuit. Votre [bailleur doit agir](@pdl-levallois) dès qu'il est prévenu.
 ? Le locataire doit-il payer ?
 En principe non : le traitement incombe au bailleur, sauf s'il prouve que le locataire est responsable de l'infestation. Voir [punaises de lit en appartement](@pdl-levallois).
 ? L'assurance habitation rembourse-t-elle le traitement ?
 Rarement. Certains contrats proposent une option ou une assistance dédiée. Relisez vos garanties ou interrogez votre assureur avant l'intervention.
 ? Combien de passages comprend un traitement à 120 € ?
 Un seul : le tarif s'entend par passage. Deux à trois sont généralement nécessaires.
+? Pourquoi un devis varie-t-il du simple au triple ?
+Parce que l'un compte un passage et l'autre trois, ou que l'un traite une chambre et l'autre tout le logement. Lisez le périmètre avant le prix.
+? Faut-il payer d'avance ?
+Un acompte peut être demandé. Méfiez-vous d'une exigence de paiement intégral en espèces avant toute intervention.
 
 === pdl-levallois
 slug: punaises-de-lit-dans-un-appartement-a-levallois-perret-que-faire-
@@ -318,12 +456,29 @@ Le service d'hygiène de la commune peut également être alerté si plusieurs l
 Dans les immeubles haussmanniens de la rue Anatole-France comme dans les résidences du Front de Seine, les punaises circulent par les planchers et les colonnes techniques. Le syndic doit être prévenu pour organiser l'inspection des logements voisins. Notre page sur la [propagation en immeuble](@pdl-toulon) présente une méthode de traitement coordonné.
 ## Comment se passe l'intervention ?
 Le technicien inspecte l'appartement sous 24 heures et remet un devis gratuit que vous pouvez transmettre au bailleur. Le traitement par vapeur et pulvérisation, dès 120 € par passage, exige de quitter les lieux pendant l'application et au moins quatre heures après. Un second passage est programmé 10 à 15 jours plus tard. Si vous ne pouvez pas être exposé à un insecticide, demandez une étude de traitement thermique.
+## Que dit exactement la loi ?
+L'article 6 de la loi du 6 juillet 1989 impose au bailleur de remettre un logement décent, « exempt de toute infestation d'espèces nuisibles et parasites ». Cette condition a été ajoutée en 2018. L'obligation dure pendant tout le bail, pas seulement le jour de la remise des clés.
+L'Anil précise que le bailleur supporte les frais de détection et de désinfestation. Il peut s'en dégager s'il **prouve** que le locataire est à l'origine de l'infestation, ce qui est rarement simple.
+## Quel calendrier suivre ?
+| Délai | Action |
+| Jour 1 | Photos, insecte conservé, courriel au bailleur |
+| Jour 3 | Lettre recommandée avec avis de réception |
+| Jour 15 | Relance avec un devis joint |
+| Jour 30 | Adil des Hauts-de-Seine, puis commission départementale de conciliation |
+| Ensuite | Signalement à la mairie, tribunal judiciaire |
+Ces délais sont des repères pratiques, pas des délais légaux. Continuez à payer le loyer : seul un juge peut autoriser sa réduction ou sa suspension.
+## Combien coûte le traitement d'un appartement à Levallois ?
+À partir de 120 € par passage. Joindre un devis au courrier transforme une plainte en décision simple : le bailleur n'a plus qu'à accepter ou à proposer une autre entreprise. Vérifiez que tous les passages y figurent. Pour lire un devis ligne par ligne, consultez [notre guide des prix](@pdl-courbevoie).
 ? Le propriétaire peut-il choisir l'entreprise ?
 Oui, s'il paie l'intervention. L'essentiel est qu'elle soit réalisée par un professionnel certifié et dans un délai rapide.
 ? Puis-je avancer les frais et me faire rembourser ?
 Seulement avec l'accord écrit du bailleur. Sans accord, vous risquez de garder la dépense à votre charge.
 ? Puis-je rester chez moi pendant une pulvérisation ?
 Non. Il faut sortir pendant l'application, attendre au moins quatre heures et aérer avant de revenir.
+? Le bailleur social suit-il la même règle ?
+Oui, il doit aussi fournir un logement décent. Contactez le gardien et l'agence, puis demandez un numéro de dossier.
+? Dois-je faire traiter avant de rendre le logement ?
+Signalez toute infestation avant l'état des lieux de sortie. Partir sans le dire expose à un litige et risque de contaminer votre prochain logement.
 
 === pdl-vincennes
 slug: punaises-de-lit-dans-les-hotels-a-vincennes-traitement-expert
@@ -352,12 +507,27 @@ Après un traitement thermique contrôlé, la chambre peut en général être re
 ## Comment former le personnel d'étage ?
 Une formation courte suffit : montrer des photos de déjections et de mues, indiquer les cinq points à regarder (coutures, angles du sommier, tête de lit, chevet, fauteuil) et désigner à qui signaler. Félicitez les signalements, même erronés. Un agent qui craint d'être blâmé se taira.
 Côté équipement : housses intégrales sur les matelas, porte-bagages éloignés du mur, têtes de lit démontables et pièges de détection sous les pieds de lit. Un contrôle professionnel périodique complète le dispositif.
+## Quel budget pour un hôtel ?
+Le traitement d'une chambre débute à 120 € par passage. La chaleur, dès 1 200 € HT, se justifie quand la chambre doit être rendue rapidement ou quand plusieurs chambres contiguës sont atteintes. Ajoutez au calcul les nuits perdues, le relogement et le temps passé à répondre au client. Un devis groupé couvre la chambre, ses voisines et la lingerie.
+## Quel protocole afficher en salle du personnel ?
+1. **Voir.** Points noirs, mues ou insecte : on ne touche à rien.
+2. **Fermer.** Chambre bloquée, chariot laissé dehors.
+3. **Dire.** Appel au responsable, numéro de chambre et heure.
+4. **Isoler.** Linge en sac fermé, étiqueté, jamais en vrac dans la chute.
+5. **Noter.** Une ligne dans le registre, avec les initiales.
+Cinq verbes suffisent. Une équipe qui craint d'être tenue pour responsable signale trop tard : félicitez le signalement.
+## Comment répondre à un avis client ?
+Restez factuel. « Vous nous avez signalé des insectes le [date]. La chambre a été fermée et inspectée le jour même. Une entreprise spécialisée est intervenue. Nous vous avons contacté pour la suite. » N'écrivez que ce qui a été fait et ne niez pas un problème confirmé. Si l'établissement loue aussi des appartements, la procédure pour la [location de courte durée](@pdl-cannes) s'adapte facilement.
 ? Faut-il fermer l'hôtel ?
 Non. Seules la chambre touchée et, selon l'inspection, ses voisines sont immobilisées.
 ? Comment repérer l'infestation avant les clients ?
 En contrôlant la literie à chaque départ et en relevant les pièges. Des points noirs dans les coutures ou une mue claire doivent déclencher le blocage de la chambre.
 ? Proposez-vous des audits préventifs ?
 Oui, sur devis. L'audit établit l'état des chambres, les points faibles et un plan de contrôle.
+? Faut-il prévenir les clients des chambres voisines ?
+Oui, si l'inspection doit avoir lieu pendant leur séjour ou si des traces sont trouvées chez eux. Proposez un changement de chambre déjà contrôlée.
+? À quelle fréquence inspecter les chambres ?
+Un contrôle visuel du lit à chaque recouche approfondie et une inspection complète plusieurs fois par an sont de bons repères. Augmentez la fréquence après un cas confirmé.
 
 === pdl-creteil
 slug: traitement-thermique-contre-les-punaises-de-lit-a-creteil-expert-en-punaise
@@ -388,9 +558,35 @@ Montrez au technicien les objets que vous sortez. Ils doivent être inspectés, 
 Le traitement thermique n'a pas d'effet durable. Si un voisin est infesté ou si vous rapportez un meuble contaminé, une nouvelle colonie peut s'installer. En immeuble, à l'Échat comme au Mont-Mesly, l'inspection des logements mitoyens reste donc nécessaire. Il faut aussi un emplacement pour le véhicule et une alimentation adaptée. Certains bâtiments ne s'y prêtent pas : nous vous le dirons avant de chiffrer.
 ## Thermique ou pulvérisation : comment choisir ?
 Choisissez la chaleur si vous ne pouvez pas recevoir d'insecticide, si vous devez réoccuper vite ou si l'infestation est forte. Choisissez la combinaison vapeur et pulvérisation, dès 120 € par passage, si le budget prime ou si l'immeuble est touché, car l'insecticide garde une action prolongée. Le [comparatif des méthodes](@pdl-lavandou) les met côte à côte.
+## Combien coûte un traitement thermique par rapport à la pulvérisation ?
+| Élément | Thermique | Pulvérisation |
+| Prix de départ | 1 200 € HT | 120 € par passage |
+| Passages | 1 en général | 2 à 3 |
+| Durée d'immobilisation | Une journée | Quelques heures à chaque passage |
+| Insecticide | Non | Oui |
+| Protection ensuite | Aucune | Quelques semaines |
+Pour un studio, trois passages en pulvérisation coûtent au minimum 360 €. La chaleur se justifie donc par le temps gagné, l'absence de produit ou une forte infestation, rarement par le prix seul.
+## Quels objets craignent la chaleur ?
+- Bougies, cosmétiques, maquillage et aérosols, à sortir sans exception.
+- Médicaments, vaccins et denrées fragiles.
+- Vinyles, instruments en bois, tableaux et cire.
+- Batteries, ordinateurs et appareils photo, selon la consigne du fabricant.
+- Plantes et animaux, aquariums compris.
+Chaque objet sorti doit être inspecté : une radio ou un sac non contrôlé peut réintroduire l'insecte le soir même.
+## Quelles questions poser avant de signer ?
+1. Combien de sondes seront placées, et où ?
+2. Quelle température sera atteinte au cœur du matelas et derrière les plinthes ?
+3. Pendant combien de temps ?
+4. Un relevé des températures est-il remis ?
+5. Que se passe-t-il si des insectes réapparaissent ?
+Le chiffre qui compte est celui du point le plus froid de la pièce, pas celui affiché sur la machine. Les autres techniques sont résumées dans notre [comparatif](@pdl-lavandou).
 ? La chaleur abîme-t-elle les meubles ?
 La plupart des meubles et parquets supportent 55 à 60 °C quand la montée est progressive. Les objets collés, cirés ou anciens demandent un examen préalable.
 ? Un radiateur ou un chauffage d'appoint peut-il suffire ?
 Non, et c'est dangereux. Un appareil domestique n'atteint pas la température nécessaire dans l'épaisseur des meubles et crée un risque d'incendie.
 ? Combien coûte un traitement thermique à Créteil ?
 À partir de 1 200 € HT. Le prix dépend du volume à chauffer, de l'accès et du nombre de pièces. Le devis est gratuit.
+? Le traitement thermique convient-il aux femmes enceintes et aux bébés ?
+Il évite l'insecticide, ce qui est un avantage. Les occupants quittent le logement pendant la chauffe et reviennent après refroidissement.
+? Les punaises fuient-elles la chaleur vers le voisin ?
+C'est possible si la montée est trop rapide ou mal contrôlée. Une progression régulière, des accès protégés et l'inspection des logements contigus réduisent ce risque.

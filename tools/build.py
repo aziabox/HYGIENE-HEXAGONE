@@ -42,6 +42,7 @@ ORG = {
     "image": og("desinfection-interieur"), "telephone": TEL, "email": SITE["email"],
     "description": "Dératisation, désinsectisation, désinfection, débarras et nettoyage Diogène, partout en France.",
     "areaServed": {"@type": "Country", "name": "France"},
+    "knowsAbout": ["Punaises de lit", "Frelon asiatique", "Nids de guêpes", "Dératisation", "Désinsectisation", "Désinfection", "Syndrome de Diogène", "Nettoyage après décès"],
     "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": TEL, "email": SITE["email"], "areaServed": "FR", "availableLanguage": "fr"},
 }
 WEBSITE = {"@type": "WebSite", "@id": f"{U}/#website", "url": f"{U}/", "name": SITE["name"], "inLanguage": "fr-FR", "publisher": {"@id": f"{U}/#organization"}}
@@ -146,16 +147,44 @@ def short_title(a): return a["h1"]
 # ---------- articles ----------
 SOURCES = {
     "loi-frelon": ("Vie publique : loi du 14 mars 2025 visant à endiguer la prolifération du frelon asiatique", "https://www.vie-publique.fr/loi/293758-proposition-de-loi-proliferation-du-frelon-asiatique-filiere-apicole"),
+    "mnhn": ("Muséum national d'histoire naturelle : reconnaître le frelon à pattes jaunes", "https://www.mnhn.fr/fr/frelon-asiatique-a-pattes-jaunes"),
+    "cd13": ("Département des Bouches-du-Rhône : plan de lutte contre le frelon", "https://departement13.fr/en-actions/environnement/gestion-de-la-biodiversite/un-grand-plan-de-lutte-contre-le-frelon"),
+    "ecaa": ("Estérel Côte d'Azur Agglomération : signaler un nid de frelons asiatiques", "https://esterelcotedazur-agglo.fr/environnement/lutter_contre_les_nuisibles/signaler-un-nid-de-frelons-asiatiques/"),
     "anses-frelon": ("Anses : piqûres de guêpes, frelons et abeilles", "https://www.anses.fr/fr/content/piqures-de-guepes-frelons-abeilles-quel-bilan-depuis-2014"),
     "anses-pdl": ("Anses : punaises de lit, conséquences, budget et qualité de vie", "https://www.anses.fr/fr/actualite/punaises-lit-consequences-budget-qualite-vie-francais"),
+    "anses-13q": ("Anses : les punaises de lit en 13 questions", "https://www.anses.fr/fr/content/les-punaises-de-lit-en-13-questions"),
     "sante-pdl": ("Santé.fr : les produits chimiques en dernier recours", "https://www.sante.fr/punaises-de-lit-utiliser-les-produits-chimiques-en-dernier-recours"),
+    "ars-paca": ("ARS Provence-Alpes-Côte d'Azur : punaises de lit, les bons gestes", "https://www.paca.ars.sante.fr/punaises-de-lits-les-bons-gestes-adopter"),
+    "dgccrf": ("DGCCRF : punaises de lit, comparer les devis pour éviter les arnaques", "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/se-debarrasser-des-punaises-de-lit-comparez-les-devis-pour-eviter-les-arnaques"),
     "anil": ("Anil : punaises de lit et logement", "https://www.anil.org/parole-expert-logement-habiter-vie-pratique-punaise/"),
+    "loi89": ("Légifrance : article 6 de la loi du 6 juillet 1989 sur le logement décent", "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037670751/"),
+    "toulon": ("Ville de Toulon : dans mon habitat", "https://toulon.fr/dans-mon-habitat"),
+    "strasbourg": ("Eurométropole de Strasbourg : invasion d'animaux dans le logement, que faire ?", "https://maison-habitat.strasbourg.eu/invasion-animaux-logement-que-faire"),
+    "certibiocide": ("Légifrance : arrêté du 9 octobre 2013 sur l'utilisation professionnelle des biocides (Certibiocide)", "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000028214219"),
+    "lepto": ("Santé publique France : la leptospirose", "https://www.santepubliquefrance.fr/leptospirose/la-maladie"),
+    "caf-rats": ("CAF : des rats dans le logement, qui est responsable ?", "https://www.caf.fr/allocataires/vies-de-famille/articles/au-secours-j-ai-des-rats-chez-moi-qui-est-responsable"),
+    "ce852": ("EUR-Lex : règlement (CE) n° 852/2004 sur l'hygiène des denrées alimentaires", "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32004R0852"),
     "insalubrite": ("Service-public.gouv.fr : logement insalubre ou dangereux", "https://www.service-public.gouv.fr/particuliers/vosdroits/F15259"),
+    "deces": ("Service-public.gouv.fr : un proche est décédé, démarches", "https://www.service-public.gouv.fr/particuliers/vosdroits/F16507"),
+    "caf-diogene": ("CAF : en finir avec le tabou du syndrome de Diogène", "https://caf.fr/allocataires/vies-de-famille/articles/en-finir-avec-le-tabou-du-syndrome-de-diogene"),
+    "ars-idf": ("ARS Île-de-France : l'incurie dans l'habitat", "https://www.iledefrance.ars.sante.fr/system/files/2023-06/Infolettre%2046%20Incurie%20dans%20l%27habitat%20PDF.pdf"),
 }
+# Chaque source est citée là où l'article s'appuie sur elle.
 CITE = {
-    "fre-aubagne": ["loi-frelon"], "fre-pessac": ["loi-frelon", "anses-frelon"], "fre-toulon": ["anses-frelon"], "fre-begles": ["anses-frelon"],
-    "pdl-nanterre": ["anses-pdl", "sante-pdl"], "pdl-istres": ["sante-pdl", "anses-pdl"], "pdl-levallois": ["anil"], "pdl-toulon": ["anil"],
-    "nuisibles-strasbourg": ["insalubrite"], "debarras-nantes": ["insalubrite"], "dio-toulouse": ["insalubrite"],
+    **dict.fromkeys(["fre-nice", "fre-cannes", "fre-bordeaux", "fre-talence", "fre-merignac", "fre-draguignan", "fre-st-tropez"], ["mnhn"]),
+    **dict.fromkeys(["fre-marseille-nid", "fre-martigues", "fre-aix"], ["cd13", "mnhn"]),
+    **dict.fromkeys(["fre-marseille-guepes", "fre-salon"], ["cd13"]),
+    **dict.fromkeys(["fre-frejus", "fre-st-raphael", "fre-frejus-jardin", "fre-hyeres"], ["ecaa"]),
+    **dict.fromkeys(["fre-toulon", "fre-begles", "fre-ste-maxime", "fre-lavandou", "fre-brignoles", "fre-villenave"], ["anses-frelon"]),
+    "fre-aubagne": ["cd13", "loi-frelon"], "fre-pessac": ["mnhn", "loi-frelon", "anses-frelon"],
+    **dict.fromkeys(["pdl-arles", "pdl-salon", "pdl-martigues", "pdl-vitrolles", "pdl-frejus", "pdl-st-tropez", "pdl-ste-maxime", "pdl-brignoles", "pdl-aubagne"], ["ars-paca", "anses-13q"]),
+    **dict.fromkeys(["pdl-boulogne", "pdl-neuilly", "pdl-creteil", "pdl-vincennes"], ["anses-13q"]),
+    "pdl-marseille": ["anses-pdl", "dgccrf"], "pdl-aix": ["loi89", "anil"], "pdl-istres": ["sante-pdl", "anses-13q"], "pdl-toulon": ["toulon", "anil"],
+    "pdl-cannes": ["loi89"], "pdl-lavandou": ["anses-13q", "sante-pdl"], "pdl-bordeaux": ["loi89", "anil"], "pdl-nanterre": ["anses-13q", "anses-pdl", "sante-pdl"],
+    "pdl-courbevoie": ["dgccrf", "anil"], "pdl-levallois": ["loi89", "anil"],
+    "rat-paris": ["lepto", "loi89", "ce852"], "rat-marseille": ["caf-rats", "lepto"], "rat-nice": ["loi89"], "rat-toulon": ["certibiocide", "toulon"], "rat-cannes": ["ce852"], "rat-st-tropez": ["lepto"],
+    "cafards-lyon": ["loi89", "certibiocide"], "nuisibles-strasbourg": ["strasbourg", "insalubrite", "certibiocide"], "debarras-nantes": ["insalubrite"],
+    "dio-toulouse": ["caf-diogene", "ars-idf", "insalubrite"], **dict.fromkeys(["dio-strasbourg", "dio-bordeaux", "dio-toulon"], ["ars-idf", "caf-diogene"]), **dict.fromkeys(["dio-nice", "dio-cannes"], ["deces"]),
 }
 
 def related(a, n=4):
@@ -236,6 +265,17 @@ def webpage(path, name, desc, trail=None, typ="WebPage", **kw):
 def write(rel, s):
     with open(f"{PUB}/{rel}", "w", encoding="utf-8") as f: f.write(s)
 
+def llms():
+    """Plan du site en texte simple pour les assistants IA (format proposé par llmstxt.org)."""
+    o = [f"# {SITE['name']}", "", "> Dératisation, désinsectisation, désinfection, débarras et nettoyage Diogène, partout en France.", "",
+         f"- Téléphone : {SITE['phone_display']}, 7 j/7", f"- E-mail : {SITE['email']}", f"- Devis et contact : {U}/contact",
+         "- Délai annoncé : sous 24 h pour les nuisibles ; date fixée après visite pour un débarras",
+         "- Prix de départ : 120 € (rongeurs, cafards, nid accessible, punaises de lit par passage) ; 1 200 € HT (traitement thermique des punaises) ; Diogène, après décès et débarras sur devis",
+         "- Diagnostic et devis gratuits", f"- Zones d'intervention : {U}/zones-dintervention", f"- Mise à jour : {SITE['modified_display']}", ""]
+    for k, c in CATS.items():
+        o += [f"## {c['name']}", ""] + [f"- [{a['h1']}]({U}/{a['slug']}): {a['desc']}" for a in ARTS.values() if a["cat"] == k] + [""]
+    return "\n".join(o)
+
 def main():
     global CSSV, JSV
     os.makedirs(f"{PUB}/assets", exist_ok=True)
@@ -257,6 +297,7 @@ def main():
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' +
           "".join(f"<url><loc>{U}{p}</loc><lastmod>{SITE['modified']}</lastmod>{''.join(f'<image:image><image:loc>{img(i)}</image:loc></image:image>' for i in dict.fromkeys(im))}</url>\n" for p, im in sm) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nDisallow:\n\nSitemap: {U}/sitemap.xml\n")
+    write("llms.txt", llms())
     print(len(sm), "pages ;", "images non utilisées :", sorted(set(IMAGES) - USED))
 
 if __name__ == "__main__": main()

@@ -31,12 +31,27 @@ Si vous découvrez des déjections en réserve, isolez les denrées touchées, j
 Le tarif débute à 120 €. Un immeuble entier ou un contrat pour un commerce fait l'objet d'un devis.
 ## Et si les rats viennent de la rue ?
 Signalez les rats vus dans un square ou sur un trottoir à la mairie, qui gère l'espace public. De votre côté, fermez les accès : soupiraux, bas de portes, siphons cassés. Une canalisation fissurée peut alimenter une cave en rongeurs pendant des mois. Les Hauts-de-Seine, la Seine-Saint-Denis et le Val-de-Marne connaissent les mêmes situations.
+## Quel est le prix d'une dératisation à Paris ?
+| Lieu | Ce qui détermine le devis |
+| Studio ou appartement | 120 € au départ, nombre de visites |
+| Cave et local à poubelles | Surface, encombrement, accès aux réseaux |
+| Immeuble complet | Nombre de cages d'escalier et de postes |
+| Commerce alimentaire | Fréquence des contrôles et documents à fournir |
+Demandez si le prix inclut les visites de contrôle et le retrait des appâts. Une offre limitée à un dépôt de produit ne règle pas les accès, et la situation recommence.
+## Qui paie la dératisation : locataire, bailleur ou syndic ?
+Dans un logement loué, le bailleur finance en principe le traitement. La loi du 6 juillet 1989 exige un logement exempt d'espèces nuisibles et parasites. Il peut se retourner contre le locataire s'il démontre que son comportement est en cause, par exemple un défaut d'entretien durable. Dans les caves, les cours et les locaux à déchets, la dépense revient à la copropriété et se répartit selon les tantièmes.
+## Quels risques pour la santé ?
+Les rats peuvent porter la leptospirose, transmise par l'urine, surtout à travers une plaie ou une eau souillée. Santé publique France estime la fréquence à environ un cas pour 100 000 habitants par an dans l'Hexagone : la maladie est rare, mais sérieuse. Si de la fièvre et des douleurs musculaires apparaissent dans les trois semaines après un contact, consultez et signalez l'exposition. Pour nettoyer sans danger, suivez [notre méthode](@rat-nice).
 ? Combien de temps dure une dératisation ?
 Comptez en général deux à quatre semaines entre le premier passage et l'arrêt de l'activité. Une petite présence de souris se règle parfois plus vite.
 ? Les produits présentent-ils un risque pour mon chat ou mon chien ?
 Les raticides sont toxiques pour les animaux. C'est pourquoi ils sont placés dans des boîtes fermées à clé. Signalez toujours vos animaux au technicien.
 ? Les ultrasons éloignent-ils les souris ?
 Leur effet, quand il existe, ne dure pas. Les rongeurs s'y habituent. Fermer les accès reste bien plus efficace.
+? Un rat peut-il remonter par les toilettes ?
+Oui, c'est rare mais possible aux étages bas, car il nage bien. Un clapet anti-retour sur l'évacuation limite ce risque.
+? Peut-on acheter soi-même un raticide professionnel ?
+Non. Les produits les plus concentrés sont réservés aux personnes titulaires du Certibiocide. Un usage maladroit met en danger enfants, animaux et rapaces.
 
 === rat-toulon
 slug: comment-se-debarrasser-des-rats-et-souris-a-toulon-solution-urgente-24h
@@ -64,12 +79,32 @@ Un piège attrape un individu, rarement un groupe. Les rats se méfient des obje
 Points à contrôler en priorité : tuiles de rive, grilles d'aération, arrivées de climatisation, branches à moins d'un mètre du toit, regards d'évacuation et portail de garage.
 ## Combien cela coûte-t-il, et sous quel délai ?
 Le diagnostic est gratuit et le traitement commence à 120 €. Nous intervenons sous 24 heures à Toulon et dans les communes voisines. Le nombre de visites et les travaux de fermeture font évoluer le prix, détaillé sur le devis.
+## Dératisation à Toulon : quel prix selon le rongeur ?
+Le tarif de départ est le même, 120 €. Les travaux diffèrent ensuite.
+| Rongeur | Zone traitée | Travaux fréquents |
+| Souris | Cuisine, gaines | Rebouchage de petits passages |
+| Rat noir | Combles, toiture, arbres | Tuiles de rive, branches, grilles |
+| Rat brun | Cave, vide sanitaire, regards | Siphon, porte, canalisation |
+Demandez un devis qui sépare le traitement et la fermeture des accès. Vous pourrez confier les petites réparations à votre artisan.
+## Comment protéger les combles et le jardin ?
+- Taillez les branches qui touchent le toit ou la treille.
+- Ramassez agrumes, figues et olives tombés, dont le rat noir se nourrit.
+- Posez une grille métallique sur chaque aération, sans la condamner.
+- Rangez le bois à trente centimètres du sol et loin de la façade.
+- Surveillez les câbles qui relient le poteau à la maison.
+Inspectez au début de l'automne : les premières nuits fraîches poussent les rongeurs vers les isolants.
+## Rat, souris, loir : comment vérifier dans les combles ?
+Cherchez les crottes, les noyaux rongés et les coulées grasses le long des poutres. Le loir a une queue touffue, dort en hiver et peut faire beaucoup de bruit en été. Il ne se traite pas comme un rat. Un bourdonnement en journée signale plutôt des insectes : lisez alors notre page sur les [nids sous toiture](@fre-st-raphael).
 ? Les rats noirs descendent-ils dans les pièces de vie ?
 Rarement au début. Si la nourriture manque dans les combles ou le jardin, ils explorent la cuisine par les gaines et les cloisons.
 ? L'odeur d'ammoniaque ou de menthe suffit-elle ?
 Non. Elle peut gêner quelques heures, mais n'éloigne pas un animal qui a trouvé nourriture et abri.
 ? Que faire d'une odeur de rongeur mort dans une cloison ?
 Elle disparaît en une à trois semaines. Si elle est forte ou localisée près d'une trappe, nous pouvons rechercher le cadavre et désinfecter.
+? Le service d'hygiène de Toulon dératise-t-il les logements ?
+Les parties privées relèvent du propriétaire ou du syndic. Signalez à la mairie les rats vus sur la voie publique, dans un parc ou près d'une école.
+? Les rats abîment-ils l'isolation ?
+Oui. Ils creusent des galeries dans la laine minérale et y urinent. Une partie souillée doit parfois être retirée, puis remplacée.
 
 === rat-marseille
 slug: comment-se-debarrasser-des-rats-et-souris-a-marseille-solution-urgente-24h
@@ -103,12 +138,33 @@ Les rongeurs peuvent transmettre des maladies, dont la leptospirose, par leur ur
 En cas de morsure, lavez longuement la plaie et consultez un médecin le jour même.
 ## Comment intervenons-nous ?
 Après un diagnostic gratuit, le technicien pose pièges et postes verrouillés, revient contrôler les consommations et vous remet la liste des accès à fermer. Le tarif débute à 120 €. Nous couvrons Marseille, des quartiers Nord à la Valentine, et les communes proches. Un [traitement des cafards](@cafards-lyon) peut être associé : les deux nuisibles partagent souvent les mêmes locaux.
+## Combien coûte une dératisation à Marseille ?
+Pour un logement, comptez à partir de 120 €. Pour un immeuble, le devis dépend du nombre de caves, de postes et de visites. Comparez deux scénarios sur un an : trois interventions en urgence, ou un suivi programmé avec réparations. Le second règle la cause et donne au conseil syndical un budget connu.
+Dans le devis, vérifiez le nombre de contrôles, la liste des accès à fermer et le retrait final des appâts.
+## Propriétaire, locataire ou syndic : qui agit ?
+| Endroit | Responsable habituel |
+| Intérieur d'un logement loué | Le bailleur |
+| Intérieur d'un logement occupé par son propriétaire | Le propriétaire |
+| Caves, cour, vide-ordures | Le syndic |
+| Rue, place, plage | La mairie ou la métropole |
+Le locataire doit prévenir vite et laisser l'accès. La CAF rappelle toutefois que les frais peuvent lui revenir si son comportement a provoqué l'infestation.
+## Quels indices photographier pour convaincre un syndic ?
+1. Les crottes, à côté d'une pièce de monnaie.
+2. Un sac ou un câble rongé.
+3. Les traces grasses le long d'un mur.
+4. Le trou d'accès, avec un mètre ruban.
+5. Un local à déchets débordant ou une porte cassée.
+Ajoutez un plan simple des emplacements et la date de chaque observation. Les commerçants peuvent s'inspirer du [plan de lutte pour un établissement](@rat-cannes).
 ? Combien de rats y a-t-il si j'en vois un ?
 On ne peut pas le déduire. Mais en voir un en plein jour, ou plusieurs fois par semaine, indique souvent une présence déjà installée.
 ? La mairie dératise-t-elle les logements privés ?
 Non, elle agit sur l'espace public et les réseaux dont elle a la charge. Le logement revient au propriétaire, les parties communes au syndic.
 ? Est-ce au locataire de payer ?
 En principe, le bailleur prend en charge une infestation qu'il n'a pas causée. Si un défaut d'entretien du locataire est établi, la répartition peut changer.
+? Quand les rats sont-ils le plus visibles à Marseille ?
+On les remarque davantage quand la nourriture abonde dehors, en été, et quand des travaux ou de fortes pluies perturbent leurs galeries. Ils sont présents toute l'année.
+? Un contrat annuel est-il obligatoire ?
+Non pour un particulier. Il devient utile dans un immeuble ou un commerce exposé en permanence.
 
 === rat-nice
 slug: comment-se-debarrasser-des-rats-et-souris-a-nice-solution-urgente-24h
@@ -145,12 +201,29 @@ Il recherche l'origine : gaine commune, local à vélos, faux plafond d'un comme
 En location saisonnière, prévenez-nous des dates de séjour afin que les visites aient lieu entre deux voyageurs.
 ## Comment nettoyer après une infestation ?
 Ouvrez les fenêtres trente minutes. Mettez des gants et un masque, pulvérisez un désinfectant sur les déjections, attendez, puis ramassez au papier absorbant. Lavez ensuite la surface. Balayer à sec disperse des poussières contaminées.
+## Combien coûte une intervention contre les souris à Nice ?
+À partir de 120 €, diagnostic gratuit. Un appartement avec deux passages de tuyaux à fermer se traite plus vite qu'une villa avec garage, cave et jardin. Si une gaine commune est en cause, le devis peut distinguer la part du logement et celle de la copropriété.
+Avant d'appeler, notez depuis quand vous voyez des traces, dans quelles pièces et ce que vous avez déjà posé.
+## Quel piège choisir contre une souris ?
+| Piège | Intérêt | Limite |
+| Tapette mécanique | Rapide, réutilisable | À placer hors de portée des enfants |
+| Boîte fermée avec tapette | Plus sûre avec un animal | À contrôler chaque jour |
+| Cage de capture | Animal vivant | Relâcher loin, sans délai |
+| Plaque de glu | Aucun que nous recommandions | Souffrance, captures accidentelles |
+| Poison en vrac | Aucun | Danger pour enfants et animaux |
+Six tapettes bien placées pendant trois nuits renseignent mieux qu'une seule pendant deux semaines.
+## Comment empêcher les souris de revenir ?
+Bouchez chaque trou où passe un crayon. Tassez de la laine d'acier autour du tuyau, puis recouvrez de mastic ou de mortier. Posez un joint brosse sous la porte palière. Gardez les pâtes, le riz et les croquettes dans des boîtes rigides. Un mois sans crotte ni bruit permet de considérer le problème comme réglé. Si vous habitez une maison sur les collines, vérifiez aussi la présence du [rat noir](@rat-toulon).
 ? Une souris seule peut-elle se reproduire ?
 Une femelle déjà gestante, oui. Une portée compte souvent cinq à huit petits, et plusieurs portées se succèdent dans l'année. Mieux vaut réagir dès les premiers indices.
 ? Un chat règle-t-il le problème ?
 Il peut limiter les visites, mais n'atteint pas les cloisons où vivent les souris. Ne comptez pas sur lui pour une infestation installée.
 ? Faut-il vider les placards avant votre visite ?
 Pas entièrement. Laissez les traces visibles et dégagez seulement l'accès sous l'évier et derrière les appareils.
+? Quelles maladies une souris peut-elle transmettre ?
+Elle peut contaminer les aliments, notamment par des salmonelles, et porter d'autres germes. Jetez toute denrée entamée et désinfectez les surfaces de préparation.
+? Le propriétaire doit-il intervenir pour une souris ?
+Oui, en principe, car le logement loué doit être exempt de nuisibles. Prévenez-le par écrit dès les premières traces.
 
 === rat-st-tropez
 slug: comment-se-debarrasser-des-rats-et-souris-a-saint-tropez-solution-urgente-24h
@@ -179,12 +252,33 @@ Le technicien se déplace avec un véhicule sans logo et adapte l'horaire à vos
 Pour une propriété étendue, nous commençons par la zone de vie, puis les dépendances. Traiter tout le jardin n'a généralement pas de sens : on protège le bâti.
 ## Quels dégâts faut-il vérifier ?
 Alarme, portail, climatisation, chauffage de piscine et faisceaux de voitures anciennes sont souvent touchés. Faites contrôler l'installation électrique avant de tout remettre en marche. Photographiez les dommages pour votre assureur, même si beaucoup de contrats excluent ceux causés par les rongeurs.
+## Quel budget pour protéger une propriété ?
+Une intervention commence à 120 €. Pour une villa avec dépendances, deux visites planifiées, à l'automne et au printemps, se chiffrent plus facilement qu'une urgence en août. Le devis liste les postes, les bâtiments inspectés et les accès à fermer. Les réparations de maçonnerie ou de portail restent à votre artisan.
+## Quelle fiche remettre au gardien ?
+| Point de contrôle | Fréquence | Signe à noter |
+| Local technique de piscine | Chaque mois | Crottes, isolant arraché |
+| Cuisine d'été | Chaque mois | Emballage percé |
+| Garage et voitures | Tous les quinze jours en hiver | Nid sous le capot |
+| Cave à vin | Chaque mois | Étiquettes et bouchons rongés |
+| Toiture et treilles | Chaque trimestre | Branche en contact |
+Une photo par point suffit. Elle évite les relevés remplis de mémoire et vous informe à distance.
+## Que faire quand un rongeur meurt dans la maison fermée ?
+1. Aérez largement avant de chercher.
+2. Portez des gants et un masque, sans balayer à sec.
+3. Suivez les mouches : elles se concentrent près de la source.
+4. Placez le corps dans deux sacs fermés.
+5. Désinfectez, puis lavez les textiles qui ont gardé l'odeur.
+Si l'odeur vient d'une cloison, un technicien peut limiter l'ouverture au bon endroit. La méthode de nettoyage est détaillée dans [notre page niçoise](@rat-nice).
 ? À quel moment programmer un contrôle ?
 En octobre avant la fermeture, puis en mars. Ces deux visites évitent la plupart des urgences d'été.
 ? Peut-on utiliser des appâts dans un jardin avec des chiens ?
 Seulement dans des postes fermés et fixés, après avoir évalué le risque. Le piégeage peut être préféré. Signalez aussi les animaux de passage.
 ? Intervenez-vous dans les communes du golfe ?
 Oui, à Ramatuelle, Gassin, Cogolin, Grimaud et Sainte-Maxime.
+? Les rats s'attaquent-ils aux piscines ?
+Ils cherchent de l'eau et rongent parfois les gaines ou les isolants du local technique. Une cuvette couverte et un local fermé réduisent les visites.
+? Une alarme peut-elle être déclenchée par un rongeur ?
+Oui, un rat peut activer un détecteur de mouvement ou couper un câble. Des alertes nocturnes répétées méritent une inspection.
 
 === rat-cannes
 slug: comment-se-debarrasser-des-rats-et-souris-a-cannes-solution-urgente-24h
@@ -221,9 +315,31 @@ Ces pièces s'intègrent à votre plan de maîtrise sanitaire et répondent aux 
 Au Suquet, les maisons serrées partagent murs et toitures : traitez avec vos voisins. À la Californie et à Super Cannes, l'environnement végétal favorise le rat noir dans les combles. À la Bocca, vérifiez d'abord les caves et les vide-ordures condamnés. Dans tous les cas, commencez par fermer la nourriture et relever les traces.
 ## Quel est le coût d'une dératisation à Cannes ?
 À partir de 120 € pour un traitement ponctuel, diagnostic gratuit. Un établissement recevant du public a souvent intérêt à un suivi régulier, chiffré selon la surface et la fréquence. Nous intervenons sous 24 heures, avec un véhicule sans marquage.
+## Que vérifie un inspecteur dans un restaurant ?
+Le règlement européen n° 852/2004 demande des locaux conçus et tenus pour empêcher l'accès des nuisibles, ainsi que des méthodes adaptées pour les combattre. En pratique, préparez-vous à montrer :
+- l'état des portes, des siphons et des grilles ;
+- les réserves surélevées et propres ;
+- le plan des postes et les dernières fiches de passage ;
+- les mesures prises après une anomalie ;
+- la séparation entre produits de traitement et denrées.
+Un document à jour ne compense pas une porte arrière ouverte toute la soirée.
+## Contrat ou intervention unique : que choisir à Cannes ?
+| Situation | Solution souvent adaptée |
+| Une souris isolée dans un bureau | Intervention unique et rebouchage |
+| Restaurant avec réserve en sous-sol | Suivi régulier |
+| Hôtel saisonnier | Visite avant ouverture, puis contrôles |
+| Résidence avec local à déchets | Deux à quatre visites par an |
+| Commerce voisin infesté | Surveillance renforcée et travaux |
+Le ponctuel débute à 120 €. Pour un suivi, demandez le nombre exact de passages et le délai en cas d'alerte.
+## Comment former l'équipe en dix minutes ?
+Montrez trois photos : une crotte de souris, une crotte de rat, un emballage rongé. Indiquez qui prévenir et où noter. Rappelez deux règles, porte fermée et sol dégagé. Refaites ce point à chaque arrivée de saisonniers. Pour les immeubles mixtes, [l'exemple parisien](@rat-paris) montre comment associer commerce et copropriété.
 ? Dois-je fermer mon restaurant ?
 Pas automatiquement. Tout dépend de l'étendue et du risque pour les aliments. Si des denrées ou des surfaces sont contaminées, suspendez la préparation le temps de nettoyer et de sécuriser.
 ? À quelle fréquence faut-il contrôler les postes ?
 Une visite mensuelle ou trimestrielle est courante. Elle dépend de l'activité, de l'environnement et de l'historique du site.
 ? Traitez-vous aussi les insectes dans le même contrat ?
 Nous pouvons étudier un suivi commun rongeurs et cafards. Précisez-le lors de la demande de devis.
+? Un client peut-il photographier un rat et publier l'image ?
+Oui, et vous ne pourrez pas toujours l'empêcher. Répondez avec les faits : date de l'intervention, zone contrôlée, mesures prises.
+? Peut-on traiter une cuisine sans arrêter le service ?
+Le piégeage peut se faire hors service. Un traitement qui risque de contaminer les denrées impose de protéger ou de vider la zone.

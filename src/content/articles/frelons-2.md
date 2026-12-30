@@ -24,12 +24,27 @@ Vient ensuite la question du retrait. Un petit nid peut être laissé s'il ne g�
 À partir de 120 € pour un volet accessible depuis le sol ou un balcon. À l'étage, le prix dépend du moyen d'accès. Le devis est gratuit.
 ## Comment empêcher une nouvelle installation ?
 Faites poser des joints à brosse le long de la fente de sortie du tablier et bouchez les jeux autour des coulisses. Au printemps, actionnez tous vos volets au moins une fois par semaine. L'article consacré aux [volets roulants à Salon-de-Provence](@fre-salon) détaille le contrôle des différents types de coffres.
+## Quelles guêpes trouve-t-on dans un volet roulant ?
+Le plus souvent la guêpe commune ou la guêpe germanique, qui construisent un nid enveloppé, gris ou beige. Les polistes préfèrent la lame finale ou le dessous du caisson, avec un petit nid ouvert. Des abeilles solitaires peuvent aussi occuper les trous d'évacuation : elles ne forment pas de colonie, ne défendent pas leur nid et ne nécessitent pas d'insecticide. C'est la raison pour laquelle nous observons les allées et venues avant de choisir un traitement.
+## Que faire si le nid se découvre volet fermé ?
+1. Laissez le volet dans sa position. S'il est baissé, la pièce reste protégée.
+2. Fermez la fenêtre et calfeutrez la trappe intérieure avec du ruban adhésif.
+3. Retirez la télécommande ou coupez la programmation automatique.
+4. Posez un linge au bas de la porte de la pièce.
+5. Notez par où entrent les insectes, depuis l'extérieur et à distance.
+Un volet programmé qui remonte seul à sept heures peut écraser le nid et libérer la colonie dans la chambre. C'est l'accident le plus facile à éviter.
+## Copropriété ou location : qui s'en occupe ?
+Le volet est souvent privatif, mais la façade est commune. Demandez au syndic si l'intervention depuis l'extérieur impose une autorisation. En location, informez le bailleur le jour même. Pour connaître la méthode selon le caisson, lisez notre comparatif des [types de coffre](@fre-salon).
 ? Puis-je dormir dans la chambre concernée ?
 Mieux vaut changer de pièce jusqu'à l'arrêt complet de l'activité, porte fermée et bas de porte calfeutré.
 ? Les guêpes abîment-elles le volet ?
 Le nid est en papier et n'attaque pas le mécanisme. Il peut cependant bloquer l'enroulement ou creuser un isolant tendre.
 ? Traitez-vous aussi les frelons dans un coffre ?
 Oui, la méthode est proche. Le frelon européen apprécie les coffres spacieux.
+? Combien de temps dure l'intervention sur un volet ?
+Souvent moins d'une heure quand la trappe s'ouvre facilement. Prévoyez davantage si l'isolant du coffre a été creusé.
+? Le bruit de grattement dans le coffre vient-il des guêpes ?
+C'est possible : elles râpent l'isolant pour agrandir le nid. Un bruit nocturne avec des déjections évoque plutôt une souris.
 
 === fre-salon
 slug: guepes-dans-les-volets-roulants-a-salon-de-provence-solutions
@@ -61,12 +76,27 @@ Sous le vent de la Crau, évitez de laisser le tablier entrouvert avant notre ar
 3. Le bon enroulement du tablier, à essayer lentement.
 4. La présence de débris de papier et de larves mortes, à aspirer pour éviter les odeurs.
 Posez ensuite des brosses d'étanchéité. Pour connaître les erreurs à éviter pendant l'attente, reportez-vous à notre article sur les [guêpes dans les volets à Villenave-d'Ornon](@fre-villenave).
+## Quel prix pour un nid dans un volet à Salon-de-Provence ?
+Le traitement débute à 120 €. Deux éléments peuvent modifier le devis : une trappe scellée par la peinture ou le carrelage, et un étage sans accès depuis un balcon. Le remplacement d'un joint, d'un isolant ou d'une lame abîmée relève du menuisier ou du poseur, pas de la désinsectisation. Demandez deux lignes distinctes si une même personne vous propose les deux.
+## Comment empêcher les guêpes de revenir dans le coffre ?
+- Changez les brosses et les joints usés de la coulisse.
+- Bouchez au mastic les jours entre le caisson et la maçonnerie, une fois le nid mort.
+- Posez une grille fine sur les aérations, sans gêner l'évacuation de l'eau.
+- Manœuvrez chaque volet une fois par semaine d'avril à juin, y compris dans les chambres d'amis.
+- Contrôlez en mars : un nid naissant a la taille d'une noix.
+Le mouvement régulier est la mesure la plus simple. Une reine abandonne un chantier sans cesse dérangé.
+## Et si ce sont des frelons asiatiques ?
+Le premier nid du printemps peut se trouver sous un abri, donc dans un caisson. L'insecte est presque noir, avec des pattes jaunes. Dans les Bouches-du-Rhône, le Département peut rembourser la moitié de la facture, jusqu'à 100 €, à condition de faire valider le nid **avant** de le détruire et de choisir une entreprise de sa liste. Les étapes figurent dans notre page sur le [frelon asiatique à Marseille](@fre-marseille-nid). Les guêpes n'ouvrent pas droit à cette aide.
 ? La mairie peut-elle intervenir sur un volet ?
 Non. Il s'agit d'une propriété privée. La destruction revient au propriétaire ou à l'occupant, selon la situation.
 ? Quand puis-je réutiliser le volet ?
 Après l'arrêt complet du trafic, en général sous deux jours, et une fois le nid contrôlé. Le technicien vous donne son accord.
 ? Un nid dans un volet peut-il passer inaperçu ?
 Oui, surtout dans une pièce peu occupée. Un petit tas de fragments gris sur l'appui de fenêtre est un indice discret.
+? Faut-il démonter tout le volet ?
+Rarement. L'ouverture de la trappe suffit dans la majorité des cas. Le tablier reste en place.
+? Peut-on aspirer les guêpes mortes ?
+Oui, une fois l'activité terminée et le délai indiqué par le technicien passé. Videz ensuite le bac dans un sac fermé.
 
 === fre-talence
 slug: comment-reconnaitre-un-nid-de-frelons-a-talence-guide-visuel
@@ -98,12 +128,32 @@ Les bouquets d'arbres des parcs et les jardins proches de la barrière de Saint-
 Un essaim d'abeilles est une grappe vivante et mouvante, sans papier. Un nid d'écureuil est un amas de feuilles et de brindilles. Une boule de gui est verte et végétale. Si l'objet semble fait de papier mâché et que des insectes y entrent, il s'agit bien d'un nid de guêpes ou de frelons.
 ## Que faire une fois le nid identifié ?
 Éloignez-vous, prévenez les occupants et ne jetez rien. Signalez un nid de frelons asiatiques à la mairie. Pour la destruction, nos techniciens interviennent sous 24 heures, à partir de 120 € pour un nid accessible. La photo que vous avez prise nous sert à prévoir le matériel. Vous voulez savoir si un nid est encore occupé ? Consultez [les étapes d'évolution d'un nid](@fre-martigues).
+## Comment prendre une photo utile sans se mettre en danger ?
+1. Restez à cinq mètres au moins et utilisez le zoom.
+2. Prenez une vue large qui montre le support et la hauteur.
+3. Ajoutez une vue de l'ouverture : latérale chez le frelon asiatique, vers le bas chez le frelon européen.
+4. Photographiez un insecte posé, de profil, si l'occasion se présente.
+5. Évitez le flash, le drone et le bâton pour « faire sortir » les insectes.
+Une photo un peu floue mais complète vaut mieux qu'un gros plan dangereux.
+## Quelle taille de nid correspond à quelle période ?
+| Période | Diamètre courant | Ce que vous voyez |
+| Mars à mai | 5 à 10 cm | Une reine seule, puis quelques ouvrières |
+| Juin et juillet | 10 à 40 cm | Vols réguliers, enveloppe qui s'étend |
+| Août à novembre | 40 à 80 cm | Trafic continu, insectes sur la surface |
+| Hiver | Variable | Enveloppe grise, déchirée, sans activité |
+Ces repères décrivent le frelon asiatique. Un nid de guêpes atteint plus rarement le volume d'un ballon de basket.
+## Combien coûte la destruction à Talence ?
+À partir de 120 € pour un nid accessible, avec un devis gratuit établi sur photo ou sur place. Vous n'avez pas besoin de connaître l'espèce avant d'appeler. Si le nid se trouve sur le campus, dans un parc ou au bord d'une voie, contactez d'abord le gestionnaire du lieu. Pour connaître le comportement de l'espèce, continuez avec le [guide du frelon asiatique](@fre-pessac).
 ? Un nid de guêpes peut-il devenir un nid de frelons ?
 Non. Chaque espèce construit le sien. Le frelon asiatique peut par contre changer d'emplacement en cours de saison et bâtir un second nid plus grand.
 ? Peut-on identifier un nid la nuit ?
 Évitez. La lumière attire certains frelons et vous voyez mal vos voies de repli.
 ? La photo suffit-elle pour établir un devis ?
 Elle permet une première estimation. Le prix est confirmé sur place, selon la hauteur et l'accès.
+? Un nid dans le sol peut-il être un nid de frelons ?
+C'est possible, mais plus rare. Un trafic d'insectes jaune vif sortant d'un trou de pelouse désigne presque toujours des guêpes.
+? Les frelons construisent-ils avec de la terre ?
+Non, avec des fibres de bois mâchées. De petites urnes ou tubes de terre sèche sont l'œuvre de guêpes maçonnes solitaires, peu dangereuses.
 
 === fre-martigues
 slug: comment-reconnaitre-un-nid-de-frelons-a-martigues-guide-visuel
@@ -132,12 +182,23 @@ Dans le climat doux du littoral, l'activité peut durer jusqu'en décembre. Ne v
 Ce n'est pas obligatoire. Il ne sera pas réutilisé et se désagrégera. Le retrait se justifie s'il est lourd, placé au-dessus d'un passage ou logé dans un plafond. Profitez-en pour noter son emplacement : les mêmes conditions peuvent attirer une autre reine l'année suivante.
 ## Quand nous appeler ?
 Dès que vous voyez un nid actif près d'une habitation, d'un jardin fréquenté ou d'un lieu de travail. Nous intervenons sous 24 heures à Jonquières, Ferrières, l'Île et dans les communes voisines, à partir de 120 €. Si vous hésitez sur l'espèce, comparez avec le [guide visuel des nids](@fre-talence).
+## Frelon asiatique à Martigues : comment demander l'aide du Département ?
+Pour un nid actif, le Département des Bouches-du-Rhône prend en charge la moitié du prix TTC, avec un plafond de 100 €. Trois conditions reviennent dans le dispositif : un signalement préalable, la confirmation de l'espèce par un référent et le recours à une entreprise de la liste départementale. Seul le propriétaire qui a réglé la facture peut demander le remboursement.
+L'étape du nid a donc une conséquence pratique. Un nid mort en décembre n'est pas subventionné. Un nid primaire de mai l'est, s'il est confirmé, et coûte moins cher à atteindre. Contrôlez les règles de l'année sur le site du Département.
+## Quel prix à chaque stade ?
+Au printemps, un nid bas correspond en général au tarif de départ de 120 €. En été, la colonie peut avoir déménagé dans un arbre : la perche ou la nacelle s'ajoute alors au devis. En automne, l'accès reste le premier critère. L'augmentation tient à la hauteur, pas au nombre d'insectes.
+## Pourquoi trouve-t-on deux nids de tailles différentes ?
+Le frelon asiatique change souvent d'adresse au début de l'été. Le nid primaire, petit et abrité, devient trop étroit. Les ouvrières construisent plus haut une seconde sphère et la reine les rejoint. Le premier nid reste vide sous l'auvent. Vérifiez les deux avant d'appeler, car un seul demande un traitement. Le [calendrier mois par mois](@fre-draguignan) aide à situer votre observation.
 ? Combien de frelons vivent dans un nid ?
 Quelques individus en mai, plusieurs centaines à plus d'un millier au même moment en fin d'été pour un grand nid de frelons asiatiques.
 ? Les frelons vivent-ils tout l'hiver dans le nid ?
 Non. Les ouvrières et la vieille reine meurent. Seules les jeunes reines fécondées hibernent, isolées, dans le bois mort, le sol ou un abri.
 ? Peut-on conserver un nid vide en décoration ?
 Oui, après s'être assuré qu'il est mort et n'a pas été traité à l'insecticide. Laissez-le sécher dans un endroit ventilé.
+? Un nid tombé au sol est-il encore dangereux ?
+Il peut l'être s'il est tombé en saison. Ne le ramassez pas, éloignez les enfants et observez-le de loin avant de nous appeler.
+? À quelle vitesse un nid grossit-il ?
+La croissance s'accélère quand les ouvrières prennent le relais de la reine, à partir de juin. Une sphère peut alors doubler de diamètre en quelques semaines.
 
 === fre-merignac
 slug: destruction-de-nid-de-frelons-a-merignac-solution-urgente-des-120euro
@@ -166,12 +227,28 @@ Le technicien arrive équipé d'une combinaison renforcée et d'une perche. Il o
 Le déplacement à Mérignac, le diagnostic, le produit et la destruction d'un nid accessible de plain-pied. La hauteur, une toiture fragile ou plusieurs nids donnent lieu à un devis complémentaire, toujours accepté avant de commencer. Pour comprendre ces écarts, lisez [comment se calcule le tarif d'un nid](@fre-hyeres).
 ## Comment éviter que cela se reproduise ?
 Inspectez en avril et mai les auvents, abris de vélos, locaux techniques et haies. Bouchez les passages sous les tuiles et couvrez les conteneurs à déchets. Un nid repéré au printemps se traite en quelques minutes.
+## Mairie, entreprise ou pompiers : qui appeler à Mérignac ?
+Sur le domaine public, la commune organise l'intervention. Sur une parcelle privée, la destruction est à la charge du propriétaire. Les pompiers se déplacent lorsqu'un danger immédiat menace des personnes et qu'aucune autre solution n'existe. Une personne en détresse respiratoire après une piqûre relève du 15, pas d'une entreprise.
+## Quel plan suivre sur un site professionnel ?
+| Moment | Responsable | Action |
+| Découverte | Témoin | S'éloigner et prévenir |
+| Dans les 10 minutes | Encadrant | Baliser, fermer portes et aérations |
+| Dans l'heure | Services généraux | Photo, appel, information des équipes |
+| Avant l'intervention | Accueil | Autoriser l'accès, prévoir le stationnement |
+| Après | Services généraux | Consigner la date et lever le balisage |
+Dans les zones logistiques et aéroportuaires, ajoutez le délai des badges et de l'accompagnement. Il dépasse parfois la durée du traitement.
+## Que vérifier dans un pavillon après l'intervention ?
+Observez l'entrée du nid le lendemain, à distance. Quelques retardataires sont normaux, un va-et-vient régulier ne l'est pas : rappelez-nous. Contrôlez ensuite les bois de rive, les grilles de ventilation et l'abri de jardin. Un nid sous tuiles impose des précautions propres, décrites dans notre page sur la [toiture](@fre-st-raphael).
 ? Quelle différence entre frelon européen et asiatique ?
 Le premier est plus grand, roux et jaune. Le second est plus sombre, avec une bande orangée et des pattes à bout jaune. Les deux défendent leur nid.
 ? Des frelons entrent dans la maison le soir, y a-t-il un nid ?
 Pas forcément. Le frelon européen est attiré par la lumière. Fermez les fenêtres et observez le lendemain s'il existe un point d'entrée régulier sur la façade.
 ? Un traitement est-il possible sous la pluie ?
 Oui dans une cavité. Pour un nid en hauteur, le vent et la pluie peuvent imposer de décaler l'intervention pour la sécurité du technicien.
+? Un frelon attiré par la lumière est-il asiatique ?
+Le plus souvent, c'est un frelon européen : il vole aussi la nuit. Le frelon asiatique cesse presque toute activité à la tombée du jour.
+? Peut-on détruire un nid pendant les heures de bureau ?
+Oui, si la zone peut être évacuée. Une intervention tôt le matin gêne moins l'activité et trouve davantage d'insectes au nid.
 
 === fre-aix
 slug: destruction-de-nid-de-frelons-a-aix-en-provence-expert-des-120euro
@@ -195,12 +272,28 @@ Non. Le choc et les vibrations déclenchent une attaque avant même que la branc
 Les bastides aixoises offrent d'autres abris : l'arrière des génoises, les combles non isolés, les poutres de pool-house. Le nid y est plus bas, mais plus proche des habitants. Le traitement se fait par poudrage à l'entrée. L'article dédié aux [nids sous toiture](@fre-st-raphael) explique pourquoi il ne faut pas reboucher trop tôt.
 ## Que faire avec un nid près d'un centre équestre ou d'un rucher ?
 Déplacez les chevaux hors du périmètre et prévenez l'apiculteur. Le frelon asiatique capture les abeilles à l'entrée des ruches. Détruire le nid soulage le rucher voisin, à condition que l'insecticide reste confiné au nid.
+## Combien coûte un nid de frelons à Aix-en-Provence ?
+| Situation | Base du devis |
+| Nid à portée de perche | 120 € au départ |
+| Génoise au premier étage | Temps d'accès et protection de la façade |
+| Platane ou chêne, plus de 10 m | Perche longue, nacelle ou grimpeur |
+| Pool-house, faux plafond | Ouverture et refermeture d'un panneau |
+Une photo large du terrain permet d'exclure ou de confirmer la nacelle, ce qui change davantage le prix que la taille du nid.
+## L'aide du Département s'applique-t-elle au pays d'Aix ?
+Oui, pour le frelon asiatique et dans les Bouches-du-Rhône : 50 % du montant TTC, au maximum 100 €, une fois par an et par propriété. Signalez d'abord le nid, laissez un référent le confirmer, puis passez par une entreprise inscrite sur la liste du Département. Si vous habitez Pertuis, dans le Vaucluse, ces règles ne s'appliquent pas : renseignez-vous auprès de votre mairie.
+Le frelon européen, encore courant dans les vieux chênes de la campagne aixoise, n'est pas concerné. Moins nombreux au nid et utile contre d'autres insectes, il peut rester en place s'il ne gêne personne.
+## Le nid est haut et loin : faut-il vraiment le détruire ?
+Pour la sécurité des passants, pas toujours. Un nid à quinze mètres, sans balcon ni élagage prévu, expose peu. Pour les abeilles, la réponse change s'il s'agit de frelons asiatiques près d'un rucher. Mesurez aussi votre saison : après les fortes gelées, l'intervention n'apporte plus rien. Notre page [quand intervenir](@fre-draguignan) détaille ce choix.
 ? Quelle est la meilleure période pour détruire un nid ?
 Le printemps, quand il est petit et bas. En été et à l'automne, la destruction reste utile dès que le nid est actif et proche des personnes.
 ? L'arbre souffre-t-il du traitement ?
 Non. Le produit est injecté dans le nid, en faible quantité. L'arbre n'est ni percé ni coupé.
 ? Mon jardin n'a pas d'accès pour une nacelle, est-ce un problème ?
 Pas forcément. Une perche ou un grimpeur peut suffire. Des photos du site et de l'accès permettent de le vérifier avant la visite.
+? Peut-on traiter un nid par drone ?
+Certaines entreprises le proposent dans un cadre réglementé. Nous travaillons à la perche, avec une nacelle ou un grimpeur selon l'accès.
+? Un nid classé dans un arbre protégé pose-t-il problème ?
+Le traitement ne coupe pas l'arbre. Une taille dans un secteur protégé peut en revanche demander une autorisation.
 
 === fre-aubagne
 slug: frelons-asiatiques-a-aubagne-guide-complet-deradication
@@ -228,12 +321,32 @@ La recherche des nids primaires sous les auvents et dans les abris reste à la p
 - Fermez les accès aux combles avec une grille fine.
 - Ramassez les fruits mûrs et couvrez le compost.
 - Observez vos haies avant de les tailler.
+## Combien l'aide du Département 13 peut-elle vous rapporter ?
+Le dispositif rembourse la moitié du prix TTC, sans dépasser 100 €. Voici ce que cela donne :
+| Facture TTC | Aide théorique | Reste à payer |
+| 120 € | 60 € | 60 € |
+| 180 € | 90 € | 90 € |
+| 200 € | 100 € | 100 € |
+| 300 € | 100 € (plafond) | 200 € |
+Ces exemples supposent un dossier accepté. Le nid doit être actif, situé chez vous dans les Bouches-du-Rhône, signalé puis validé par un référent. L'entreprise doit figurer sur la liste départementale : demandez-le avant de signer, à nous comme aux autres. Vérifiez enfin les règles de l'année en cours sur departement13.fr.
+## Quels documents préparer ?
+- Une photo du nid et son emplacement précis.
+- Votre dernier avis de taxe foncière.
+- La facture acquittée, à votre nom, qui mentionne la destruction du nid.
+- Un relevé d'identité bancaire.
+Le mode d'emploi du Département donne la liste exacte. Ne lancez pas les travaux avant la visite du référent, sauf danger immédiat.
+## Combien coûte la destruction avant remboursement ?
+Notre tarif commence à 120 € pour un nid accessible. Dans les collines du Garlaban ou les jardins de la vallée de l'Huveaune, un nid en cime demande une perche longue ou une nacelle, précisée au devis. Pour estimer la hauteur et la nature du nid, aidez-vous de notre page sur les [étapes du nid](@fre-martigues).
 ? Suis-je obligé de détruire un nid de frelons asiatiques ?
 Les obligations dépendent des mesures prises dans votre département. Quoi qu'il en soit, vous pouvez être tenu responsable si un nid connu cause un accident chez vous. Renseignez-vous en mairie.
 ? Les abeilles se défendent-elles contre ce frelon ?
 L'abeille européenne se défend mal, faute d'avoir évolué avec lui. Des muselières ou des grilles posées à l'entrée des ruches l'aident à sortir.
 ? Le frelon asiatique attaque-t-il sans raison ?
 Loin de son nid, il est peu agressif. Il défend son nid contre les vibrations et l'approche.
+? Un locataire peut-il demander l'aide ?
+Le dispositif s'adresse au propriétaire qui paie la facture. Le locataire prévient donc son bailleur.
+? Les nids de guêpes sont-ils remboursés ?
+Non. L'aide concerne le frelon asiatique, après confirmation de l'espèce.
 
 === fre-toulon
 slug: piqure-de-frelon-asiatique-conseils-pour-les-habitants-de-toulon
@@ -268,12 +381,33 @@ Vous avez fait une forte réaction ? Parlez-en à votre médecin, qui pourra vou
 ## Que faire du nid ?
 Ne retournez pas le chercher. Notez l'endroit et interdisez le passage. Dans les jardins du Mourillon ou du Faron, un nid caché dans une haie peut provoquer plusieurs accidents avant d'être repéré. Nous intervenons à Toulon sous 24 heures, à partir de 120 €. Pour les situations particulières, comme un enfant piqué ou des piqûres multiples, voyez aussi notre [guide d'urgence](@fre-begles).
 Cet article informe et ne remplace pas un avis médical.
+## Que contient une trousse utile contre les piqûres ?
+- Une pince fine, pour retirer un dard d'abeille sans presser la poche à venin.
+- Un antiseptique et une poche de froid.
+- Une crème apaisante conseillée par votre pharmacien.
+- Le stylo d'adrénaline, si un médecin vous l'a prescrit, avec sa date de péremption.
+- Un carton avec le 15, le 112 et l'adresse exacte du lieu.
+Le frelon et la guêpe ne laissent pas leur dard. Si vous en trouvez un, une abeille est en cause.
+## Quelles personnes doivent être plus prudentes ?
+| Situation | Précaution |
+| Allergie connue au venin | Trousse sur soi, ne pas rester seul près d'un nid |
+| Jeune enfant | Surveiller la respiration et l'état général |
+| Maladie du cœur ou des poumons | Demander un avis médical rapidement |
+| Traitement par bêtabloquant | Le signaler au médecin ou au 15 |
+| Piqûre dans la bouche | Appeler le 15 sans attendre |
+Ces indications ne remplacent pas l'avis d'un médecin.
+## Où signaler un nid à Toulon ?
+La mairie reçoit les signalements de frelons asiatiques. Un nid repéré après une piqûre doit être traité avant que d'autres personnes ne passent : école, sentier du Faron, copropriété. Sur votre terrain, l'intervention commence à 120 € et nous nous déplaçons sous 24 heures. Un doute sur l'espèce se lève avec une [photo du nid](@fre-talence).
 ? Combien de temps dure la douleur ?
 Elle est maximale pendant la première heure, puis s'atténue. Une douleur qui augmente après 48 heures doit faire consulter.
 ? Faut-il aller aux urgences après une seule piqûre ?
 Non, si la réaction reste locale. Oui, sur avis du 15, si un signe général apparaît.
 ? Peut-on être allergique sans le savoir ?
 Oui. Une première piqûre peut sensibiliser l'organisme sans symptôme, et la suivante provoquer une réaction. D'où l'intérêt de surveiller son état à chaque fois.
+? Peut-on conduire après une piqûre ?
+Attendez au moins une demi-heure et assurez-vous qu'aucun malaise n'apparaît. Une réaction allergique grave survient en général dans les minutes qui suivent.
+? Un test d'allergie est-il utile ?
+Oui, après une réaction étendue ou un malaise. Votre médecin peut vous orienter vers un allergologue, qui propose parfois une désensibilisation.
 
 === fre-begles
 slug: piqure-de-frelon-asiatique-a-begles-que-faire-en-urgence-
@@ -304,12 +438,26 @@ Au printemps suivant, contrôlez les emplacements abrités et fermez les accès 
 ## Et après la piqûre ?
 Surveillez la zone deux à trois jours. Une rougeur qui s'étend, une chaleur ou de la fièvre peuvent traduire une infection. Si vous avez présenté une réaction étendue ou un malaise, demandez à votre médecin un bilan allergologique avant la prochaine saison.
 Ces informations ne remplacent pas un avis médical.
+## Enfant piqué : comment surveiller les heures suivantes ?
+1. **Les 15 premières minutes.** Ne le laissez pas seul. Cherchez une gêne à respirer, des lèvres qui gonflent, une pâleur.
+2. **La première heure.** Observez l'apparition de plaques loin de la piqûre, de vomissements ou d'une somnolence.
+3. **Le soir.** Un gonflement local et une rougeur sont courants. Entourez leur limite au stylo pour suivre leur évolution.
+4. **Les jours suivants.** Une zone chaude, de plus en plus douloureuse, ou une fièvre justifient une consultation.
+Appelez le 15 dès qu'un signe général apparaît, même si la piqûre semble banale.
+## Frelon, guêpe ou abeille : la piqûre change-t-elle la conduite ?
+Les premiers gestes sont les mêmes : s'éloigner, laver, refroidir, surveiller. L'abeille laisse son dard, qu'il faut retirer vite. La guêpe et le frelon peuvent piquer plusieurs fois. L'allergie à l'un n'entraîne pas forcément l'allergie à l'autre, mais un médecin doit l'évaluer. Sur le long terme, c'est la réaction de la personne qui compte, plus que l'espèce.
+## Après l'accident, comment faire détruire le nid à Bègles ?
+Balisez la zone et appelez-nous : le traitement d'un nid accessible débute à 120 €, sous 24 heures. En bord de Garonne ou dans un parc, c'est à la mairie d'agir. Dans une résidence, écrivez au syndic en mentionnant l'accident. Gardez le certificat médical si une personne a été blessée. Pour choisir l'interlocuteur, consultez [qui appeler devant un nid](@fre-bordeaux).
 ? À partir de combien de piqûres est-ce grave ?
 Il n'y a pas de seuil sûr : une seule piqûre suffit chez une personne allergique. Au-delà de quelques piqûres, demandez systématiquement un avis médical.
 ? Quel est le meilleur piège à frelons après une piqûre ?
 Aucun piège ne règle le problème d'un nid proche. Il faut localiser et détruire la colonie. Le piégeage sélectif ne concerne que les reines, au printemps.
 ? Le vinaigre soulage-t-il la piqûre ?
 Son efficacité n'est pas démontrée. Le froid, le lavage et l'avis d'un pharmacien sont de meilleurs réflexes.
+? Faut-il garder le frelon mort ?
+Une photo suffit à l'identifier. Ne retournez pas près du nid pour le chercher.
+? Peut-on donner un antihistaminique à un enfant ?
+Demandez à un médecin, un pharmacien ou au 15. La dose dépend de l'âge et du poids.
 
 === fre-hyeres
 slug: tarifs-de-destruction-de-nid-a-hyeres-intervention-des-120euro
@@ -343,12 +491,28 @@ Votre assurance habitation couvre parfois la destruction d'un nid dans une garan
 Il indique l'emplacement du nid, la méthode, les moyens d'accès, le prix total et les conditions de reprise si l'activité persiste. Il est remis avant le traitement. Demandez le certificat Certibiocide de l'intervenant. Méfiez-vous d'un tarif téléphonique très bas suivi de suppléments imprévus sur place.
 ## Comment obtenir votre prix ?
 Appelez-nous en précisant le type de support, la hauteur approximative et l'accès pour un véhicule. Une photo prise à distance nous permet d'estimer le montant et d'identifier l'insecte. Nous intervenons ensuite sous 24 heures.
+## Quels prix voit-on ailleurs pour un nid de frelons ?
+Les comparateurs français publient en 2026 des fourchettes d'environ 80 à 300 € TTC pour un particulier. Un nid à hauteur d'homme se situe dans le bas. Au-delà de cinq mètres, la facture dépasse souvent 150 €. Ces chiffres ne sont pas nos tarifs : ils vous servent à repérer un prix anormal, dans un sens comme dans l'autre.
+Demandez toujours si le montant annoncé est TTC, si le déplacement est inclus et ce qui se passe quand l'activité continue après le traitement.
+## Qui paie : propriétaire, locataire, copropriété ou mairie ?
+| Où se trouve le nid | Qui règle en général |
+| Maison occupée par son propriétaire | Le propriétaire |
+| Logement loué | À voir avec le bailleur, avant l'intervention |
+| Parties communes | La copropriété, par le syndic |
+| Rue, plage, jardin public | La collectivité |
+| Terrain voisin | L'occupant du terrain |
+## L'aide pour le frelon asiatique existe-t-elle à Hyères ?
+Nous n'avons pas trouvé d'aide du Département du Var pour les particuliers. Dans l'est du département, Estérel Côte d'Azur Agglomération détruit les nids signalés sur son territoire, mais Hyères n'en fait pas partie. Certains assureurs remboursent désormais tout ou partie de la facture dans leur contrat habitation. Demandez une réponse écrite avant la commande. Pour comparer, les [Bouches-du-Rhône](@fre-aubagne) remboursent la moitié du prix, jusqu'à 100 €.
 ? Le déplacement est-il facturé en plus ?
 Non, il est compris dans le tarif de départ pour Hyères et ses environs.
 ? Que se passe-t-il si le nid est vide ?
 Le technicien vous le dit. Un nid mort ne nécessite aucun traitement. Vous pouvez éviter ce déplacement en observant l'activité au préalable, comme expliqué dans [notre guide des étapes du nid](@fre-martigues).
 ? Appliquez-vous le même tarif pour les guêpes et les frelons ?
 Le prix de départ est identique. L'accès fait la différence, pas l'espèce.
+? Le prix est-il plus élevé la nuit ou le week-end ?
+Posez la question au moment de l'appel. Le montant exact est écrit sur le devis, que vous acceptez avant tout traitement.
+? Un devis sur photo est-il fiable ?
+Oui quand l'accès est bien visible. Si le terrain réserve une surprise, le technicien vous présente un nouveau montant avant de commencer.
 
 === fre-frejus-jardin
 slug: prevenir-les-nids-de-guepes-dans-les-jardins-de-frejus-guide
@@ -379,12 +543,28 @@ Non. Elles chassent des mouches et des chenilles, et visitent des fleurs. Un pet
 Le frelon asiatique est un cas à part. Si vous voyez un nid ou des frelons sombres aux pattes jaunes, signalez-le en mairie.
 ## Et si un nid est déjà installé ?
 Ne l'arrosez pas et ne le décrochez pas dès qu'il dépasse la taille d'une balle de golf ou que plusieurs insectes y circulent. Nos techniciens interviennent sous 24 heures à Port-Fréjus, à la Tour de Mare et à Saint-Aygulf, à partir de 120 €. La page sur la [destruction des nids à Fréjus](@fre-frejus) explique le déroulement, y compris pour les nids enterrés.
+## Quelles plantes et quels arbres surveiller ?
+| Végétal | Pourquoi il attire |
+| Figuier, prunier, vigne | Fruits mûrs et fendus |
+| Lierre en fleur | Nectar d'automne |
+| Haie de cyprès ou de laurier | Abri dense, nid invisible |
+| Arbres à pucerons | Miellat sucré |
+| Vieux bois non traité | Fibres pour fabriquer le nid |
+N'arrachez rien pour autant. Une récolte régulière et une taille contrôlée réduisent l'attrait sans appauvrir le jardin. Les plantes dites répulsives, comme le géranium odorant ou la menthe, n'ont pas d'effet démontré à l'échelle d'une terrasse.
+## Quel piège sélectif choisir contre le frelon asiatique ?
+Un piège utile laisse ressortir les petits insectes grâce à des trous d'environ 5 mm et empêche la noyade avec une grille au-dessus de l'appât. Son intérêt se limite à la période des fondatrices, au début du printemps, près d'un rucher ou d'un ancien nid. Posé toute l'année, il tue surtout des mouches, des papillons et des abeilles.
+## Que faire en cas de nid de frelons asiatiques à Fréjus ?
+Signalez-le à Estérel Côte d'Azur Agglomération, par son formulaire ou au 0 800 10 40 11. Son service de lutte contre les nuisibles prend en charge la destruction des nids confirmés, chez les particuliers aussi. Pour les guêpes et le frelon européen, une entreprise reste nécessaire : notre tarif débute à 120 €. Vous apprendrez à [repérer un nid dans le sol](@fre-frejus) sur la page dédiée.
 ? Peut-on retirer soi-même un nid naissant ?
 Un nid de poliste ou de guêpe de la taille d'une noix, avec une reine seule et absente, peut être décroché avec un manche long. Au moindre doute ou en cas d'allergie, abstenez-vous.
 ? Les apiculteurs détruisent-ils les nids de guêpes ?
 Ce n'est pas leur métier. Ils récupèrent les essaims d'abeilles. Pour un nid de guêpes ou de frelons, adressez-vous à une entreprise de désinsectisation.
 ? Les guêpes reviennent-elles au même endroit chaque année ?
 L'ancien nid n'est pas réutilisé, mais un bon emplacement attire de nouvelles reines. D'où l'intérêt de le fermer en hiver.
+? Le composteur attire-t-il les guêpes ?
+Oui, si les fruits restent en surface. Recouvrez-les de matière sèche et fermez le couvercle.
+? À quelle distance de la maison placer un point d'eau ?
+Le plus loin possible de la table et des jeux. Changez l'eau chaque semaine, ce qui limite également les moustiques.
 
 === fre-st-raphael
 slug: nid-de-frelons-sous-toiture-a-saint-raphael-expert-des-120euro
@@ -412,12 +592,28 @@ Le nid lui-même ne ronge pas la charpente. Mais guêpes et frelons peuvent creu
 ## Comment fermer la toiture ensuite ?
 Attendez deux à trois jours sans aucun vol. Faites alors poser des closoirs ou des peignes d'égout au bas des tuiles, une grille fine sur les aérations et un joint autour des gaines. Conservez la ventilation des combles : on filtre le passage, on ne le supprime pas.
 Le moment idéal pour ce travail est l'hiver, quand les colonies sont mortes. Notre [calendrier d'intervention](@fre-draguignan) vous aide à planifier.
+## Frelon asiatique à Saint-Raphaël : qui contacter en premier ?
+Si l'insecte est presque noir avec des pattes jaunes, appelez le numéro vert d'Estérel Côte d'Azur Agglomération, 0 800 10 40 11, ou remplissez son formulaire en ligne. L'agglomération fait détruire les nids de frelons asiatiques sur les terrains publics et privés. Demandez-lui si un nid sous toiture entre dans son intervention et qui remet les tuiles en place.
+Sous les tuiles, il s'agit pourtant souvent de guêpes ou de frelons européens. Dans ce cas, le propriétaire fait appel à une entreprise. Nos interventions commencent à 120 €, hors moyen de levage.
+## Guêpes, frelons, loirs ou oiseaux : d'où vient le bruit ?
+| Bruit entendu | Origine probable |
+| Bourdonnement continu, le jour | Guêpes ou frelons |
+| Crépitement léger, comme du papier froissé | Ouvrières qui agrandissent le nid |
+| Course et chocs, la nuit | Rat noir ou loir |
+| Piaillements au printemps | Oiseaux, à ne pas déranger pendant la nichée |
+Collez l'oreille au plafond en fin de matinée, puis vers minuit. L'heure vous renseigne autant que le son. Pour les rongeurs, voyez comment [distinguer rat noir et rat brun](@rat-toulon).
+## Tache au plafond : est-ce lié au nid ?
+Une auréole jaunâtre sous un nid peut venir de l'humidité de la colonie ou de larves mortes. Le plâtre devient mou. N'appuyez pas dessus : il arrive qu'une mince couche de peinture sépare seule le nid de la chambre. Fermez la pièce et décrivez-nous la tache au téléphone.
 ? Combien de temps peut-on attendre avant d'agir ?
 Le moins possible en été, car la colonie grandit de semaine en semaine. À la fin de l'automne, si le nid est inaccessible aux occupants, il peut s'éteindre seul.
 ? Des frelons sont entrés dans une chambre, que faire ?
 Sortez, fermez la porte et calfeutrez le bas. Ouvrez la fenêtre de l'extérieur ou à distance si vous le pouvez, puis appelez-nous.
 ? L'insecticide peut-il se répandre dans la maison ?
 La poudre est déposée au point d'entrée, en faible quantité. Le technicien vérifie au préalable les communications avec les pièces de vie et vous donne ses consignes.
+? Faut-il un couvreur pour remettre les tuiles ?
+Pour une ou deux tuiles déplacées, non. Un toit abîmé ou un écran percé doit être confié à un couvreur.
+? Un nid sous toiture peut-il provoquer une fuite ?
+Rarement à lui seul. Une tuile déplacée ou un écran rongé peuvent en revanche laisser passer l'eau.
 
 === fre-draguignan
 slug: quand-intervenir-contre-les-frelons-asiatiques-a-draguignan-
@@ -446,9 +642,24 @@ Chaque nid mature produit des dizaines à plusieurs centaines de jeunes reines. 
 C'est la saison des travaux, pas du traitement. Repérez dans les arbres dénudés les nids de l'année écoulée et notez leur position. Fermez les accès aux combles, réparez les tuiles, posez des grilles. Vous saurez où regarder en avril. Le [guide des nids sous toiture](@fre-st-raphael) décrit les points à fermer.
 ## Et à quelle heure de la journée ?
 Tôt le matin ou à la tombée du jour, quand la plupart des ouvrières sont au nid et que la température les ralentit. Nos techniciens fixent l'horaire en fonction de l'accès, de la météo et de la présence de public. Nous intervenons sous 24 heures au Col de l'Ange, à la Foux et dans les villages voisins.
+## Que change la date sur le prix et la méthode ?
+| Période | Nid | Conséquence |
+| Mars à mai | Petit, souvent sous un abri | Accès simple, tarif de départ de 120 € |
+| Juin à août | Déménagement possible en hauteur | Perche ou nacelle selon l'arbre |
+| Septembre à novembre | Colonie au maximum, futures reines | Utile avant leur dispersion |
+| Décembre à février | Nid vide | Aucun traitement à payer |
+Un vendeur qui propose de « traiter » un nid en janvier vous facture un service inutile. Observez l'entrée un après-midi doux : sans aucun vol pendant une demi-heure, le nid est très probablement mort.
+## Comment reconnaître une reine au printemps ?
+Une fondatrice asiatique mesure jusqu'à 3,2 cm. Elle vole seule, lentement, le long des murs et des abris, et revient plusieurs fois au même endroit avec de la fibre de bois. Le nid naissant ressemble à une petite cloche de papier. Une reine de frelon européen, plus grande et brun-roux, a la même allure mais n'appelle pas la même décision. Photographiez avant d'agir.
+## Qui s'occupe des nids autour de Draguignan ?
+Sur votre terrain, la décision et la dépense vous reviennent. La mairie enregistre le signalement et traite son domaine. Les apiculteurs de la Dracénie peuvent alerter leur syndicat. Si le nid est dans l'agglomération de Fréjus et Saint-Raphaël, une [prise en charge publique](@fre-frejus) existe pour le frelon asiatique.
 ? Le nid sera-t-il réoccupé l'année suivante ?
 Non. Les reines construisent toujours un nouveau nid. Elles peuvent toutefois choisir un emplacement voisin.
 ? Quel appât utiliser dans un piège de printemps ?
 Le mélange courant associe bière brune, vin blanc et sirop de fruits rouges. Le vin blanc éloigne les abeilles. Employez un piège sélectif et relevez-le chaque jour.
 ? À quelle distance se tenir d'un nid ?
 Cinq mètres au minimum, davantage si vous utilisez une tondeuse ou un taille-haie.
+? La météo de l'année change-t-elle le calendrier ?
+Oui. Un printemps doux avance la sortie des reines, un printemps froid et pluvieux en élimine. Fiez-vous à l'activité observée plus qu'à la date.
+? Que faire d'un nid découvert pendant l'élagage d'automne ?
+Arrêtez les machines, reculez et laissez le chantier en l'état. Le traitement passe avant la reprise de la coupe.
