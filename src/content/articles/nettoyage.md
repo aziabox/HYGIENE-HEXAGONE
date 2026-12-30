@@ -167,7 +167,7 @@ Ce calcul surestime parfois le réel, car les objets laissent des vides. Il donn
 - La durée prévue, l'équipe et le prix TTC.
 Un forfait d'une seule ligne empêche toute comparaison et complique les discussions en fin de chantier.
 ## Qui peut financer le nettoyage à Strasbourg ?
-La personne concernée paie en premier lieu, seule ou avec son représentant légal. La famille peut participer sans y être toujours obligée. Le CCAS, une caisse de retraite ou un fonds d'aide au logement peut intervenir après étude du dossier. Faites la demande avant de signer. Si la situation touche une personne qui refuse toute aide, commencez par [ces conseils](@dio-toulouse).
+La personne concernée paie en premier lieu, seule ou avec son représentant légal. La famille peut participer sans y être toujours obligée. Le CCAS, une caisse de retraite ou un fonds d'aide au logement peut intervenir après étude du dossier. Faites la demande avant de signer. Si la situation touche une personne qui refuse toute aide, commencez par [ces conseils](@dio-toulouse). Pour un décès à domicile, voyez le [nettoyage après décès à Strasbourg](@dio-strasbourg-deces), et pour un logement dégradé, le [nettoyage extrême à Schiltigheim](@dio-schiltigheim).
 ? Les voisins sauront-ils pourquoi vous venez ?
 Nous ne donnons aucune information à des tiers. Les véhicules sont neutres et les sacs opaques.
 ? Peut-on intervenir sans que la famille soit présente ?

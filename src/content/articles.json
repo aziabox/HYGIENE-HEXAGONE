@@ -161,6 +161,18 @@
   "oldtitle": "Frelons asiatiques à Pessac : guide complet d'éradication",
   "pub": "2026-04-30"
  },
+ "gros-debarras-corps-de-ferme-grange-atelier-molsheim": {
+  "body": "amas-dechets-piece",
+  "hero": "deux-techniciens-entrepot",
+  "oldtitle": "",
+  "pub": "2026-12-30"
+ },
+ "gros-debarras-maison-succession-selestat": {
+  "body": "exterieur-maison-encombre",
+  "hero": "tri-debarras-dechets",
+  "oldtitle": "",
+  "pub": "2026-12-30"
+ },
  "guepes-dans-les-volets-roulants-a-salon-de-provence-solutions": {
   "body": "nid-guepes-encadrement",
   "hero": "coupe-nid-guepes",
@@ -173,6 +185,18 @@
   "oldtitle": "Guêpes dans les volets roulants à Villenave-d'Ornon : Solutions",
   "pub": "2026-05-23"
  },
+ "nettoyage-apres-deces-strasbourg-desinfection-post-mortem": {
+  "body": "decontamination-surface",
+  "hero": "desinfection-interieur",
+  "oldtitle": "",
+  "pub": "2026-12-30"
+ },
+ "nettoyage-deces-decouvert-tardivement-saverne-odeurs": {
+  "body": "traitement-sol-meuble",
+  "hero": "nebulisation-chambre",
+  "oldtitle": "",
+  "pub": "2026-12-30"
+ },
  "nettoyage-diogene-a-toulouse-intervention-rapide": {
   "body": "debarras-logement-encombre",
   "hero": "sejour-encombre-syllogomanie",
@@ -184,6 +208,12 @@
   "hero": "decontamination-surface",
   "oldtitle": "Nettoyage Extrême à Bordeaux : Experts en Syndrome de Diogène et Post-Mortem",
   "pub": "2026-05-29"
+ },
+ "nettoyage-extreme-schiltigheim-logement-insalubre": {
+  "body": "avant-apres-cuisine",
+  "hero": "equipe-nettoyage-cuisine",
+  "oldtitle": "",
+  "pub": "2026-12-30"
  },
  "nettoyage-syndrome-de-diogene-a-strasbourg-intervention-rapide-et-discrete": {
   "body": "sejour-dechets-au-sol",
@@ -208,6 +238,12 @@
   "hero": "mise-en-sac-dechets",
   "oldtitle": "Nettoyage Syndrome de Diogène et Après Décès à Toulon (83) | Entreprise de Désinfection",
   "pub": "2026-05-28"
+ },
+ "nettoyage-syndrome-de-diogene-haguenau-protocole-desinfection": {
+  "body": "avant-apres-sejour",
+  "hero": "sejour-dechets-au-sol",
+  "oldtitle": "",
+  "pub": "2026-12-30"
  },
  "nid-de-frelons-sous-toiture-a-saint-raphael-expert-des-120euro": {
   "body": "nid-sous-tuiles",

@@ -1,6 +1,6 @@
 # Hygiène Hexagone
 
-Site statique de https://hygiene-hexagone.fr : 78 pages, sans base de données ni dépendance côté serveur, hormis PHP pour le formulaire.
+Site statique de https://hygiene-hexagone.fr : 84 pages, sans base de données ni dépendance côté serveur, hormis PHP pour le formulaire.
 
 ## Mettre en ligne
 

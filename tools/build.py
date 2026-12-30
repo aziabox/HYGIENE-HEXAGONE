@@ -193,6 +193,12 @@ SOURCES = {
     "adil67": ("Adil du Bas-Rhin : horaires et permanences", "https://www.anil.org/adil-67/horaires-et-permanences/"),
     "dreets-ge": ("Dreets Grand Est : guide de l'hébergement collectif des salariés (PDF)", "https://grand-est.dreets.gouv.fr/sites/grand-est.dreets.gouv.fr/IMG/pdf/dreets_-_guide_he_bergement_collectif_-_version_grand_public.pdf"),
     "travail": ("Légifrance : article L. 4121-1 du Code du travail", "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035640828"),
+    "inrs-nett": ("INRS : questions fréquentes sur le nettoyage et la désinfection dans l'entreprise", "https://www.inrs.fr/actualites/faq-nettoyage-entreprise"),
+    "inrs-dasri": ("INRS : déchets d'activités de soins à risques infectieux", "https://www.inrs.fr/metiers/environnement/collecte-tri-traitement/dasri.html"),
+    "sante-dasri": ("Ministère de la Santé : élimination des déchets d'activités de soins à risque infectieux", "https://sante.gouv.fr/elimination-des-dechets-dactivites-de-soins-risque-infectieux"),
+    "inrs-ornithose": ("INRS : fiche Eficatt sur l'ornithose-psittacose (PDF)", "https://inrs.fr/dam/eficatt/FicheEficatt/EFICATT_Ornithose-psittacose-2.pdf"),
+    "droit-local": ("Conseil départemental de l'accès au droit de la Moselle : successions et droit local", "https://www.cdad-moselle.justice.fr/acces-aux-droits/droit-local/"),
+    "smictom": ("Smictom d'Alsace Centrale : déchèterie de Scherwiller", "https://www.smictom-alsacecentrale.fr/contacts/decheterie-scherwiller/"),
     "certibiocide": ("Légifrance : arrêté du 9 octobre 2013 sur l'utilisation professionnelle des biocides (Certibiocide)", "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000028214219"),
     "lepto": ("Santé publique France : la leptospirose", "https://www.santepubliquefrance.fr/leptospirose/la-maladie"),
     "caf-rats": ("CAF : des rats dans le logement, qui est responsable ?", "https://www.caf.fr/allocataires/vies-de-famille/articles/au-secours-j-ai-des-rats-chez-moi-qui-est-responsable"),
@@ -204,6 +210,8 @@ SOURCES = {
 }
 # Chaque source est citée là où l'article s'appuie sur elle.
 CITE = {
+    "dio-haguenau": ["caf-diogene", "ars-idf", "inrs-nett", "adil67"], "dio-strasbourg-deces": ["deces", "sante-dasri", "inrs-dasri"], "dio-saverne": ["deces", "inrs-dasri"],
+    "debarras-selestat": ["droit-local", "smictom", "deces"], "debarras-molsheim": ["inrs-ornithose"], "dio-schiltigheim": ["inrs-nett", "insalubrite"],
     "pdl-strasbourg": ["stras-pdl", "ars-ge", "adil67", "loi89"], "pdl-haguenau": ["ars-ge", "adil67"], "pdl-schiltigheim": ["strasbourg", "anses-pdl"], "pdl-illkirch": ["loi89", "adil67"], "pdl-selestat": ["ars-ge", "adil67"],
     "pdl-lingolsheim": ["sante-pdl", "ars-ge"], "pdl-bischwiller": ["anses-13q", "dgccrf"], "pdl-saverne": ["ars-ge", "adil67"], "pdl-obernai": ["ars-ge", "dreets-ge"], "pdl-molsheim": ["travail", "anses-13q", "adil67"],
     **dict.fromkeys(["fre-nice", "fre-cannes", "fre-bordeaux", "fre-talence", "fre-merignac", "fre-draguignan", "fre-st-tropez"], ["mnhn"]),

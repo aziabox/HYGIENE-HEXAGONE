@@ -136,7 +136,8 @@ def bloglist(x):
                     ("Logement dégradé ?", "Prévenez le bailleur par écrit, puis le service d'hygiène de la commune.", "nuisibles-strasbourg", "Démarches")],
         "nettoyage": [("Quel prix ?", "Sur devis : le volume, l'accès et l'état sanitaire déterminent le montant.", "dio-strasbourg", "Calculer le volume"),
                       ("Comment aider un proche ?", "Cherchez son accord et associez médecin, travailleur social et famille.", "dio-toulouse", "Conseils et aides"),
-                      ("Après un décès ?", "Le nettoyage revient à la famille ou au propriétaire, pas aux services funéraires.", "dio-nice", "Démarches dans l'ordre")],
+                      ("Après un décès ?", "Le nettoyage revient à la famille ou au propriétaire, pas aux services funéraires.", "dio-nice", "Démarches dans l'ordre"),
+                      ("Un gros débarras ?", "Comptez le volume en mètres cubes et obtenez l'accord de tous les héritiers avant de vider.", "debarras-selestat", "Volumes, tri et succession")],
     }
     keys = lambda k: '<ul class="keys">' + "".join(f'<li><h3>{typo(q)}</h3><p>{typo(r)}</p><a href="{x["href"](a)}">{typo(l)}</a></li>' for q, r, a, l in key[k]) + "</ul>"
     trail = [("Accueil", "/"), ("Conseils", "/blog-list")]
@@ -158,7 +159,7 @@ def zones(x):
             ("d33", "Gironde", ["33"], "Échoppes mitoyennes, jardins de la métropole et forêt. Le frelon asiatique y est installé de longue date."),
             ("idf", "Paris et Île-de-France", ["75", "92", "94"], "Immeubles collectifs, hôtels et commerces. Le traitement se raisonne souvent à l'échelle du bâtiment."),
             ("d69", "Lyon et le Rhône", ["69"], "Appartements et restaurants de la Presqu'île à la Croix-Rousse."),
-            ("d67", "Strasbourg et le Bas-Rhin", ["67"], "De Haguenau à Sélestat : punaises de lit en maison, en immeuble, en gîte ou en entreprise, et nuisibles dans le bâti ancien."),
+            ("d67", "Strasbourg et le Bas-Rhin", ["67"], "De Haguenau à Sélestat : punaises de lit en maison, en immeuble, en gîte ou en entreprise, nettoyage Diogène, après décès et gros débarras."),
             ("d44", "Nantes et la Loire-Atlantique", ["44"], "Débarras et assainissement pour propriétaires et bailleurs."),
             ("d31", "Toulouse et la Haute-Garonne", ["31"], "Nettoyage Diogène, avec l'accord et l'accompagnement de l'occupant.")]
     lab = {"punaises": "Punaises de lit", "frelons": "Guêpes et frelons", "rongeurs": "Rats et souris", "cafards": "Cafards et nuisibles", "nettoyage": "Diogène et désinfection"}
