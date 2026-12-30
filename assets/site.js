@@ -69,12 +69,48 @@
     document.addEventListener("click", function (e) { var a = e.target.closest('a[href^="tel:"]'); if (a) track("event", "appel_telephone"); });
   }
 
-  // Menu mobile : se ferme après un clic ou avec Échap
-  var menu = document.querySelector(".menu");
-  if (menu) {
-    menu.addEventListener("click", function (e) { if (e.target.closest("a")) menu.open = false; });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape") menu.open = false; });
+  // Menus : fermeture animée, un clic à côté, Échap ou un lien suffisent
+  var head = document.querySelector(".head"), menu = document.querySelector(".menu"), dds = [].slice.call(document.querySelectorAll(".dd"));
+  function shut(d, now) {
+    if (!d.open || d.classList.contains("ferme")) return;
+    if (now) { d.open = false; return; }
+    d.classList.add("ferme");
+    setTimeout(function () { d.open = false; d.classList.remove("ferme"); }, 140);
   }
+  dds.forEach(function (d) {
+    d.firstElementChild.addEventListener("click", function (e) {
+      if (d.open) { e.preventDefault(); shut(d); }
+      else dds.forEach(function (o) { if (o !== d) shut(o, true); });
+    });
+  });
+  document.addEventListener("click", function (e) {
+    var link = e.target.closest("a");
+    dds.forEach(function (d) { if (link || !d.contains(e.target) || e.target.classList.contains("pan")) shut(d); });
+    if (menu && link && menu.contains(link)) menu.open = false;
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    dds.concat(menu || []).forEach(function (d) { if (d.open) { shut(d, d === menu); d.firstElementChild.focus(); } });
+  });
+  function mini() { head.classList.toggle("mini", scrollY > (head.classList.contains("mini") ? 40 : 90)); }
+  if (head) { addEventListener("scroll", mini, { passive: true }); mini(); }
+
+  // Repère de la section affichée, dans le menu et les barres de thèmes
+  var spies = {};
+  if (document.body.classList.contains("home")) document.querySelectorAll(".nav [data-spy]").forEach(function (a) { spies[a.dataset.spy] = a; });
+  document.querySelectorAll('.chips a[href^="#"]').forEach(function (a) { spies[a.hash.slice(1)] = a; });
+  if (window.IntersectionObserver && Object.keys(spies).length) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { spies[e.target.id].classList.toggle("on", e.isIntersecting); });
+    }, { rootMargin: "-35% 0px -64% 0px" });
+    Object.keys(spies).forEach(function (k) { var s = document.getElementById(k); if (s) io.observe(s); });
+  }
+
+  // Carte : la ville survolée dans la liste s’allume sur la carte
+  document.querySelectorAll(".towns a, .chips a").forEach(function (a) {
+    var c = document.querySelector('.zmap [data-z="' + a.hash.slice(1) + '"]');
+    if (c) ["mouseenter", "focus", "mouseleave", "blur"].forEach(function (n, i) { a.addEventListener(n, function () { c.classList.toggle("on", i < 2); }); });
+  });
 
   // Vidéo d’accueil : grand écran, connexion correcte, animations acceptées
   var v = document.querySelector(".hero-v"), b = document.querySelector(".hero-p"), c = navigator.connection || {};

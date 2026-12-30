@@ -62,9 +62,37 @@ def breadcrumb(trail):
 # ---------- gabarit ----------
 NAV = [("Nuisibles", "/#nuisibles"), ("Nettoyage", "/#nettoyage"), ("Tarifs", "/#tarifs"), ("Zones d’intervention", "/zones-dintervention"), ("Conseils", "/blog-list"), ("Contact", "/contact")]
 
+CHEV = '<svg class="chev" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.500l5 5 5-5"/></svg>'
+def menus():
+    """Panneaux du menu : (libellé, lien d'ensemble, texte, entrées)."""
+    P = f"dès 120{NB}€"
+    return {
+        "Nuisibles": ("/#nuisibles", "Méthodes de traitement", f"Un doute sur l’insecte{NB}?", "Décrivez-le, nous vous aidons à l’identifier.", [
+            ("Punaises de lit", "/blog-list#punaises", "punaises-couture-matelas", P), ("Guêpes et frelons", "/blog-list#frelons", "nid-de-frelons-asiatiques-actif", P),
+            ("Rats et souris", "/blog-list#rongeurs", "rat-brun-nourriture", P), ("Cafards", "/blog-list#cafards", "blatte-sur-sol-de-cuisine", P)]),
+        "Nettoyage": ("/#nettoyage", "Notre façon de travailler", "Besoin de discrétion ?".replace(" ?", NB + "?"), "Véhicules sans marquage, visite et devis gratuits.", [
+            ("Syndrome de Diogène", href("dio-toulouse"), "tri-debarras-dechets", "sur devis"), ("Nettoyage après décès", href("dio-nice"), "decontamination-surface", "sur devis"),
+            ("Débarras de logement", href("debarras-nantes"), "sejour-encombre-syllogomanie", "sur devis"), ("Nettoyage extrême", href("dio-bordeaux"), "desinfection-interieur", "sur devis")]),
+    }
+
+def navs(path):
+    M, d, m = menus(), "", ""
+    for n, h in NAV:
+        cur = " aria-current=page" if h == path else ""
+        if n in M:
+            all_h, all_t, q, qt, its = M[n]
+            li = "".join(f'<li><a href="{u}">{pic(i, "220px", alt="")}<strong>{t}</strong><span>{p}</span></a></li>' for t, u, i, p in its)
+            d += f'<li><details class="dd" name="nav" data-spy="{h[2:]}"><summary><span>{n}</span>{CHEV}</summary><div class="pan"><div class="wrap"><ul>{li}</ul><div class="pan-s"><p><strong>{q}</strong><br>{qt}</p><a href="/contact#devis">Demander un devis</a><a href="{all_h}">{all_t}</a></div></div></div></details></li>'
+            m += f'<li><details name="navm"><summary>{n}{CHEV}</summary><ul>{"".join(f"""<li><a href="{u}">{t}<span>{p}</span></a></li>""" for t, u, _, p in its)}<li><a href="{all_h}">{all_t}</a></li></ul></details></li>'
+        else:
+            spy = f' data-spy="{h[2:]}"' if h.startswith("/#") else ""
+            d += f'<li><a href="{h}"{cur}{spy}><span>{n}</span></a></li>'
+            m += f'<li><a href="{h}"{cur}>{n}</a></li>'
+    return d, m
+
 def layout(path, title, desc, body, graph, image, kind="website", extra_head="", robots="index, follow, max-image-preview:large", cls=""):
     url = U + path
-    nav = "".join(f'<li><a href="{h}"{" aria-current=page" if h == path else ""}>{n}</a></li>' for n, h in NAV)
+    nav, navm = navs(path)
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     canon = f'<link rel="canonical" href="{url}">' if path != "/404" else ""
     brand = f'<a class="brand" href="/" aria-label="Hygiène Hexagone, accueil"><img src="/images/logo-badge-128.webp" width="56" height="56" alt=""><span>Hygiène<br>Hexagone</span></a>'
@@ -104,7 +132,7 @@ def layout(path, title, desc, body, graph, image, kind="website", extra_head="",
 {brand}
 <nav class="nav" aria-label="Navigation principale"><ul>{nav}</ul></nav>
 {call("btn btn-call head-call")}
-<details class="menu"><summary aria-label="Menu"><span></span></summary><nav aria-label="Menu mobile"><ul>{nav}</ul>{call()}</nav></details>
+<details class="menu"><summary aria-label="Menu"><span></span></summary><nav aria-label="Menu mobile"><ul>{navm}</ul>{call()}</nav></details>
 </div></header>
 <main id="contenu">
 {body}
@@ -235,7 +263,7 @@ def article(a):
 <h1>{typo(a["h1"])}</h1>
 <p class="meta">Par Hygiène Hexagone. Publié le <time datetime="{a['pub']}">{fr_date(a['pub'])}</time>, mis à jour le <time datetime="{SITE['modified']}">{SITE['modified_display']}</time></p>
 <div class="ahead-a">{call()}<a class="btn btn-line" href="/contact?sujet={c["q"]}#devis">Devis gratuit</a></div></div>
-<figure class="ahead-i">{pic(a["hero"], "(max-width:900px) 100vw, 560px", eager=True)}</figure>
+<figure class="ahead-i cut">{pic(a["hero"], "(max-width:900px) 100vw, 560px", eager=True)}</figure>
 </div></header>
 <div class="wrap acols">
 <div class="prose">

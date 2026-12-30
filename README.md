@@ -21,6 +21,8 @@ Notez les enregistrements DNS de messagerie (MX, SPF, DKIM) avant tout changemen
 | Date de publication et images d'un article | `src/content/articles.json` |
 | Pages fixes | `tools/pages.py` |
 | Style, script | `src/assets/` |
+| Panneaux du menu | `menus()` dans `tools/build.py` |
+| Carte de France | `tools/carte.py` |
 | Redirections, formulaire | `src/static/` |
 
 ```bash

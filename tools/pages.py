@@ -1,5 +1,6 @@
 """Contenu des six pages fixes et de la page 404."""
 from content import *
+from carte import carte
 
 CATS = {
     "punaises": dict(name="Punaises de lit", service="Traitement des punaises de lit", q="punaises", price=120, ask="Des punaises de lit chez vous ?", offer="Diagnostic gratuit, intervention sous 24 h, à partir de 120 € par passage."),
@@ -28,12 +29,12 @@ def home(x):
     title = "Hygiène Hexagone : dératisation, désinsectisation, Diogène"
     desc = "Rats, punaises de lit, cafards, frelons, logement Diogène : Hygiène Hexagone intervient partout en France, 7 j/7. Diagnostic et devis gratuits, dès 120 €."
     pick = [("punaises-couture-matelas", "Punaises de lit", "punaises"), ("nid-de-frelons-asiatiques-actif", "Guêpes ou frelons", "frelons"), ("rat-brun-nourriture", "Rats ou souris", "rongeurs"), ("blatte-sur-sol-de-cuisine", "Cafards", "cafards"), ("sejour-encombre-syllogomanie", "Logement Diogène", "diogene")]
-    picks = "".join(f'<li><a href="/contact?sujet={q}#devis" data-sujet="{q}">{pic(i, "(max-width:700px) 30vw, 220px", alt="")}<span>{n}</span></a></li>' for i, n, q in pick)
-    def pest(img, h, t, price, ls):
-        return f'<article class="pest">{pic(img, "(max-width:760px) 92vw, 560px")}<div><h3>{h}</h3>{"".join(f"<p>{typo(p)}</p>" for p in t)}<p class="price">{typo(price)}</p><ul>{links(x, ls)}</ul></div></article>'
+    picks = "".join(f'<li><a href="/contact?sujet={q}#devis" data-sujet="{q}">{pic(i, "(max-width:700px) 40vw, 260px", alt="")}<span>{n}</span></a></li>' for i, n, q in pick)
+    def pest(img, h, t, price, ls, cls=""):
+        return f'<article class="pest{cls}">{pic(img, "(max-width:760px) 92vw, 700px" if cls else "(max-width:760px) 92vw, 380px")}<div><h3>{h}</h3>{"".join(f"<p>{typo(p)}</p>" for p in t)}<p class="price">{typo(price)}</p><ul>{links(x, ls)}</ul></div></article>'
     faq = "".join(f'<details><summary><h3>{typo(q)}</h3></summary><p>{typo(a)}</p></details>' for q, a in HOME_FAQ)
     body = f"""<section class="hero">
-<div class="hero-m">{pic("desinfection-interieur", "100vw", eager=True)}<video class="hero-v" data-src="/media/desinfection.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" hidden></video></div>
+<div class="hero-m cut"><div>{pic("desinfection-interieur", "100vw", eager=True)}<video class="hero-v" data-src="/media/desinfection.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" hidden></video></div></div>
 <div class="wrap hero-t">
 <h1>Nuisibles, débarras et nettoyage Diogène, partout en France</h1>
 <p>Dératisation, désinsectisation, désinfection{NB}: décrivez-nous le problème, nous fixons un passage sous 24{NB}heures. Le diagnostic et le devis sont gratuits.</p>
@@ -46,21 +47,19 @@ def home(x):
 <section class="sec" id="nuisibles"><div class="wrap">
 <header class="sec-h"><h2>Nuisibles{NB}: chaque espèce, sa méthode</h2><p>Un rat, une punaise et un frelon ne se traitent ni au même endroit ni au même moment. Nous identifions d’abord, nous traitons ensuite.</p></header>
 <div class="pests">
-{pest("pistolet-vapeur-matelas", "Punaises de lit", ["Vapeur sur la literie, insecticide professionnel dans les fentes, ou montée en température de la pièce entre 55 et 60 °C quand il faut aller vite.", "Comptez deux à trois passages en pulvérisation, espacés de quelques semaines."], "Dès 120 € par passage, dès 1 200 € HT en thermique", [("pdl-boulogne", "Reconnaître une infestation"), ("pdl-lavandou", "Comparer les méthodes"), ("pdl-salon", "Préparer son logement")])}
+{pest("preparation-chambre-traitement", "Punaises de lit", ["Vapeur sur la literie, insecticide professionnel dans les fentes, ou montée en température de la pièce entre 55 et 60 °C quand il faut aller vite.", "Comptez deux à trois passages en pulvérisation, espacés de quelques semaines."], "Dès 120 € par passage, dès 1 200 € HT en thermique", [("pdl-boulogne", "Reconnaître une infestation"), ("pdl-lavandou", "Comparer les méthodes"), ("pdl-salon", "Préparer son logement")], " pest-1")}
 {pest("nid-sous-avancee-de-toit", "Guêpes et frelons", ["Un nid accessible se traite depuis le sol, à la perche. Sous une toiture ou à la cime d'un arbre, la hauteur et l'accès déterminent le matériel.", "Restez à cinq mètres au moins et ne bouchez pas l'entrée."], "Dès 120 € pour un nid accessible", [("fre-talence", "Identifier un nid"), ("fre-draguignan", "Quand intervenir"), ("fre-begles", "Que faire après une piqûre")])}
 {pest("rat-sortant-dune-bouche", "Rats et souris", ["Pièges et postes d'appâtage verrouillés, puis fermeture des accès. Sans cette dernière étape, d'autres rongeurs reviennent.", "Nous traitons les logements, les copropriétés et les commerces alimentaires."], "Dès 120 €, diagnostic gratuit", [("rat-paris", "Appartement, copropriété, commerce"), ("rat-marseille", "Fermer les accès d'un immeuble"), ("rat-toulon", "Rat noir ou rat brun ?")])}
 {pest("pulverisation-blattes-plinthe-meuble", "Cafards", ["Le gel insecticide, déposé en microgouttes près des abris, est consommé par les blattes et se transmet dans la colonie.", "Un second passage atteint les jeunes sortis des œufs entre-temps."], "Dès 120 €, diagnostic gratuit", [("cafards-lyon", "Appartement et restaurant"), ("nuisibles-strasbourg", "Quand le bâtiment est en cause")])}
 </div></div></section>
 
-<section class="sec dark" id="nettoyage"><div class="wrap">
-<header class="sec-h"><h2>Logement Diogène, après décès, insalubre{NB}: nous prenons le relais</h2><p>Ces situations se règlent avec méthode et sans jugement. Rien n’est jeté sans la règle de tri que nous avons fixée ensemble.</p></header>
-<div class="trio">
-<article>{pic("tri-debarras-dechets", "(max-width:760px) 92vw, 400px")}<h3>Syndrome de Diogène</h3><p>Tri, évacuation, traitement des nuisibles, nettoyage puis désinfection. Papiers, bijoux et photos sont mis de côté.</p><ul>{links(x, [("dio-toulouse", "Aider un proche, étape par étape"), ("dio-strasbourg", "Comprendre le devis")])}</ul></article>
-<article>{pic("decontamination-surface", "(max-width:760px) 92vw, 400px")}<h3>Nettoyage après décès</h3><p>Retrait des matériaux atteints, désinfection des surfaces, traitement des odeurs. Le devis peut être adressé à la famille ou au notaire.</p><ul>{links(x, [("dio-nice", "Qui appeler, dans quel ordre"), ("dio-cannes", "Organiser à distance")])}</ul></article>
-<article>{pic("interieur-lumineux", "(max-width:760px) 92vw, 400px")}<h3>Débarras et assainissement</h3><p>Logement insalubre, squat ou succession{NB}: nous vidons, nettoyons, désinfectons et fournissons un certificat de décontamination.</p><ul>{links(x, [("debarras-nantes", "Propriétaires et bailleurs"), ("dio-toulon", "Syndics et copropriétés")])}</ul></article>
-</div>
-<p class="sec-cta"><a class="btn btn-call" href="/contact?sujet=diogene#devis" data-sujet="diogene">Demander une visite gratuite</a></p>
-</div></section>
+<section class="sec dark" id="nettoyage"><div class="wrap split">
+<header class="sec-h"><h2>Logement Diogène, après décès, insalubre{NB}: nous prenons le relais</h2><p>Ces situations se règlent avec méthode et sans jugement. Rien n’est jeté sans la règle de tri que nous avons fixée ensemble.</p><p class="sec-cta"><a class="btn btn-call" href="/contact?sujet=diogene#devis" data-sujet="diogene">Demander une visite gratuite</a></p></header>
+<div class="rows">
+<article>{pic("tri-debarras-dechets", "(max-width:760px) 92vw, 260px")}<div><h3>Syndrome de Diogène</h3><p>Tri, évacuation, traitement des nuisibles, nettoyage puis désinfection. Papiers, bijoux et photos sont mis de côté.</p><ul>{links(x, [("dio-toulouse", "Aider un proche, étape par étape"), ("dio-strasbourg", "Comprendre le devis")])}</ul></div></article>
+<article>{pic("decontamination-surface", "(max-width:760px) 92vw, 260px")}<div><h3>Nettoyage après décès</h3><p>Retrait des matériaux atteints, désinfection des surfaces, traitement des odeurs. Le devis peut être adressé à la famille ou au notaire.</p><ul>{links(x, [("dio-nice", "Qui appeler, dans quel ordre"), ("dio-cannes", "Organiser à distance")])}</ul></div></article>
+<article>{pic("interieur-lumineux", "(max-width:760px) 92vw, 260px")}<div><h3>Débarras et assainissement</h3><p>Logement insalubre, squat ou succession{NB}: nous vidons, nettoyons, désinfectons et fournissons un certificat de décontamination.</p><ul>{links(x, [("debarras-nantes", "Propriétaires et bailleurs"), ("dio-toulon", "Syndics et copropriétés")])}</ul></div></article>
+</div></div></section>
 
 <section class="sec" id="tarifs"><div class="wrap two">
 <div><h2>Des prix de départ annoncés avant le déplacement</h2><p>Le montant définitif dépend de la surface, de l’accès et du nombre de passages. Il figure sur le devis, que vous acceptez avant le début des travaux.</p><p>Vous voulez comprendre ce qui fait varier un prix{NB}? Lisez le détail pour <a href="{x['href']('fre-hyeres')}">un nid de guêpes ou de frelons</a>, pour <a href="{x['href']('pdl-courbevoie')}">les punaises de lit</a> ou pour <a href="{x['href']('dio-strasbourg')}">un logement Diogène</a>.</p></div>
@@ -76,7 +75,7 @@ def home(x):
 </div></section>
 
 <section class="sec mist"><div class="wrap two two-i">
-<div>{pic("inspection-lit-avec-occupants", "(max-width:900px) 92vw, 560px")}</div>
+<div class="cut">{pic("inspection-lit-avec-occupants", "(max-width:900px) 92vw, 560px")}</div>
 <div><h2>Comment se passe une intervention</h2>
 <ol class="steps"><li><h3>Vous décrivez le problème</h3><p>Par téléphone ou par le formulaire. Une photo nous aide à identifier l’espèce et à prévoir le matériel.</p></li>
 <li><h3>Le technicien inspecte</h3><p>Il cherche l’étendue et la cause, puis vous remet le devis. Le diagnostic est gratuit.</p></li>
@@ -88,7 +87,7 @@ def home(x):
 <div><h2>De Marseille à Strasbourg</h2><p>Nos équipes couvrent toute la France. Retrouvez par secteur nos conseils adaptés au bâti et au climat.</p>
 <ul class="towns">{"".join(f'<li><a href="/zones-dintervention#{i}">{n}</a></li>' for n, i in [("Bouches-du-Rhône", "d13"), ("Var", "d83"), ("Alpes-Maritimes", "d06"), ("Gironde", "d33"), ("Paris et Île-de-France", "idf"), ("Lyon", "d69"), ("Strasbourg", "d67"), ("Nantes", "d44"), ("Toulouse", "d31")])}</ul>
 <p><a class="btn btn-line" href="/zones-dintervention">Voir les zones d’intervention</a></p></div>
-<div>{pic("campagne-francaise", "(max-width:900px) 92vw, 560px")}</div>
+<div>{carte()}</div>
 </div></section>
 
 <section class="sec mist"><div class="wrap two">
@@ -105,10 +104,11 @@ def home(x):
     svc = [{"@type": "Service", "@id": f"{x['U']}/#service-{k}", "name": c["service"], "serviceType": c["service"], "provider": {"@id": f"{x['U']}/#organization"}, "areaServed": {"@type": "Country", "name": "France"},
             **({"offers": {"@type": "Offer", "priceCurrency": "EUR", "priceSpecification": {"@type": "PriceSpecification", "minPrice": c["price"], "priceCurrency": "EUR"}}} if c.get("price") else {})} for k, c in CATS.items()]
     g = x["webpage"]("/", title, desc) + svc + [x["faq_ld"](x["U"] + "/", HOME_FAQ)]
-    return x["layout"]("/", title, desc, body, g, x["og"]("desinfection-interieur"), cls="home"), ["desinfection-interieur", "pistolet-vapeur-matelas", "nid-sous-avancee-de-toit", "rat-sortant-dune-bouche", "tri-debarras-dechets"]
+    return x["layout"]("/", title, desc, body, g, x["og"]("desinfection-interieur"), cls="home"), ["desinfection-interieur", "preparation-chambre-traitement", "nid-sous-avancee-de-toit", "rat-sortant-dune-bouche", "tri-debarras-dechets"]
 
-def pagehead(x, h1, intro, img, trail, extra=""):
-    return f'<header class="phead">{x["pic"](img, "100vw", eager=True)}<div class="wrap">{x["breadcrumb"](trail)}<h1>{h1}</h1><p>{intro}</p>{extra}</div></header>'
+def pagehead(x, h1, intro, img, trail, extra="", side=""):
+    fig = f'<div class="phead-z">{side}</div>' if side else f'<div class="phead-m cut">{x["pic"](img, "(max-width:760px) 100vw, 50vw", eager=True)}</div>'
+    return f'<header class="phead{" phead-map" if side else ""}">{fig}<div class="wrap">{x["breadcrumb"](trail)}<h1>{h1}</h1><p>{intro}</p>{extra}</div></header>'
 
 def bloglist(x):
     title = "Conseils nuisibles et nettoyage | Hygiène Hexagone"
@@ -177,9 +177,9 @@ def zones(x):
         rows = "".join(f'<div class="town"><h3>{typo(c)}</h3><ul>{lk(v)}</ul></div>' for c, v in sorted(cities.items(), key=lambda kv: (-len(kv[1]), kv[0])))
         out += f'<section class="region" id="{i}"><div><h2>{typo(n)}</h2><p>{typo(t)}</p><p class="near">Également{NB}: {typo(", ".join(near))}.</p></div><div class="townsg">{rows}</div></section>'
     nav = "".join(f'<li><a href="#{r[0]}">{typo(r[1].split(" et ")[0])}</a></li>' for r in regs)
-    body = pagehead(x, "Zones d’intervention{0}: nuisibles, désinfection et débarras partout en France".format(NB), typo("Nous intervenons dans toute la France pour les nuisibles, le nettoyage Diogène, la désinfection et le nettoyage après décès. Trouvez votre secteur ou appelez-nous."), "campagne-francaise", trail, f'<p>{x["call"]()}</p>') + \
+    body = pagehead(x, "Zones d’intervention{0}: nuisibles, désinfection et débarras partout en France".format(NB), typo("Nous intervenons dans toute la France pour les nuisibles, le nettoyage Diogène, la désinfection et le nettoyage après décès. Trouvez votre secteur ou appelez-nous."), "campagne-francaise", trail, f'<p>{x["call"]()}</p>', carte("zmap-d")) + \
         f'<nav class="chips" aria-label="Secteurs"><div class="wrap"><ul>{nav}</ul></div></nav><div class="wrap">{out}</div>' + \
-        f'<section class="sec mist"><div class="wrap two two-r"><div><h2>Votre ville n’est pas dans la liste{NB}?</h2><p>La liste ci-dessus correspond aux communes traitées dans nos articles. Elle ne limite pas nos déplacements. Donnez-nous votre code postal et la nature du problème{NB}: nous vous confirmons le délai et le prix de départ.</p><p class="hero-a">{x["call"]()}<a class="btn btn-line" href="/contact#devis">Demander un devis</a></p></div><div>{x["pic"]("village-vu-du-ciel", "(max-width:900px) 92vw, 560px")}</div></div></section>'
+        f'<section class="sec mist"><div class="wrap two two-r"><div><h2>Votre ville n’est pas dans la liste{NB}?</h2><p>La liste ci-dessus correspond aux communes traitées dans nos articles. Elle ne limite pas nos déplacements. Donnez-nous votre code postal et la nature du problème{NB}: nous vous confirmons le délai et le prix de départ.</p><p class="hero-a">{x["call"]()}<a class="btn btn-line" href="/contact#devis">Demander un devis</a></p></div><div class="duo">{x["pic"]("campagne-francaise", "(max-width:900px) 46vw, 280px")}{x["pic"]("village-vu-du-ciel", "(max-width:900px) 46vw, 280px")}</div></div></section>'
     return x["layout"]("/zones-dintervention", title, desc, body, x["webpage"]("/zones-dintervention", title, desc, trail), x["og"]("campagne-francaise")), ["campagne-francaise", "village-vu-du-ciel"]
 
 def contact(x):
