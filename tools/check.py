@@ -7,11 +7,12 @@ U = "https://hygiene-hexagone.fr"; err = []; warn = []
 pages = {("/" if f.endswith("/index.html") else "/" + os.path.basename(f)[:-5]): BeautifulSoup(open(f, encoding="utf-8"), "lxml") for f in glob.glob(P + "/*.html")}
 idx = {k: v for k, v in pages.items() if k != "/404"}
 ref = sys.argv[1] if len(sys.argv) > 1 else R + "/src/content/urls-origine.txt"
+new = {"/" + s for s in json.load(open(R + "/src/content/articles.json"))}  # articles ajoutés depuis la refonte
 old = {re.sub(r"^https?://[^/]+", "", l.strip()) or "/" for l in open(ref) if l.strip()}
 if old - set(idx): err.append(("URL perdues", old - set(idx)))
-if set(idx) - old: err.append(("URL nouvelles", set(idx) - old))
+if set(idx) - old - new: err.append(("URL non déclarées", set(idx) - old - new))
 sm = {e.text.replace(U, "") for e in ET.parse(P + "/sitemap.xml").iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")}
-if sm != old: err.append(("sitemap", sm ^ old))
+if sm != set(idx): err.append(("sitemap", sm ^ set(idx)))
 ids = {k: {e["id"] for e in s.select("[id]")} for k, s in pages.items()}
 seen = collections.defaultdict(list); inl = collections.Counter(); nl = 0
 for k, s in pages.items():

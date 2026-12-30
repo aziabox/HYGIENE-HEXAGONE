@@ -160,6 +160,11 @@ SOURCES = {
     "loi89": ("Légifrance : article 6 de la loi du 6 juillet 1989 sur le logement décent", "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000037670751/"),
     "toulon": ("Ville de Toulon : dans mon habitat", "https://toulon.fr/dans-mon-habitat"),
     "strasbourg": ("Eurométropole de Strasbourg : invasion d'animaux dans le logement, que faire ?", "https://maison-habitat.strasbourg.eu/invasion-animaux-logement-que-faire"),
+    "stras-pdl": ("Ville et Eurométropole de Strasbourg : les punaises de lit", "https://www.strasbourg.eu/les-punaises-de-lit"),
+    "ars-ge": ("ARS Grand Est et Ville de Strasbourg : stop aux punaises de lit (PDF)", "https://www.grand-est.ars.sante.fr/system/files/2021-10/ARS%20Grand%20Est_Plaquette_20p_Punaises-de-lit.pdf"),
+    "adil67": ("Adil du Bas-Rhin : horaires et permanences", "https://www.anil.org/adil-67/horaires-et-permanences/"),
+    "dreets-ge": ("Dreets Grand Est : guide de l'hébergement collectif des salariés (PDF)", "https://grand-est.dreets.gouv.fr/sites/grand-est.dreets.gouv.fr/IMG/pdf/dreets_-_guide_he_bergement_collectif_-_version_grand_public.pdf"),
+    "travail": ("Légifrance : article L. 4121-1 du Code du travail", "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000035640828"),
     "certibiocide": ("Légifrance : arrêté du 9 octobre 2013 sur l'utilisation professionnelle des biocides (Certibiocide)", "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000028214219"),
     "lepto": ("Santé publique France : la leptospirose", "https://www.santepubliquefrance.fr/leptospirose/la-maladie"),
     "caf-rats": ("CAF : des rats dans le logement, qui est responsable ?", "https://www.caf.fr/allocataires/vies-de-famille/articles/au-secours-j-ai-des-rats-chez-moi-qui-est-responsable"),
@@ -171,6 +176,8 @@ SOURCES = {
 }
 # Chaque source est citée là où l'article s'appuie sur elle.
 CITE = {
+    "pdl-strasbourg": ["stras-pdl", "ars-ge", "adil67", "loi89"], "pdl-haguenau": ["ars-ge", "adil67"], "pdl-schiltigheim": ["strasbourg", "anses-pdl"], "pdl-illkirch": ["loi89", "adil67"], "pdl-selestat": ["ars-ge", "adil67"],
+    "pdl-lingolsheim": ["sante-pdl", "ars-ge"], "pdl-bischwiller": ["anses-13q", "dgccrf"], "pdl-saverne": ["ars-ge", "adil67"], "pdl-obernai": ["ars-ge", "dreets-ge"], "pdl-molsheim": ["travail", "anses-13q", "adil67"],
     **dict.fromkeys(["fre-nice", "fre-cannes", "fre-bordeaux", "fre-talence", "fre-merignac", "fre-draguignan", "fre-st-tropez"], ["mnhn"]),
     **dict.fromkeys(["fre-marseille-nid", "fre-martigues", "fre-aix"], ["cd13", "mnhn"]),
     **dict.fromkeys(["fre-marseille-guepes", "fre-salon"], ["cd13"]),

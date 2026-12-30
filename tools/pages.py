@@ -112,7 +112,7 @@ def pagehead(x, h1, intro, img, trail, extra=""):
 
 def bloglist(x):
     title = "Conseils nuisibles et nettoyage | Hygiène Hexagone"
-    desc = "62 articles pour reconnaître un nuisible, comparer les traitements, connaître les prix et préparer un nettoyage Diogène, ville par ville."
+    desc = f"{len(x['ARTS'])} articles pour reconnaître un nuisible, comparer les traitements, connaître les prix et préparer un nettoyage Diogène, ville par ville."
     intros = {
         "punaises": "Reconnaître les traces, préparer le logement, comparer vapeur, insecticide et chaleur, connaître ses droits de locataire.",
         "frelons": "Identifier un nid, savoir quand le faire détruire, réagir à une piqûre et prévenir la saison suivante.",
@@ -158,7 +158,7 @@ def zones(x):
             ("d33", "Gironde", ["33"], "Échoppes mitoyennes, jardins de la métropole et forêt. Le frelon asiatique y est installé de longue date."),
             ("idf", "Paris et Île-de-France", ["75", "92", "94"], "Immeubles collectifs, hôtels et commerces. Le traitement se raisonne souvent à l'échelle du bâtiment."),
             ("d69", "Lyon et le Rhône", ["69"], "Appartements et restaurants de la Presqu'île à la Croix-Rousse."),
-            ("d67", "Strasbourg et le Bas-Rhin", ["67"], "Bâti ancien, caves et logements dégradés."),
+            ("d67", "Strasbourg et le Bas-Rhin", ["67"], "De Haguenau à Sélestat : punaises de lit en maison, en immeuble, en gîte ou en entreprise, et nuisibles dans le bâti ancien."),
             ("d44", "Nantes et la Loire-Atlantique", ["44"], "Débarras et assainissement pour propriétaires et bailleurs."),
             ("d31", "Toulouse et la Haute-Garonne", ["31"], "Nettoyage Diogène, avec l'accord et l'accompagnement de l'occupant.")]
     lab = {"punaises": "Punaises de lit", "frelons": "Guêpes et frelons", "rongeurs": "Rats et souris", "cafards": "Cafards et nuisibles", "nettoyage": "Diogène et désinfection"}
