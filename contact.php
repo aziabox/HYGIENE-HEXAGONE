@@ -44,7 +44,7 @@ if (!$mail) repondre(422, false, 'Vérifiez l’adresse mail : elle semble incom
 // Limite simple par adresse IP (empreinte non réversible, fichier temporaire)
 $f = sys_get_temp_dir() . '/hh_' . hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . date('YmdH') . __DIR__);
 $n = (int) @file_get_contents($f);
-if ($n >= LIMITE_PAR_HEURE) repondre(429, false, 'Trop de demandes envoyées. Appelez-nous au 07 45 89 03 02.');
+if ($n >= LIMITE_PAR_HEURE) repondre(429, false, 'Trop de demandes envoyées. Appelez-nous au 07 80 96 36 92.');
 @file_put_contents($f, (string) ($n + 1), LOCK_EX);
 
 $sujet = champ('sujet', 60); $ville = champ('ville', 80);
@@ -55,5 +55,5 @@ $objet = '=?UTF-8?B?' . base64_encode(trim('Devis : ' . ($sujet ?: 'demande') . 
 $entetes = ['From' => 'Site Hygiene Hexagone <' . EXPEDITEUR . '>', 'Reply-To' => $mail, 'MIME-Version' => '1.0',
     'Content-Type' => 'text/plain; charset=UTF-8', 'Content-Transfer-Encoding' => 'base64'];
 if (!@mail(DESTINATAIRE, $objet, chunk_split(base64_encode($corps)), $entetes, '-f' . EXPEDITEUR))
-    repondre(500, false, 'L’envoi a échoué. Appelez-nous au 07 45 89 03 02, nous prendrons votre demande par téléphone.');
+    repondre(500, false, 'L’envoi a échoué. Appelez-nous au 07 80 96 36 92, nous prendrons votre demande par téléphone.');
 repondre(200, true, 'Merci, votre demande est envoyée. Nous vous rappelons au numéro indiqué.');
