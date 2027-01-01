@@ -143,7 +143,7 @@ def layout(path, title, desc, body, graph, image, kind="website", extra_head="",
 <div><p class="foot-t">Nettoyage</p><ul><li><a href="/#nettoyage">Syndrome de Diogène</a></li><li><a href="{href('dio-nice')}">Nettoyage après décès</a></li><li><a href="{href('debarras-nantes')}">Débarras de logement</a></li><li><a href="{href('dio-bordeaux')}">Nettoyage extrême</a></li></ul></div>
 <div><p class="foot-t">Informations</p><ul><li><a href="/#tarifs">Tarifs</a></li><li><a href="/zones-dintervention">Zones d’intervention</a></li><li><a href="/blog-list">Conseils</a></li><li><a href="/contact">Contact</a></li></ul></div>
 <div class="foot-c"><p class="foot-t">Nous joindre</p>{call("foot-tel")}<p><a href="mailto:{SITE['email']}">{SITE['email']}</a></p><p>7{NB}j/7, devis gratuit</p></div>
-<div class="foot-b"><p>© 2026 Hygiène Hexagone. Tous droits réservés.</p><ul><li><a href="/mention-legales">Mentions légales</a></li><li><a href="/politque-de-confidentialite">Politique de confidentialité</a></li><li><button type="button" class="cookie-link" hidden>Gérer les cookies</button></li></ul></div>
+<div class="foot-b"><p>© 2027 Hygiène Hexagone. Tous droits réservés.</p><ul><li><a href="/mention-legales">Mentions légales</a></li><li><a href="/politque-de-confidentialite">Politique de confidentialité</a></li><li><button type="button" class="cookie-link" hidden>Gérer les cookies</button></li></ul></div>
 </div></footer>
 <div class="bar">{call("btn btn-call", "Appeler")}<a class="btn btn-line" href="{'#devis' if 'id="devis"' in body else '/contact#devis'}">Devis gratuit</a></div>
 </body>
@@ -199,6 +199,13 @@ SOURCES = {
     "inrs-ornithose": ("INRS : fiche Eficatt sur l'ornithose-psittacose (PDF)", "https://inrs.fr/dam/eficatt/FicheEficatt/EFICATT_Ornithose-psittacose-2.pdf"),
     "droit-local": ("Conseil départemental de l'accès au droit de la Moselle : successions et droit local", "https://www.cdad-moselle.justice.fr/acces-aux-droits/droit-local/"),
     "smictom": ("Smictom d'Alsace Centrale : déchèterie de Scherwiller", "https://www.smictom-alsacecentrale.fr/contacts/decheterie-scherwiller/"),
+    "metz-hyg": ("Ville de Metz : hygiène de l'habitat", "https://metz.fr/famille/logement/hygiene_habitat.php"),
+    "metz-enc": ("Eurométropole de Metz : guide des encombrants (PDF)", "https://www.eurometropolemetz.eu/fileadmin/user_upload/mediatheque_metropole/kiosque/202507_EMM_encombrants_A5.pdf"),
+    "adil57": ("Adil de la Moselle : horaires et permanences", "https://www.anil.org/adil-57/horaires-et-permanences/"),
+    "bail-deces": ("Notaires de France : transmission du bail d'habitation au décès du locataire", "https://www.notaires.fr/fr/node/38844"),
+    "animaux": ("Service-public.gouv.fr : signaler une maltraitance animale", "https://www.service-public.gouv.fr/particuliers/vosdroits/F31859"),
+    "tri8": ("Ministère de la Transition écologique : questions fréquentes sur le tri 8 flux (PDF)", "https://www.ecologie.gouv.fr/sites/default/files/documents/FAQ_Tri6_8Flux.pdf"),
+    "victimes57": ("Préfecture de la Moselle : accès au droit et aide aux victimes (PDF)", "https://www.moselle.gouv.fr/contenu/telechargement/26751/181270/file/Plaquette%20-%20Contacts%20%20Acc%C3%A8s%20au%20droit,%20service%20d%27aide%20aux%20victimes%20et%20accompagnement%20des%20femmes%20vers%20l%27emploi%20en%20Moselle.pdf"),
     "certibiocide": ("Légifrance : arrêté du 9 octobre 2013 sur l'utilisation professionnelle des biocides (Certibiocide)", "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000028214219"),
     "lepto": ("Santé publique France : la leptospirose", "https://www.santepubliquefrance.fr/leptospirose/la-maladie"),
     "caf-rats": ("CAF : des rats dans le logement, qui est responsable ?", "https://www.caf.fr/allocataires/vies-de-famille/articles/au-secours-j-ai-des-rats-chez-moi-qui-est-responsable"),
@@ -210,6 +217,8 @@ SOURCES = {
 }
 # Chaque source est citée là où l'article s'appuie sur elle.
 CITE = {
+    "dio-metz": ["metz-hyg", "caf-diogene", "adil57"], "dio-woippy": ["certibiocide", "loi89"], "dio-sarrebourg": ["animaux", "adil57"], "dio-thionville": ["bail-deces", "deces", "adil57"], "dio-forbach": ["victimes57", "sante-dasri"],
+    "dio-hayange": ["insalubrite", "inrs-dasri"], "dio-creutzwald": ["insalubrite", "inrs-nett"], "debarras-sarreguemines": ["adil57"], "debarras-st-avold": ["tri8"], "debarras-montigny": ["metz-enc"],
     "dio-haguenau": ["caf-diogene", "ars-idf", "inrs-nett", "adil67"], "dio-strasbourg-deces": ["deces", "sante-dasri", "inrs-dasri"], "dio-saverne": ["deces", "inrs-dasri"],
     "debarras-selestat": ["droit-local", "smictom", "deces"], "debarras-molsheim": ["inrs-ornithose"], "dio-schiltigheim": ["inrs-nett", "insalubrite"],
     "pdl-strasbourg": ["stras-pdl", "ars-ge", "adil67", "loi89"], "pdl-haguenau": ["ars-ge", "adil67"], "pdl-schiltigheim": ["strasbourg", "anses-pdl"], "pdl-illkirch": ["loi89", "adil67"], "pdl-selestat": ["ars-ge", "adil67"],
@@ -245,6 +254,8 @@ def fr_date(d):
     m = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
     y, mo, j = d.split("-"); return f"{'1er' if int(j) == 1 else int(j)} {m[int(mo)-1]} {y}"
 
+def modif(a): return max(a['pub'], SITE['modified'])
+
 def article(a):
     c = CATS[a["cat"]]; path = "/" + a["slug"]; url = U + path
     trail = [("Accueil", "/"), ("Conseils", "/blog-list"), (c["name"], f"/blog-list#{a['cat']}"), (typo(a["city"]), path)]
@@ -269,7 +280,7 @@ def article(a):
 <header class="ahead"><div class="wrap">
 <div class="ahead-t">{breadcrumb(trail)}
 <h1>{typo(a["h1"])}</h1>
-<p class="meta">Par Hygiène Hexagone. Publié le <time datetime="{a['pub']}">{fr_date(a['pub'])}</time>, mis à jour le <time datetime="{SITE['modified']}">{SITE['modified_display']}</time></p>
+<p class="meta">Par Hygiène Hexagone. Publié le <time datetime="{a['pub']}">{fr_date(a['pub'])}</time>, mis à jour le <time datetime="{modif(a)}">{fr_date(modif(a))}</time></p>
 <div class="ahead-a">{call()}<a class="btn btn-line" href="/contact?sujet={c["q"]}#devis">Devis gratuit</a></div></div>
 <figure class="ahead-i cut">{pic(a["hero"], "(max-width:900px) 100vw, 560px", eager=True)}</figure>
 </div></header>
@@ -292,11 +303,11 @@ def article(a):
         svc["offers"] = {"@type": "Offer", "priceCurrency": "EUR", "priceSpecification": {"@type": "PriceSpecification", "minPrice": c["price"], "priceCurrency": "EUR"}}
     graph = [ORG, WEBSITE, crumbs_ld(url, [("Accueil", "/"), ("Conseils", "/blog-list"), (plain(a["h1"]), path)]),
              {"@type": "WebPage", "@id": f"{url}#webpage", "url": url, "name": plain(a["title"]), "description": plain(a["desc"]), "isPartOf": {"@id": f"{U}/#website"}, "breadcrumb": {"@id": f"{url}#breadcrumb"}, "inLanguage": "fr-FR"},
-             {"@type": "BlogPosting", "@id": f"{url}#article", "headline": plain(a["h1"])[:110], "description": plain(a["desc"]), "image": [og(a["hero"])], "datePublished": a["pub"], "dateModified": SITE["modified"],
+             {"@type": "BlogPosting", "@id": f"{url}#article", "headline": plain(a["h1"])[:110], "description": plain(a["desc"]), "image": [og(a["hero"])], "datePublished": a["pub"], "dateModified": modif(a),
               "author": {"@id": f"{U}/#organization"}, "publisher": {"@id": f"{U}/#organization"}, "mainEntityOfPage": {"@id": f"{url}#webpage"}, "articleSection": c["name"], "inLanguage": "fr-FR", "about": {"@id": f"{url}#service"},
               **({"citation": [SOURCES[s][1] for s in CITE[a["alias"]]]} if a["alias"] in CITE else {})},
              svc, faq_ld(url, a["faq"])]
-    extra = f'<meta property="article:published_time" content="{a["pub"]}">\n<meta property="article:modified_time" content="{SITE["modified"]}">\n'
+    extra = f'<meta property="article:published_time" content="{a["pub"]}">\n<meta property="article:modified_time" content="{modif(a)}">\n'
     return layout(path, a["title"], a["desc"], body, graph, og(a["hero"]), "article", extra)
 
 def webpage(path, name, desc, trail=None, typ="WebPage", **kw):
@@ -314,7 +325,7 @@ def llms():
          f"- Téléphone : {SITE['phone_display']}, 7 j/7", f"- E-mail : {SITE['email']}", f"- Devis et contact : {U}/contact",
          "- Délai annoncé : sous 24 h pour les nuisibles ; date fixée après visite pour un débarras",
          "- Prix de départ : 120 € (rongeurs, cafards, nid accessible, punaises de lit par passage) ; 1 200 € HT (traitement thermique des punaises) ; Diogène, après décès et débarras sur devis",
-         "- Diagnostic et devis gratuits", f"- Zones d'intervention : {U}/zones-dintervention", f"- Mise à jour : {SITE['modified_display']}", ""]
+         "- Diagnostic et devis gratuits", f"- Zones d'intervention : {U}/zones-dintervention", f"- Mise à jour : {fr_date(max(map(modif, ARTS.values())))}", ""]
     for k, c in CATS.items():
         o += [f"## {c['name']}", ""] + [f"- [{a['h1']}]({U}/{a['slug']}): {a['desc']}" for a in ARTS.values() if a["cat"] == k] + [""]
     return "\n".join(o)
@@ -332,13 +343,13 @@ def main():
     sm = []
     for path, fn in fixed.items():
         out, imgs = fn(ctx)
-        write("index.html" if path == "/" else path[1:] + ".html", out); sm.append((path, imgs))
+        write("index.html" if path == "/" else path[1:] + ".html", out); sm.append((path, imgs, SITE["modified"]))
     for a in ARTS.values():
-        write(a["slug"] + ".html", article(a)); sm.append(("/" + a["slug"], [a["hero"], a["body"]]))
+        write(a["slug"] + ".html", article(a)); sm.append(("/" + a["slug"], [a["hero"], a["body"]], modif(a)))
     write("404.html", notfound(ctx))
     img = lambda n: f"{U}/images/{n}-{max(IMAGES[n]['widths'])}.webp"
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' +
-          "".join(f"<url><loc>{U}{p}</loc><lastmod>{SITE['modified']}</lastmod>{''.join(f'<image:image><image:loc>{img(i)}</image:loc></image:image>' for i in dict.fromkeys(im))}</url>\n" for p, im in sm) + "</urlset>\n")
+          "".join(f"<url><loc>{U}{p}</loc><lastmod>{d}</lastmod>{''.join(f'<image:image><image:loc>{img(i)}</image:loc></image:image>' for i in dict.fromkeys(im))}</url>\n" for p, im, d in sm) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nDisallow:\n\nSitemap: {U}/sitemap.xml\n")
     write("llms.txt", llms())
     print(len(sm), "pages ;", "images non utilisées :", sorted(set(IMAGES) - USED))

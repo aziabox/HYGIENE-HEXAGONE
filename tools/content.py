@@ -9,7 +9,7 @@ META = json.load(open(f"{ROOT}/src/content/articles.json", encoding="utf-8"))
 DEPTS = {
     "13": "Bouches-du-Rhône", "83": "Var", "06": "Alpes-Maritimes", "33": "Gironde",
     "75": "Paris", "92": "Hauts-de-Seine", "94": "Val-de-Marne", "69": "Rhône",
-    "67": "Bas-Rhin", "44": "Loire-Atlantique", "31": "Haute-Garonne",
+    "67": "Bas-Rhin", "57": "Moselle", "44": "Loire-Atlantique", "31": "Haute-Garonne",
 }
 
 NB = "\u00a0"

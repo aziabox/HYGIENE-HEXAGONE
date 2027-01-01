@@ -85,7 +85,7 @@ def home(x):
 
 <section class="sec"><div class="wrap two two-r">
 <div><h2>De Marseille à Strasbourg</h2><p>Nos équipes couvrent toute la France. Retrouvez par secteur nos conseils adaptés au bâti et au climat.</p>
-<ul class="towns">{"".join(f'<li><a href="/zones-dintervention#{i}">{n}</a></li>' for n, i in [("Bouches-du-Rhône", "d13"), ("Var", "d83"), ("Alpes-Maritimes", "d06"), ("Gironde", "d33"), ("Paris et Île-de-France", "idf"), ("Lyon", "d69"), ("Strasbourg", "d67"), ("Nantes", "d44"), ("Toulouse", "d31")])}</ul>
+<ul class="towns">{"".join(f'<li><a href="/zones-dintervention#{i}">{n}</a></li>' for n, i in [("Bouches-du-Rhône", "d13"), ("Var", "d83"), ("Alpes-Maritimes", "d06"), ("Gironde", "d33"), ("Paris et Île-de-France", "idf"), ("Lyon", "d69"), ("Strasbourg", "d67"), ("Metz et la Moselle", "d57"), ("Nantes", "d44"), ("Toulouse", "d31")])}</ul>
 <p><a class="btn btn-line" href="/zones-dintervention">Voir les zones d’intervention</a></p></div>
 <div>{carte()}</div>
 </div></section>
@@ -151,7 +151,7 @@ def bloglist(x):
 
 def zones(x):
     title = "Zones d'intervention partout en France | Hygiène Hexagone"
-    desc = "Marseille, Toulon, Nice, Bordeaux, Paris, Lyon, Strasbourg, Nantes, Toulouse : nos zones d'intervention contre les nuisibles et pour le nettoyage Diogène."
+    desc = "Marseille, Toulon, Nice, Bordeaux, Paris, Lyon, Strasbourg, Metz, Nantes, Toulouse : nos zones d'intervention contre les nuisibles et pour le nettoyage Diogène."
     trail = [("Accueil", "/"), ("Zones d’intervention", "/zones-dintervention")]
     regs = [("d13", "Bouches-du-Rhône", ["13"], "Centres anciens, villas avec jardin et étang de Berre. Frelons d'avril à novembre, rats et cafards toute l'année."),
             ("d83", "Var", ["83"], "Résidences secondaires, campings et vignobles. Un contrôle avant l'été évite la plupart des urgences."),
@@ -160,6 +160,7 @@ def zones(x):
             ("idf", "Paris et Île-de-France", ["75", "92", "94"], "Immeubles collectifs, hôtels et commerces. Le traitement se raisonne souvent à l'échelle du bâtiment."),
             ("d69", "Lyon et le Rhône", ["69"], "Appartements et restaurants de la Presqu'île à la Croix-Rousse."),
             ("d67", "Strasbourg et le Bas-Rhin", ["67"], "De Haguenau à Sélestat : punaises de lit en maison, en immeuble, en gîte ou en entreprise, nettoyage Diogène, après décès et gros débarras."),
+            ("d57", "Metz et la Moselle", ["57"], "De Thionville à Sarrebourg : nettoyage Diogène, après décès, débarras de logements et de locaux, remise en état après squat."),
             ("d44", "Nantes et la Loire-Atlantique", ["44"], "Débarras et assainissement pour propriétaires et bailleurs."),
             ("d31", "Toulouse et la Haute-Garonne", ["31"], "Nettoyage Diogène, avec l'accord et l'accompagnement de l'occupant.")]
     lab = {"punaises": "Punaises de lit", "frelons": "Guêpes et frelons", "rongeurs": "Rats et souris", "cafards": "Cafards et nuisibles", "nettoyage": "Diogène et désinfection"}
